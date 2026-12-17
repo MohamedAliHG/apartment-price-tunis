@@ -1,0 +1,299 @@
+{
+ "genere_le": "2026-12-17T16:25:09Z",
+ "entree": "data/csv/<source>_annonces.csv",
+ "lignes_sortie": 3992,
+ "par_source": {
+  "mubawab": 2495,
+  "tayara": 645,
+  "tecnocasa": 404,
+  "affare": 316,
+  "menzili": 132
+ },
+ "seuils": {
+  "SOURCES": [
+   "mubawab",
+   "tayara",
+   "tecnocasa",
+   "menzili",
+   "affare"
+  ],
+  "SNAPSHOT_DATE": "2026-12-17",
+  "PRICE_PLACEHOLDER_MAX": 10,
+  "PRICE_THOUSANDS_MAX": 999,
+  "PRICE_RENT_MAX": 29999,
+  "PRICE_SALE_MAX": 5000000,
+  "PRICE_MILLIMES_MIN": 100000000,
+  "PRICE_M2_MIN": 500,
+  "PRICE_M2_MAX": 15000,
+  "SURFACE_MIN": 20,
+  "SURFACE_MAX": 1000,
+  "BEDROOMS_MAX": 8,
+  "BATHROOMS_MIN": 1,
+  "BATHROOMS_MAX": 6,
+  "GPS_BOX": {
+   "lat": [
+    36.55,
+    37.15
+   ],
+   "lon": [
+    9.75,
+    10.55
+   ]
+  },
+  "GOVERNORATES": {
+   "tunis": "Tunis",
+   "ariana": "Ariana",
+   "ben arous": "Ben Arous",
+   "manouba": "Manouba",
+   "la manouba": "Manouba"
+  },
+  "ZONE_FIELD": {
+   "mubawab": "quartier",
+   "tayara": "delegation_ou_ville",
+   "tecnocasa": "quartier",
+   "menzili": "quartier",
+   "affare": "delegation_ou_ville"
+  }
+ },
+ "etapes": [
+  {
+   "type": "count",
+   "regle": "entree",
+   "detail": "",
+   "lignes": 7172,
+   "par_source": {
+    "mubawab": 3302,
+    "tayara": 2883,
+    "affare": 419,
+    "tecnocasa": 404,
+    "menzili": 164
+   }
+  },
+  {
+   "type": "drop",
+   "regle": "hors_perimetre",
+   "detail": "decision = exclure (location, autre type de bien ou hors Grand Tunis)",
+   "lignes": 1949,
+   "par_source": {
+    "tayara": 1888,
+    "mubawab": 43,
+    "menzili": 11,
+    "affare": 7
+   }
+  },
+  {
+   "type": "drop",
+   "regle": "a_verifier_non_repris",
+   "detail": "decision = a_verifier, non repris après revue (notebook 05)",
+   "lignes": 181,
+   "par_source": {
+    "mubawab": 108,
+    "tayara": 52,
+    "affare": 19,
+    "menzili": 2
+   }
+  },
+  {
+   "type": "change",
+   "regle": "a_verifier_repris",
+   "detail": "a_verifier repris comme vente (mots de vente seuls, prix de vente)",
+   "lignes": 25,
+   "par_source": {
+    "tayara": 25
+   }
+  },
+  {
+   "type": "drop",
+   "regle": "prix_devise_eur",
+   "detail": "prix affiché en EUR",
+   "lignes": 1,
+   "par_source": {
+    "mubawab": 1
+   }
+  },
+  {
+   "type": "drop",
+   "regle": "prix_absent",
+   "detail": "prix non numérique (« à consulter », « sur demande », vide) ou ≤ 10",
+   "lignes": 737,
+   "par_source": {
+    "mubawab": 588,
+    "tayara": 104,
+    "affare": 39,
+    "menzili": 6
+   }
+  },
+  {
+   "type": "change",
+   "regle": "prix_x1000",
+   "detail": "prix 11–999 converti en DT : milliers confirmés par le texte",
+   "lignes": 25,
+   "par_source": {
+    "tayara": 17,
+    "affare": 8
+   }
+  },
+  {
+   "type": "drop",
+   "regle": "prix_unite_ambigue",
+   "detail": "prix 11–999 sans preuve de milliers dans le texte, ou mots de location",
+   "lignes": 68,
+   "par_source": {
+    "tayara": 55,
+    "affare": 13
+   }
+  },
+  {
+   "type": "drop",
+   "regle": "prix_ordre_loyer",
+   "detail": "prix 1 000–29 999 DT (loyer mensuel ou valeur fantaisiste)",
+   "lignes": 21,
+   "par_source": {
+    "tayara": 17,
+    "menzili": 2,
+    "mubawab": 1,
+    "affare": 1
+   }
+  },
+  {
+   "type": "change",
+   "regle": "prix_div1000",
+   "detail": "prix ≥ 100 000 000 saisi en millimes, divisé par 1 000",
+   "lignes": 12,
+   "par_source": {
+    "mubawab": 6,
+    "tayara": 4,
+    "affare": 2
+   }
+  },
+  {
+   "type": "drop",
+   "regle": "prix_aberrant",
+   "detail": "prix > 5 000 000 DT (unité inconnue) ou < 30 000 DT après conversion",
+   "lignes": 2,
+   "par_source": {
+    "mubawab": 2
+   }
+  },
+  {
+   "type": "change",
+   "regle": "surface_depuis_texte",
+   "detail": "surface absente ou hors [20, 1000] m² remplacée par la surface du texte",
+   "lignes": 35,
+   "par_source": {
+    "tayara": 22,
+    "mubawab": 8,
+    "affare": 3,
+    "menzili": 2
+   }
+  },
+  {
+   "type": "drop",
+   "regle": "surface_absente",
+   "detail": "aucune surface valide (20–1000 m²), ni dans le champ ni dans le texte",
+   "lignes": 143,
+   "par_source": {
+    "tayara": 64,
+    "mubawab": 50,
+    "affare": 18,
+    "menzili": 11
+   }
+  },
+  {
+   "type": "drop",
+   "regle": "prix_m2_aberrant",
+   "detail": "prix au m² hors [500, 15000] DT/m² (erreur d'unité probable)",
+   "lignes": 5,
+   "par_source": {
+    "tayara": 3,
+    "mubawab": 2
+   }
+  },
+  {
+   "type": "change",
+   "regle": "s_plus_n_invalide",
+   "detail": "S+n hors 0–8 mis à vide",
+   "lignes": 0,
+   "par_source": {}
+  },
+  {
+   "type": "change",
+   "regle": "chambres_invalides",
+   "detail": "chambres hors 0–8, ou 0 alors que le S+n est ≥ 1 : mis à vide",
+   "lignes": 20,
+   "par_source": {
+    "affare": 9,
+    "tayara": 7,
+    "mubawab": 4
+   }
+  },
+  {
+   "type": "change",
+   "regle": "salles_de_bain_invalides",
+   "detail": "salles de bain hors 1–6 (0, négatif, « — », 30) mis à vide",
+   "lignes": 29,
+   "par_source": {
+    "tayara": 27,
+    "menzili": 2
+   }
+  },
+  {
+   "type": "change",
+   "regle": "zone_hors_table",
+   "detail": "nom de lieu absent de cleaning/zones.csv : repris tel quel (à ajouter à la table)",
+   "lignes": 0,
+   "par_source": {}
+  },
+  {
+   "type": "change",
+   "regle": "zone_absente",
+   "detail": "aucune localisation exploitable (zone vide)",
+   "lignes": 2,
+   "par_source": {
+    "menzili": 2
+   }
+  },
+  {
+   "type": "change",
+   "regle": "gps_hors_grand_tunis",
+   "detail": "coordonnées hors du Grand Tunis mises à vide",
+   "lignes": 37,
+   "par_source": {
+    "mubawab": 37
+   }
+  },
+  {
+   "type": "change",
+   "regle": "etage_sans_numero",
+   "detail": "étage sans numéro (« Bas », « Moyen », « Elevé », « Dernier ») mis à vide",
+   "lignes": 32,
+   "par_source": {
+    "tecnocasa": 32
+   }
+  },
+  {
+   "type": "drop",
+   "regle": "doublon",
+   "detail": "même prix, surface, chambres et zone + même description, image ou titre (une ligne gardée par groupe)",
+   "lignes": 73,
+   "par_source": {
+    "tayara": 55,
+    "mubawab": 12,
+    "affare": 6
+   }
+  },
+  {
+   "type": "count",
+   "regle": "sortie",
+   "detail": "",
+   "lignes": 3992,
+   "par_source": {
+    "mubawab": 2495,
+    "tayara": 645,
+    "tecnocasa": 404,
+    "affare": 316,
+    "menzili": 132
+   }
+  }
+ ]
+}

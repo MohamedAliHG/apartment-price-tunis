@@ -1,0 +1,53 @@
+colonne,description,remplissage
+source,Site d'origine.,100%
+id_annonce,Identifiant de l'annonce sur le site (texte).,100%
+url,URL de la fiche.,100%
+passage,"Exécution de collecte (Mubawab : principal le matin, complement l'après-midi).",100%
+fichier_jsonl,Export brut de référence (data/raw).,100%
+ligne_jsonl,Ligne de l'enregistrement complet dans ce JSONL.,100%
+date_collecte,Date et heure UTC de lecture de la fiche.,100%
+decision_origine,"« retenir » ou « a_verifier_repris » (vente confirmée par le texte, notebook 05).",100%
+prix_dt,CIBLE. Prix demandé en dinars (DT).,100%
+prix_regle,"« brut », « x1000_milliers_texte » (11–999 + milliers dans le texte) ou « div1000_millimes » (≥ 100 M).",100%
+surface_m2,Surface en m² (20–1 000). Habitable ou totale : non précisé par les sites.,100%
+surface_source,« champ » (champ structuré) ou « texte » (lue dans le titre / la description).,100%
+s_plus_n,"n de « S+n » (n chambres + 1 salon) ; studio = 0. Champ du site, sinon titre.",86%
+chambres,Nombre de chambres déclaré (0–8). Absent pour Tecnocasa.,88%
+nb_chambres,"Chambres retenues : s_plus_n s'il est connu, sinon chambres.",99%
+salles_de_bain,Salles de bain (1–6).,85%
+sous_type,"appartement, duplex, triplex, penthouse ou studio (règle P1 de la collecte).",100%
+gouvernorat,"Tunis, Ariana, Ben Arous ou Manouba (gouvernorat de référence de la collecte).",100%
+zone,Quartier / zone harmonisé entre sources (cleaning/zones.csv).,100%
+delegation_site,Délégation ou ville telle que publiée (niveau variable selon le site).,100%
+quartier_site,Quartier tel que publié.,82%
+latitude,"Latitude, vide hors Grand Tunis. Souvent le centre du quartier (voir gps_precision).",75%
+longitude,"Longitude, vide hors Grand Tunis.",75%
+gps_precision,"« exacte » (Tecnocasa exact), « approximative » (centre de quartier possible) ou vide.",75%
+conflit_gouvernorat,"Une localité citée relève d'un autre gouvernorat (signalement de la collecte, référentiel non validé).",100%
+etage,"Étage (0 = rez-de-chaussée, -1 = sous-sol). Mubawab et Tecnocasa seulement.",36%
+etat_bien,État du logement (Mubawab).,59%
+etat_chantier,"État du chantier, programmes neufs (Mubawab).",6%
+tranche_age,Âge du bien par tranche (Mubawab).,32%
+annee_construction,Année de construction (Tecnocasa).,10%
+livraison,"Mois de livraison AAAA-MM, programmes neufs (Mubawab).",6%
+standing,"haut, moyen, populaire, ancien (Mubawab, Tecnocasa).",16%
+type_sol,Revêtement de sol (Mubawab).,27%
+orientation,Orientation (Mubawab).,19%
+ascenseur,Équipement « ascenseur » : True / False ; vide si la source ne le publie pas.,75%
+parking,Équipement « parking » : True / False ; vide si la source ne le publie pas.,75%
+terrasse,Équipement « terrasse » : True / False ; vide si la source ne le publie pas.,68%
+balcon,Équipement « balcon » : True / False ; vide si la source ne le publie pas.,8%
+jardin,Équipement « jardin » : True / False ; vide si la source ne le publie pas.,68%
+piscine,Équipement « piscine » : True / False ; vide si la source ne le publie pas.,63%
+climatisation,Équipement « climatisation » : True / False ; vide si la source ne le publie pas.,67%
+chauffage,Équipement « chauffage » : True / False ; vide si la source ne le publie pas.,68%
+cuisine_equipee,Équipement « cuisine_equipee » : True / False ; vide si la source ne le publie pas.,63%
+securite,Équipement « securite » : True / False ; vide si la source ne le publie pas.,68%
+meuble,Équipement « meuble » : True / False ; vide si la source ne le publie pas.,70%
+annonceur_pro,"Annonceur professionnel (agence, boutique) ; vide si inconnu.",90%
+date_publication,Date affichée par le site (sens différent selon le site : publication ou republication). Absente pour Menzili.,97%
+anciennete_annonce_jours,Jours entre date_publication et la collecte (17/12/2026).,97%
+nb_images,Nombre de photos (Tecnocasa : toujours 1).,100%
+nb_doublons_retires,Nombre d'annonces identiques de la même source retirées au profit de celle-ci.,100%
+titre,"Titre, texte brut. ⚠ peut citer le prix (fuite) : masquer les montants avant usage.",100%
+description,"Description, balises HTML retirées. ⚠ peut citer le prix (fuite).",100%
