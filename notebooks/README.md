@@ -1,4 +1,4 @@
-# Exploration notebooks (before cleaning)
+# Exploration notebooks
 
 Read-only exploration of `data/csv/` as transmitted by the collection step (`docs/06_donnees_transmises.md`).
 Each notebook ends with **Findings** and **Proposed rules**. The rules we agree on are implemented in
@@ -13,6 +13,7 @@ Each notebook ends with **Findings** and **Proposed rules**. The rules we agree 
 | `04_categoricals` | floor, condition, standing, age, dates, amenities, constant columns |
 | `05_review_a_verifier` | the 206 rows the collection rules could not settle |
 | `06_duplicates` | duplicate ads within each source |
+| `07_analyse_descriptive` | **after cleaning and imputation** (`data/cleaned/data-imputed.csv`, see `docs/08_imputation.md`): imputation checks, univariate / bivariate / multivariate descriptive analysis (PCA, exploratory k-means); writes the report figures to `rapport/figures/`. In French. |
 
 ## Setup (Python 3.13)
 
@@ -28,7 +29,8 @@ To re-run everything from the command line:
 
 ```bash
 cd notebooks
-for f in 0*.ipynb; do ../.venv/Scripts/jupyter-nbconvert --to notebook --execute --inplace "$f"; done
+for f in 0*.ipynb; do   # 07 needs data/cleaned/data-imputed.csv: python -m cleaning.imputation
+    ../.venv/Scripts/jupyter-nbconvert --to notebook --execute --inplace "$f"; done
 ```
 
 `helpers.py` holds the shared loaders (`load_all`, `load_source`) and parsers (`to_num`, `parse_json`).
