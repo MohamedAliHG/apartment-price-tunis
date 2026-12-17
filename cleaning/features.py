@@ -48,6 +48,35 @@ def floor_number(value) -> float:
     return float(m.group()) if m else np.nan
 
 
+# Floor written in the text. Only explicit ordinals ("au 3ème étage", "2e étage", "deuxième étage") — a cardinal
+# ("immeuble de 5 étages", "R+4") describes the building, not the flat.
+_ORDINAL_WORDS = {"premier": 1, "deuxieme": 2, "second": 2, "troisieme": 3, "quatrieme": 4, "cinquieme": 5,
+                  "sixieme": 6, "septieme": 7, "huitieme": 8, "neuvieme": 9, "dixieme": 10}
+_FLOOR_NUM_RE = re.compile(r"\b(\d{1,2}) ?(?:er|ere|ieme|eme|em|e) etage\b")
+_FLOOR_WORD_RE = re.compile(r"\b(" + "|".join(_ORDINAL_WORDS) + r") etage\b")
+# "au 1er et au 2ème étage", "3ème ou 2ème étage": the first ordinal is a floor too (-> ambiguous)
+_FLOOR_LIST_RE = re.compile(r"\b(\d{1,2}) ?(?:er|ere|ieme|eme|em|e) (?:et|ou) (?:au |le )?\d{1,2} ?(?:er|ere|ieme|eme|em|e) etage\b")
+# Ground floor only when it is said of the flat ("appartement … au rez-de-chaussée", "situé au RDC"),
+# not of the building ("la résidence dispose au RDC d'un local", "piscine au RDC", "RDC de villa")
+_FLOOR_GROUND_RE = re.compile(
+    r"\b(?:situe|situee|se trouve|sis|appartement|s ?\d|studio)\b[a-z0-9 ]{0,25}?\b(?:au|en) (?:rez de chaussee|rdc)\b"
+    r"(?! (?:de (?:la )?villa|d un|d une|des|de la residence|de l immeuble|du|vous|on|il|se|un|une|commercial|est"
+    r"|sont|de \d))")
+MULTI_LEVEL = {"duplex", "triplex", "penthouse"}   # their text describes several levels
+
+
+def floor_from_text(text) -> float:
+    """Floor stated in the title / description when it gives exactly one value; NaN otherwise.
+    Measured against the floor field where both exist: 94 % agreement (notebook 04 follow-up)."""
+    t = norm_key(text)
+    values = ({int(v) for v in _FLOOR_NUM_RE.findall(t)} | {int(v) for v in _FLOOR_LIST_RE.findall(t)}
+              | {_ORDINAL_WORDS[w] for w in _FLOOR_WORD_RE.findall(t)})
+    if _FLOOR_GROUND_RE.search(t):
+        values.add(0)
+    values = {v for v in values if 0 <= v <= 30}
+    return float(values.pop()) if len(values) == 1 else np.nan
+
+
 def delivery_month(value) -> str | None:
     """'décembre 2028' / 'Livraison: mars 2027' -> '2028-12' / '2027-03'."""
     m = re.search(r"([a-z]+)\s+(\d{4})", norm_key(value))
@@ -91,6 +120,14 @@ def clean_features(df: pd.DataFrame, log: CleaningLog) -> pd.DataFrame:
     df["clean__etage"] = etage.where(~bad)
     log.change(df, df["etage"].notna() & df["clean__etage"].isna(), "etage_sans_numero",
                "étage sans numéro (« Bas », « Moyen », « Elevé », « Dernier ») mis à vide")
+    df["clean__etage_source"] = np.where(df["clean__etage"].notna(), "champ", None)
+    text = df["titre"].fillna("").astype(str) + " \n " + df["description"].fillna("").astype(str)
+    candidates = df["clean__etage"].isna() & ~df["clean__sous_type"].isin(MULTI_LEVEL)
+    from_text = text[candidates].map(floor_from_text).dropna()
+    df.loc[from_text.index, "clean__etage"] = from_text
+    df.loc[from_text.index, "clean__etage_source"] = "texte"
+    log.change(df, pd.Series(df.index.isin(from_text.index), index=df.index), "etage_depuis_texte",
+               "étage absent lu dans le titre / la description (ordinal explicite ou rez-de-chaussée du logement)")
 
     for col in ["etat_bien", "etat_chantier", "tranche_age", "type_sol", "orientation"]:
         df[f"clean__{col}"] = df[col].astype("string").str.strip() if col in df else pd.NA

@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-17T16:25:09Z",
+ "genere_le": "2026-12-17T16:33:28Z",
  "entree": "data/csv/<source>_annonces.csv",
- "lignes_sortie": 3992,
+ "lignes_sortie": 3993,
  "par_source": {
-  "mubawab": 2495,
+  "mubawab": 2496,
   "tayara": 645,
   "tecnocasa": 404,
   "affare": 316,
@@ -272,13 +272,26 @@
    }
   },
   {
+   "type": "change",
+   "regle": "etage_depuis_texte",
+   "detail": "étage absent lu dans le titre / la description (ordinal explicite ou rez-de-chaussée du logement)",
+   "lignes": 965,
+   "par_source": {
+    "mubawab": 397,
+    "tayara": 343,
+    "affare": 137,
+    "menzili": 64,
+    "tecnocasa": 24
+   }
+  },
+  {
    "type": "drop",
    "regle": "doublon",
    "detail": "même prix, surface, chambres et zone + même description, image ou titre (une ligne gardée par groupe)",
-   "lignes": 73,
+   "lignes": 72,
    "par_source": {
     "tayara": 55,
-    "mubawab": 12,
+    "mubawab": 11,
     "affare": 6
    }
   },
@@ -286,9 +299,9 @@
    "type": "count",
    "regle": "sortie",
    "detail": "",
-   "lignes": 3992,
+   "lignes": 3993,
    "par_source": {
-    "mubawab": 2495,
+    "mubawab": 2496,
     "tayara": 645,
     "tecnocasa": 404,
     "affare": 316,

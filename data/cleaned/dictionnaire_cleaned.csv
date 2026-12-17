@@ -24,7 +24,8 @@ latitude,"Latitude, vide hors Grand Tunis. Souvent le centre du quartier (voir g
 longitude,"Longitude, vide hors Grand Tunis.",75%
 gps_precision,"« exacte » (Tecnocasa exact), « approximative » (centre de quartier possible) ou vide.",75%
 conflit_gouvernorat,"Une localité citée relève d'un autre gouvernorat (signalement de la collecte, référentiel non validé).",100%
-etage,"Étage (0 = rez-de-chaussée, -1 = sous-sol). Mubawab et Tecnocasa seulement.",36%
+etage,"Étage (0 = rez-de-chaussée, -1 = sous-sol).",60%
+etage_source,"« champ » (Mubawab, Tecnocasa) ou « texte » (ordinal explicite dans le titre / la description).",60%
 etat_bien,État du logement (Mubawab).,59%
 etat_chantier,"État du chantier, programmes neufs (Mubawab).",6%
 tranche_age,Âge du bien par tranche (Mubawab).,32%

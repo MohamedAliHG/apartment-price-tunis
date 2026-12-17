@@ -16,7 +16,7 @@ les modèles.
 | Fichier | Contenu |
 |---|---|
 | `<source>_cleaned.csv` | annonces nettoyées d'une source ; mêmes colonnes pour toutes les sources |
-| `data-cleaned.csv` | les cinq sources réunies (**3 992 lignes, 52 colonnes**) |
+| `data-cleaned.csv` | les cinq sources réunies (**3 993 lignes, 53 colonnes**) |
 | `dictionnaire_cleaned.csv` | une ligne par colonne : description et taux de remplissage |
 | `lignes_retirees.csv` | chaque annonce retirée (`source`, `id_annonce`) et la règle qui l'a retirée |
 | `cleaning_log.json` | nombre de lignes retirées ou modifiées par règle et par source ; seuils utilisés |
@@ -40,12 +40,12 @@ Lecture : UTF-8, virgule ; pandas : `pd.read_csv(f, dtype={"id_annonce": str})`.
 | | > 5 M DT ou < 30 000 après conversion | −2 | −2 | | | | |
 | Surface | aucune surface valide | −143 | −50 | −64 | 0 | −11 | −18 |
 | Contrôle | prix/m² hors [500 ; 15 000] | −5 | −2 | −3 | | | |
-| Doublons | règle stricte | −73 | −12 | −55 | 0 | 0 | −6 |
-| **Sortie** | | **3 992** | **2 495** | **645** | **404** | **132** | **316** |
+| Doublons | règle stricte | −72 | −11 | −55 | 0 | 0 | −6 |
+| **Sortie** | | **3 993** | **2 496** | **645** | **404** | **132** | **316** |
 
 Valeurs modifiées sans retirer de ligne : 25 `a_verifier` repris comme ventes, 25 prix ×1 000, 12 prix ÷1 000,
-35 surfaces lues dans le texte, 20 nombres de chambres et 29 de salles de bain mis à vide, 37 coordonnées hors Grand Tunis
-mises à vide.
+35 surfaces lues dans le texte, 965 étages lus dans le texte, 20 nombres de chambres et 29 de salles de bain mis à vide,
+37 coordonnées hors Grand Tunis mises à vide.
 
 ---
 
@@ -105,7 +105,17 @@ Le prix au m² ne sert qu'à ce contrôle : il n'est pas dans le fichier de sort
 ### 3.5 Autres variables ([notebook 04](../notebooks/04_categoricals.ipynb))
 
 - **`etage`** : nombre ; « Terre » / RDC = 0, « Sot » = −1 ; niveaux sans numéro (« Bas », « Moyen », « Elevé »,
-  « Dernier ») → vide.
+  « Dernier ») → vide. Quand le champ est vide (toujours le cas pour Tayara, affare et Menzili), l'étage est **lu dans
+  le texte** s'il y est donné sans ambiguïté (`etage_source = texte`) :
+  - seulement les ordinaux explicites (« au 3ème étage », « 2e étage », « deuxième étage ») ; un cardinal (« immeuble de
+    5 étages », « R+4 ») décrit l'immeuble ;
+  - rez-de-chaussée seulement s'il est dit du logement (« appartement … au RDC », « situé au rez-de-chaussée »), pas de
+    l'immeuble (« la résidence dispose au RDC d'un local ») ni d'une villa ;
+  - deux étages différents (« au 1er et au 2ème étage ») → vide ; duplex, triplex et penthouses exclus (plusieurs niveaux).
+
+  **Mesure** : sur les 688 annonces qui ont à la fois le champ et un étage dans le texte, les deux concordent à **94,5 %**
+  (les écarts restants sont souvent une erreur du champ : texte « situé au deuxième étage », champ 1). Le champ reste
+  prioritaire. Remplissage de `etage` : 36 % → 60 % (Tayara 0 → 51 %, affare 0 → 43 %, Menzili 0 → 48 %).
 - Catégories conservées telles que publiées : `etat_bien`, `etat_chantier`, `tranche_age`, `type_sol`, `orientation`.
   `standing` harmonisé (haut, moyen, populaire, ancien). `livraison` → AAAA-MM. `annee_construction` numérique.
 - **Équipements** (`ascenseur`, `parking`, `terrasse`, `balcon`, `jardin`, `piscine`, `climatisation`, `chauffage`,
@@ -135,9 +145,9 @@ prix différents. Les doublons **entre** sources ne sont pas traités (décision
   pas reprises. `titre` et `description` citent souvent le prix : **masquer les montants** avant d'en tirer des variables.
 - **Sources très inégales** : Mubawab = 63 % des lignes. Prévoir `source` comme variable de contrôle ou une validation
   par source.
-- **Remplissage inégal** : étage, état, standing, âge, orientation viennent surtout de Mubawab (et Tecnocasa) ; Tayara
-  et affare n'ont que prix, surface, chambres, salles de bain et localisation. Une valeur manquante dépend donc souvent de
-  la source.
+- **Remplissage inégal** : état, standing, âge, orientation viennent surtout de Mubawab (et Tecnocasa) ; Tayara
+  et affare n'ont que prix, surface, chambres, salles de bain, localisation et (lu dans le texte) l'étage. Une valeur
+  manquante dépend donc souvent de la source.
 - **Équipements** : listes de présence ; `False` veut dire « non listé », pas forcément « absent ».
 - **Dates** : sens différent selon le site (Tayara : republication de moins de 90 jours ; Mubawab : jusqu'à 5 ans) ;
   absentes pour Menzili.

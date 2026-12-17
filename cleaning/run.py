@@ -58,7 +58,8 @@ COLUMNS = [
     ("gps_precision", "clean__gps_precision", "« exacte » (Tecnocasa exact), « approximative » (centre de quartier possible) ou vide."),
     ("conflit_gouvernorat", "clean__conflit_gouvernorat", "Une localité citée relève d'un autre gouvernorat (signalement de la collecte, référentiel non validé)."),
     # building
-    ("etage", "clean__etage", "Étage (0 = rez-de-chaussée, -1 = sous-sol). Mubawab et Tecnocasa seulement."),
+    ("etage", "clean__etage", "Étage (0 = rez-de-chaussée, -1 = sous-sol)."),
+    ("etage_source", "clean__etage_source", "« champ » (Mubawab, Tecnocasa) ou « texte » (ordinal explicite dans le titre / la description)."),
     ("etat_bien", "clean__etat_bien", "État du logement (Mubawab)."),
     ("etat_chantier", "clean__etat_chantier", "État du chantier, programmes neufs (Mubawab)."),
     ("tranche_age", "clean__tranche_age", "Âge du bien par tranche (Mubawab)."),

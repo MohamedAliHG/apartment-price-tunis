@@ -6,7 +6,7 @@ import pandas as pd
 import pytest
 
 from cleaning.duplicates import remove_duplicates
-from cleaning.features import delivery_month, explicit_bool, floor_number
+from cleaning.features import delivery_month, explicit_bool, floor_from_text, floor_number
 from cleaning.location import load_zones
 from cleaning.log import CleaningLog
 from cleaning.price import clean_price
@@ -105,6 +105,24 @@ def test_floor_number(value, expected):
 @pytest.mark.parametrize("value", ["Moyen", "Bas", "Elevé", "Dernier", None])
 def test_floor_without_number_is_missing(value):
     assert np.isnan(floor_number(value))
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("Appartement S+2 au 3ème étage avec ascenseur", 3),
+    ("A vendre s1 borj louzir 3eme étage", 3),
+    ("situé au deuxième étage d'une résidence", 2),
+    ("S+2 1er étage, résidence R+4", 1),                              # R+4 is the building
+    ("appartement S+3 situé au rez-de-chaussée avec jardin", 0),
+    ("S+2 au RDC", 0),
+    ("immeuble de 5 étages", None),                                   # cardinal: the building
+    ("la résidence dispose au rdc d'un local syndic", None),          # ground floor of the building
+    ("Etage de villa, rez de chaussée de villa", None),
+    ("deux appartements au 1er et au 2ème étage", None),              # two values: ambiguous
+    ("au 2ème étage ... situé au 2e étage", 2),                       # same value twice
+])
+def test_floor_from_text(text, expected):
+    value = floor_from_text(text)
+    assert (np.isnan(value) if expected is None else value == expected)
 
 
 def test_delivery_month_and_explicit_bool():
