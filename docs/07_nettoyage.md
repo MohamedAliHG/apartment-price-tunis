@@ -8,6 +8,7 @@ les modèles.
   par ses constats et la règle proposée.
 - **Code** : paquet `cleaning/`, une étape par module ; seuils dans `cleaning/config.py` ; tests dans `tests/test_cleaning.py`.
 - **Commande** : `.venv/Scripts/python -m cleaning.run` (Linux/macOS : `.venv/bin/python`). Le résultat est déterministe.
+- **Suite** : les valeurs manquantes sont traitées ensuite, dans `data/cleaned/data-imputed.csv` ([08](08_imputation.md)).
 
 ---
 
