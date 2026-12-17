@@ -15,11 +15,8 @@ exploration/cache_pilote/fiches/
 data/essais/
 .pytest_cache/
 
-# Données collectées (volumineuses, textes de sites tiers) : partagées hors de git, vérifiables par
-# les empreintes SHA-256 de data/csv/manifeste.json. Les résumés _meta.json, bilans, journaux,
-# dictionnaire, manifeste et LISEZMOI restent versionnés.
-data/raw/**/*.jsonl
-data/csv/*.csv
-!data/csv/dictionnaire_colonnes.csv
+# Données collectées : exports bruts (data/raw/**/*.jsonl) et CSV (data/csv/*.csv) VERSIONNÉS
+# (téléphones et e-mails masqués, vérifiés avant chaque commit ; empreintes dans data/csv/manifeste.json).
+# Sorties console des lancements : sans intérêt.
 data/raw/*.out
 *.tmp
