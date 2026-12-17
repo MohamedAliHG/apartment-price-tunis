@@ -1,0 +1,835 @@
+% Rapport — Projet Data Mining, partie 1 (CRISP-DM)
+% Compilation : pdfLaTeX (Overleaf : téléverser le dossier rapport/ entier). Voir rapport/README.md.
+\documentclass[11pt,a4paper]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figures/}}
+\captionsetup{font=small,labelfont=bf}
+\setlist{itemsep=2pt,topsep=4pt}
+\definecolor{codebg}{HTML}{F5F7FA}
+\lstset{basicstyle=\ttfamily\small,backgroundcolor=\color{codebg},frame=single,rulecolor=\color{gray!40},
+        breaklines=true,columns=fullflexible,literate={é}{{\'e}}1 {è}{{\`e}}1 {à}{{\`a}}1}
+
+% Nom de variable ou de fichier (les « _ » sont acceptés tels quels)
+\newcommand{\var}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\fig}[2][0.95]{\includegraphics[width=#1\linewidth]{#2}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+\hypersetup{pdftitle={Prédiction du prix de vente des appartements du Grand Tunis — Partie 1},
+            pdfauthor={Mohamed Ali Hajam Gabsi, Hazem Khriji, Ahmed Ben Arbia}}
+
+\begin{document}
+
+% =====================================================================================================
+\begin{titlepage}
+\centering
+{\large Université de Carthage\\[2pt]
+Institut National des Sciences Appliquées et de Technologie (INSAT)\par}
+\vspace{1.2cm}
+{\large Module : Machine Learning \& Data Mining\\[2pt] Génie Logiciel — 4\textsuperscript{e} année (GL4)\\[2pt]
+Année universitaire 2026--2027\par}
+\vspace{2.2cm}
+\rule{\linewidth}{0.6pt}\\[0.5cm]
+{\LARGE\bfseries Prédiction du prix de vente\\[4pt] des appartements du Grand Tunis\par}
+\vspace{0.4cm}
+{\Large Projet Data Mining — Partie 1\\[3pt]
+\normalsize Compréhension et préparation des données, analyse descriptive (CRISP-DM)\par}
+\rule{\linewidth}{0.6pt}
+\vspace{2cm}
+
+\begin{minipage}[t]{0.47\linewidth}
+\raggedright\textbf{Réalisé par :}\\[4pt]
+Mohamed Ali Hajam Gabsi\\
+Hazem Khriji\\
+Ahmed Ben Arbia
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\linewidth}
+\raggedleft\textbf{Encadrante :}\\[4pt]
+Mme Sana Hamdi
+\end{minipage}
+
+\vfill
+{\large 17 décembre 2026\par}
+\end{titlepage}
+
+\tableofcontents
+\listoffigures
+\listoftables
+
+% =====================================================================================================
+\chapter*{Introduction}
+\addcontentsline{toc}{chapter}{Introduction}
+
+Le marché immobilier du Grand Tunis (gouvernorats de Tunis, de l'Ariana, de Ben Arous et de la Manouba) n'a pas de
+base de prix publique : acheteurs, vendeurs et agences s'appuient sur des annonces en ligne dispersées entre
+plusieurs sites, aux formats et à la qualité très variables. L'objectif du projet est de \textbf{prédire le prix de
+vente d'un appartement} à partir de ses caractéristiques (surface, pièces, localisation, équipements\dots).
+
+Le projet suit la méthode \textbf{CRISP-DM} (\emph{Cross-Industry Standard Process for Data Mining}) et se déroule en
+deux livrables. Ce rapport couvre la \textbf{partie~1} :
+\begin{enumerate}
+  \item \textbf{compréhension du métier} : problème, périmètre, critères de réussite (chapitre~\ref{ch:metier}) ;
+  \item \textbf{compréhension des données} : sources, collecte, variables, qualité (chapitre~\ref{ch:donnees}) ;
+  \item \textbf{préparation des données} : nettoyage, traitement des valeurs manquantes et construction de
+        variables (chapitre~\ref{ch:preparation}) ;
+  \item \textbf{analyse descriptive} : analyses univariée, bivariée et multivariée, avec une segmentation
+        exploratoire (chapitre~\ref{ch:analyse}).
+\end{enumerate}
+Les phases de \textbf{modélisation}, d'\textbf{évaluation} et de \textbf{déploiement} (application de prédiction)
+font l'objet de la partie~2.
+
+La figure~\ref{fig:pipeline} résume la chaîne de traitement. Toutes les étapes sont reproductibles à partir du dépôt
+du projet (annexe~\ref{an:repro}).
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/pipeline.png}{\fig[1]{pipeline.png}}{%
+  \fbox{\parbox{0.9\linewidth}{\centering\vspace{1cm}
+  Figure à exporter : ouvrir \var{rapport/pipeline.excalidraw} sur excalidraw.com,\\
+  puis \emph{Export image} $\rightarrow$ PNG vers \var{rapport/figures/pipeline.png}.\vspace{1cm}}}}
+\caption{Chaîne de traitement de la partie 1, de la collecte à l'analyse descriptive}
+\label{fig:pipeline}
+\end{figure}
+
+% =====================================================================================================
+\chapter{Compréhension du métier}\label{ch:metier}
+
+\section{Problème et utilisateurs}
+Le prix demandé pour un appartement dépend de sa taille, de son emplacement, de son état et de ses prestations, mais
+les écarts entre annonces comparables sont importants et difficiles à juger sans référence. Un modèle de prédiction
+du prix servirait :
+\begin{itemize}
+  \item à un \textbf{acheteur}, pour savoir si un prix demandé est cohérent avec le marché ;
+  \item à un \textbf{vendeur} ou une \textbf{agence}, pour fixer un prix de mise en vente ;
+  \item à un observateur du marché, pour comparer les quartiers à caractéristiques égales.
+\end{itemize}
+
+\section{Objectif de data mining}
+\begin{itemize}
+  \item \textbf{Tâche} : régression supervisée. La variable cible est le prix demandé en dinars, \var{prix_dt}.
+  \item \textbf{Unité statistique} : une annonce de vente d'appartement (y compris studios, duplex, triplex et
+        penthouses) située dans l'un des quatre gouvernorats du Grand Tunis.
+  \item \textbf{Critères de réussite} (partie 2) : erreur absolue moyenne (MAE, en DT) et erreur relative moyenne
+        (MAPE) estimées par validation croisée, comparées à un modèle de référence simple (prix au m² médian de la
+        zone $\times$ surface).
+\end{itemize}
+
+\section{Contraintes}
+\begin{itemize}
+  \item \textbf{Prix demandés, pas prix de transaction} : les annonces donnent le prix affiché par le vendeur. Aucune
+        source publique ne donne les prix de vente réels.
+  \item \textbf{Respect des sites} : collecte limitée aux pages autorisées par les fichiers \var{robots.txt} (la
+        pagination de Mubawab a fait l'objet d'une autorisation), une requête à la fois par site, 2 à 5~s entre deux
+        requêtes.
+  \item \textbf{Données personnelles} : téléphones, e-mails et noms d'annonceurs ne sont jamais conservés ; les
+        numéros cités dans les textes sont masqués dès la collecte.
+\end{itemize}
+
+% =====================================================================================================
+\chapter{Compréhension des données}\label{ch:donnees}
+
+\section{Sources}
+Cinq sites d'annonces ont été retenus après examen (tableau~\ref{tab:sources}). Deux projets étudiants publiés sur
+GitHub ont aussi été analysés. Leurs défauts (locations comptées comme ventes, nettoyage destructif pendant la
+collecte, absence d'identifiant et de date) ont guidé nos choix de conception.
+
+\begin{table}[H]
+\centering\small
+\caption{Sources de données retenues (observations du 17/12/2026)}\label{tab:sources}
+\begin{tabularx}{\linewidth}{lrL}
+\toprule
+Site & Fiches collectées & Particularités \\
+\midrule
+Mubawab (mubawab.tn) & 3\,302 & le plus riche (état, âge, standing, équipements, GPS) ; $\approx$40\,\% de prix \og à consulter\fg{} \\
+Tayara (tayara.tn) & 2\,883 & catégorie mêlant vente et location ; prix parfois en milliers ; ni équipements ni GPS \\
+Tecnocasa (tecnocasa.tn) & 404 & agence ; GPS exact, année de construction, standing ; ni chambres ni salles de bain \\
+Menzili (menzili.tn) & 164 & liste d'équipements ; pas de date de publication \\
+affare (affare.tn) & 419 & annonces simples ; ni étage, ni équipements détaillés, ni GPS \\
+\midrule
+\textbf{Total} & \textbf{7\,172} & \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Collecte}
+La collecte complète a été faite le \textbf{17 décembre 2026} avec un \emph{spider} Scrapy par site (dossier
+\var{collecte/}). Elle repose sur quatre principes :
+\begin{enumerate}
+  \item \textbf{Rien n'est supprimé à la collecte.} Une location, une villa ou une annonce hors du Grand Tunis est
+        enregistrée avec un statut de contrôle. Le tri est fait au nettoyage, et le brut permet de revenir sur une
+        décision.
+  \item \textbf{Valeurs brutes et provenance.} Chaque valeur est stockée telle que le site la sert, avec l'endroit où
+        elle a été lue (données structurées JSON-LD, champ de la fiche, titre\dots). Quand une même information est
+        lue à plusieurs endroits, toutes les variantes sont gardées et les conflits sont signalés.
+  \item \textbf{Contrôles traçables.} Trois contrôles marquent chaque annonce : \emph{vente} (transaction structurée,
+        mots du titre ; le prix n'intervient jamais), \emph{appartement} (type structuré, mots du titre) et
+        \emph{Grand Tunis} (gouvernorat déclaré, référentiel de localités). Chacun vaut \og oui\fg{}, \og non\fg{} ou
+        \og à vérifier\fg{}, avec la liste des indices qui le justifient.
+  \item \textbf{Aucune donnée personnelle} (voir ci-dessus).
+\end{enumerate}
+
+Les exports bruts (\var{data/raw/<source>/*.jsonl}, une annonce par ligne) sont ensuite aplatis en un fichier CSV par
+source (\var{data/csv/<source>_annonces.csv}), sans aucune correction.
+
+\begin{table}[H]
+\centering\small
+\caption{Bilan de la collecte complète}\label{tab:collecte}
+\begin{tabular}{lrrrrr}
+\toprule
+Source & Fiches & À retenir & Exclues & À vérifier & Couverture \\
+\midrule
+Mubawab & 3\,302 & 3\,151 & 43 & 108 & complète (deux passages) \\
+Tayara & 2\,883 & 918 & 1\,888 & 77 & 30 fiches perdues \\
+Tecnocasa & 404 & 404 & 0 & 0 & complète \\
+Menzili & 164 & 151 & 11 & 2 & complète \\
+affare & 419 & 393 & 7 & 19 & complète \\
+\midrule
+\textbf{Total} & \textbf{7\,172} & \textbf{5\,017} & \textbf{1\,949} & \textbf{206} & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Le tableau~\ref{tab:collecte} donne le bilan par source. Les 1\,888 exclusions de Tayara sont attendues : sa catégorie \og Appartements\fg{} mélange vente et location.
+
+\section{Variables disponibles}
+Le tableau~\ref{tab:variables} présente les variables du jeu final (après préparation, chapitre~\ref{ch:preparation}).
+Les colonnes de traçabilité (\var{url}, \var{fichier_jsonl}, \var{ligne_jsonl}, \var{date_collecte}\dots) permettent
+de retrouver l'enregistrement brut de chaque ligne.
+
+\begin{table}[H]
+\centering\small
+\caption{Variables du jeu de données préparé (\var{data-features.csv})}\label{tab:variables}
+\begin{tabularx}{\linewidth}{lL}
+\toprule
+Rôle & Variables \\
+\midrule
+Cible & \var{prix_dt} : prix demandé (DT) \\
+Taille et typologie & \var{surface_m2}, \var{nb_chambres}, \var{salles_de_bain}, \var{sous_type} (appartement, duplex, triplex, penthouse, studio) \\
+Localisation & \var{gouvernorat} (4), \var{zone} (95 quartiers harmonisés), \var{latitude}, \var{longitude}, \var{gps_precision} \\
+Immeuble et état & \var{etage}, \var{etat_bien} \\
+Équipements (oui / non / inconnu) & \var{ascenseur}, \var{parking}, \var{terrasse}, \var{balcon}, \var{jardin}, \var{piscine}, \var{climatisation}, \var{chauffage}, \var{cuisine_equipee}, \var{securite}, \var{meuble} \\
+Annonce & \var{source}, \var{annonceur_pro}, \var{anciennete_annonce_jours}, \var{nb_images}, \var{titre}, \var{description} \\
+Indicateurs d'imputation & \var{nb_chambres_imputee}, \var{salles_de_bain_imputee}, \var{anciennete_imputee}, \var{coordonnees_imputees}, \var{etage_source} \\
+Variables construites & \var{log_prix} (cible transformée), \var{log_surface}, \var{nb_equipements}, \var{zone_groupee}, \var{sous_type_*}, \var{gouvernorat_*} (section~\ref{sec:features}) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Qualité des données et limites}
+\begin{itemize}
+  \item \textbf{Prix inexploitables} : prix absents (\og à consulter\fg{}, 0, 1), exprimés en milliers (\og 288\fg{}
+        pour 288\,000~DT, \og 375~mdt\fg{}), saisis en millimes, ou loyers mensuels publiés dans une catégorie de vente.
+  \item \textbf{Remplissage très inégal selon la source} : l'état, le standing, l'âge et l'orientation viennent
+        presque uniquement de Mubawab ; Tayara ne publie ni équipements ni coordonnées.
+  \item \textbf{Localisation hétérogène} : \og quartier, ville\fg{} (Mubawab), gouvernorat et délégation (Tayara),
+        région et commune (Tecnocasa), avec 245 graphies différentes pour 95 zones.
+  \item \textbf{Incidents de collecte} : Mubawab a limité le débit (réponses HTTP~429), d'où un second passage
+        l'après-midi ; 30 fiches Tayara, très probablement retirées pendant la collecte, ont été perdues.
+  \item \textbf{Biais de sélection} : uniquement des annonces en ligne actives un jour donné ; poids très inégal des
+        sources.
+\end{itemize}
+
+% =====================================================================================================
+\chapter{Préparation des données}\label{ch:preparation}
+
+\section{Nettoyage}
+Le nettoyage (paquet \var{cleaning/}, commande \var{python -m cleaning.run}) applique des règles mesurées au préalable
+dans sept notebooks d'exploration. Chaque ligne retirée est enregistrée avec la règle qui l'a retirée
+(\var{lignes_retirees.csv}). Le tableau~\ref{tab:nettoyage} en donne le bilan.
+
+\begin{table}[H]
+\centering\small
+\caption{Lignes retirées par règle de nettoyage}\label{tab:nettoyage}
+\begin{tabularx}{\linewidth}{Lrrrrrr}
+\toprule
+Règle & Total & Mubawab & Tayara & Tecnocasa & Menzili & affare \\
+\midrule
+Entrée & 7\,172 & 3\,302 & 2\,883 & 404 & 164 & 419 \\
+Périmètre : exclues (location, autre bien, hors Grand Tunis) & $-$1\,949 & $-$43 & $-$1\,888 & 0 & $-$11 & $-$7 \\
+Périmètre : \og à vérifier\fg{} non reprises & $-$181 & $-$108 & $-$52 & 0 & $-$2 & $-$19 \\
+Prix absent, en euros, d'unité inconnue ou de l'ordre d'un loyer & $-$829 & $-$592 & $-$176 & 0 & $-$8 & $-$53 \\
+Aucune surface valide (20 à 1\,000~m²) & $-$143 & $-$50 & $-$64 & 0 & $-$11 & $-$18 \\
+Prix au m² hors [500 ; 15\,000] DT/m² & $-$5 & $-$2 & $-$3 & & & \\
+Doublons dans une même source & $-$72 & $-$11 & $-$55 & 0 & 0 & $-$6 \\
+\midrule
+\textbf{Sortie} & \textbf{3\,993} & \textbf{2\,496} & \textbf{645} & \textbf{404} & \textbf{132} & \textbf{316} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Principales règles :
+\begin{itemize}
+  \item \textbf{Prix (cible)} : un prix de 11 à 999 est multiplié par 1\,000 seulement si le texte atteste des milliers
+        (\og 205~MD\fg{}, montant cité) et ne parle pas de location (25 cas). Un prix $\geq$ 100 millions est divisé par
+        1\,000, car saisi en millimes (12 cas). Les prix de 1\,000 à 29\,999~DT (loyers) sont retirés.
+  \item \textbf{Surface} : valeur de la fiche si elle est entre 20 et 1\,000~m² ; sinon lue dans le texte quand il en
+        donne une seule (35 cas) ; sinon la ligne est retirée.
+  \item \textbf{Chambres} : \var{nb_chambres} reprend le $n$ de \og S+$n$\fg{} (convention tunisienne : $n$ chambres
+        et un salon) s'il est connu, sinon les chambres déclarées.
+  \item \textbf{Localisation} : gouvernorat normalisé ; zone ramenée à un nom unique par une table de correspondance
+        (245 graphies $\rightarrow$ 95 zones) ; coordonnées hors du Grand Tunis mises à vide.
+  \item \textbf{Étage} : lu dans le texte quand le champ manque et que le texte donne un ordinal sans ambiguïté
+        (\og au 3\textsuperscript{e} étage\fg{}). Sur 688 annonces qui ont les deux, le texte et le champ concordent à
+        94,5\,\%.
+  \item \textbf{Doublons} : même prix, même surface, mêmes chambres, même zone, \emph{et} même description, même titre
+        ou une image commune.
+  \item \textbf{Fuite de la cible} : les variables calculées à partir du prix (prix au m², mensualité, ancien prix)
+        ne sont pas reprises.
+\end{itemize}
+
+\section{Valeurs manquantes}\label{sec:imputation}
+Après nettoyage, 35 variables ont des valeurs manquantes (figure~\ref{fig:manquants}). L'analyse montre qu'elles sont
+presque toutes \textbf{structurelles} : une valeur manque parce que \textbf{le site ne publie pas le champ}, pas par
+oubli. Tayara ne publie aucun équipement ; affare et Tayara aucune coordonnée ; Tecnocasa ni chambres ni salles de
+bain ; Menzili aucune date. Deux principes en découlent :
+\begin{enumerate}
+  \item ne pas inventer une valeur qu'aucune information ne soutient : un équipement inconnu reste
+        \og inconnu\fg{}, sauf si les données montrent que l'absence de mention signifie presque toujours
+        \og absent\fg{} ;
+  \item signaler chaque valeur imputée par un indicateur, pour pouvoir la distinguer d'une valeur observée.
+\end{enumerate}
+
+\begin{figure}[H]
+\centering\fig[0.78]{fig01_manquants.png}
+\caption{Valeurs manquantes par variable avant imputation, et part d'\og inconnu\fg{} restante après}
+\label{fig:manquants}
+\end{figure}
+
+\subsection{Règles d'imputation}
+Le traitement est implémenté dans \var{cleaning/imputation.py} et se lance avec la commande
+\var{python -m cleaning.imputation}. Il produit \var{data/cleaned/data-imputed.csv} selon les règles du
+tableau~\ref{tab:imputation}.
+
+\begin{table}[H]
+\centering\small
+\caption{Règles d'imputation}\label{tab:imputation}
+\begin{tabularx}{\linewidth}{lrLr}
+\toprule
+Variable & Manquant & Règle & Imputées \\
+\midrule
+\var{nb_chambres} & 1,3\,\% & médiane de la tranche de surface (5 quantiles) & 50 \\
+\var{salles_de_bain} & 15\,\% & médiane du groupe chambres $\times$ tranche de surface & 612 \\
+\var{etage} & 40\,\% & médiane du sous-type (penthouse 6, duplex 1, autres 2) & 1\,601 \\
+\var{anciennete_annonce_jours} & 3,3\,\% & médiane globale (99 jours) & 132 \\
+\var{latitude}, \var{longitude} & 25\,\% & centre de la zone, sinon de la délégation, sinon du gouvernorat & 1\,000 \\
+\var{etat_bien}, \var{annonceur_pro} & 41\,\%, 10\,\% & modalité \og inconnu\fg{} & 2\,035 \\
+Équipements (11) & 25 à 92\,\% & valeur du site, sinon texte (section~\ref{sec:texte}), sinon \og inconnu\fg{} & -- \\
+\var{zone} & 0,1\,\% & zone déduite de la délégation & 2 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Une médiane n'est utilisée que pour un groupe d'au moins 10 annonces (3 pour un centre géographique). Sinon, on passe
+au niveau de regroupement supérieur. Le choix des groupes vient des liaisons observées : le nombre de salles de bain
+suit la surface ($\rho = 0{,}65$) et les chambres ($\rho = 0{,}53$). L'étage, lui, n'est lié à aucune variable
+($|\rho| \leq 0{,}09$), mais sa médiane dépend du sous-type.
+
+\textbf{Pas de fuite de la cible} : le prix n'est jamais utilisé pour imputer (un test automatique le vérifie). Les
+statistiques sont apprises par \var{Imputer.fit} et appliquées par \var{Imputer.transform}. En partie~2,
+l'imputation sera donc réapprise sur l'échantillon d'apprentissage de chaque pli de validation croisée.
+
+\subsection{Équipements : lecture du titre et de la description}\label{sec:texte}
+Quand le site ne publie pas un équipement, on cherche une \textbf{négation} (\og sans ascenseur\fg{},
+\og non meublé\fg{} $\rightarrow$ non), puis une \textbf{mention} ($\rightarrow$ oui), puis, pour certains
+équipements, l'\textbf{absence de mention} ($\rightarrow$ non). Ces règles n'ont été retenues qu'après mesure sur les
+annonces où le site publie l'équipement (tableau~\ref{tab:texte}) : une mention vaut \og oui\fg{} si
+$P(\text{oui} \mid \text{mention}) \geq 0{,}80$ ; l'absence de mention vaut \og non\fg{} si
+$P(\text{oui} \mid \text{pas de mention}) \leq 0{,}05$.
+
+\begin{table}[H]
+\centering\small
+\caption{Validation des règles \og texte\fg{} sur les valeurs publiées par les sites}\label{tab:texte}
+\begin{tabular}{lrrrcc}
+\toprule
+Équipement & $P(\text{oui}\mid\text{mention})$ & \shortstack[r]{$P(\text{oui}\mid\text{pas}$\\$\text{de mention})$} & Exactitude & \shortstack{Mention\\$\to$ oui} & \shortstack{Absence\\$\to$ non} \\
+\midrule
+ascenseur & 0,81 & 0,54 & 0,93 & \checkmark & \\
+parking & 0,94 & 0,23 & 0,95 & \checkmark & \\
+terrasse & 0,94 & 0,55 & 0,94 & \checkmark & \\
+balcon & 0,82 & 0,47 & 0,82 & \checkmark & \\
+jardin & \textbf{0,58} & 0,04 & 0,96 & & \checkmark \\
+piscine & 0,97 & 0,02 & 0,98 & \checkmark & \checkmark \\
+climatisation & 0,93 & 0,61 & 0,93 & \checkmark & \\
+chauffage & 1,00 & 0,69 & 1,00 & \checkmark & \\
+cuisine équipée & 0,88 & 0,66 & 0,88 & \checkmark & \\
+sécurité & 0,82 & 0,59 & 0,82 & \checkmark & \\
+meublé & 0,93 & 0,02 & 0,98 & \checkmark & \checkmark \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Le jardin est l'exception : une mention ne suffit pas (\og vue sur jardin\fg{}, \og jardin public\fg{}). Après
+imputation, la part d'\og inconnu\fg{} va de 0\,\% (piscine, meublé) à 27\,\% (terrasse), et atteint 54\,\% pour le
+balcon (figure~\ref{fig:equipements}).
+
+\subsection{Variables retirées}
+Sept variables restent vides à plus de 60\,\% et sont retirées : \var{annee_construction} (90\,\%),
+\var{etat_chantier} (94\,\%), \var{livraison} (94\,\%), \var{orientation} (81\,\%), \var{standing} (84\,\%),
+\var{tranche_age} (68\,\%) et \var{type_sol} (73\,\%). Chacune n'est publiée que par un site (Mubawab ou Tecnocasa) :
+imputer 70 à 94\,\% des valeurs reviendrait à fabriquer la variable. \var{chambres} et \var{s_plus_n} sont retirées
+car \var{nb_chambres} les résume.
+
+\subsection{Effet de l'imputation}
+\begin{figure}[H]
+\centering\fig{fig02_imputation_distributions.png}
+\caption{Distributions des variables numériques imputées : valeurs observées et imputées}
+\label{fig:imputation}
+\end{figure}
+
+L'imputation des salles de bain et des chambres respecte la forme des distributions. Celle de l'étage (40\,\% des
+valeurs) crée un pic artificiel à 2 (figure~\ref{fig:imputation}) : dans l'analyse, l'étage n'est étudié que sur ses
+2\,392 valeurs observées.
+
+\section{Construction de variables}\label{sec:features}
+Dans CRISP-DM, la préparation des données comprend aussi la \textbf{construction de variables} (\emph{construct
+data}). On construit ici les variables du tableau~\ref{tab:features}, dont l'analyse descriptive
+(chapitre~\ref{ch:analyse}) montre l'intérêt. Le code est dans \var{cleaning/feature_engineering.py}. Commande :
+\mbox{\var{python -m cleaning.feature_engineering}}.
+
+\begin{table}[H]
+\centering\small
+\caption{Variables construites}\label{tab:features}
+\begin{tabularx}{\linewidth}{lLL}
+\toprule
+Variable & Définition & Justification \\
+\midrule
+\var{log_prix} & $\ln(\text{prix})$ & cible de modélisation : le prix est très asymétrique, son logarithme presque normal \\
+\var{log_surface} & $\ln(\text{surface})$ & relation linéaire entre $\log$(prix) et $\log$(surface), pente 0,97 \\
+\var{nb_equipements} & nombre d'équipements à \og oui\fg{} (0 à 11, médiane 5) & résume les 11 équipements ; corrélé au prix au m² ($\rho = 0{,}35$) \\
+\var{zone_groupee} & la zone, ou \og Autre <gouvernorat>\fg{} si elle compte moins de 10 annonces & 54 zones sur 95 ont moins de 10 annonces : 95 $\rightarrow$ 45 modalités, 203 annonces regroupées \\
+\var{sous_type_*}, \var{gouvernorat_*} & codage disjonctif (0/1), 5 et 4 colonnes & variables catégorielles utilisables par tous les modèles \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Les indicateurs d'imputation (\var{nb_chambres_imputee}, \var{coordonnees_imputees}\dots) sont déjà des variables
+0/1 et sont conservés.
+
+\textbf{Pas de fuite de la cible.} Chaque variable se calcule ligne par ligne (logarithme, comptage, codage
+disjonctif) ou à partir d'effectifs (regroupement des zones rares) ; le prix n'intervient que dans la cible
+\var{log_prix} elle-même. Le prix au m² n'est pas une variable explicative, car il contient la cible.
+
+\textbf{Laissé pour la partie~2.} L'encodage de la zone par la cible, la standardisation des variables numériques et
+la sélection de variables apprennent quelque chose des données. Ils seront donc appris sur l'échantillon
+d'apprentissage de chaque pli de validation croisée.
+
+\section{Jeu de données final}
+Le jeu préparé (\var{data/cleaned/data-features.csv}) compte \textbf{3\,993 annonces et 61 colonnes}, \textbf{sans
+valeur vide dans les variables explicatives}. Seuls restent vides des champs de métadonnées ou de texte
+(\var{quartier_site}, \var{date_publication}, une description). Les journaux \var{imputation_log.json} et
+\var{feature_engineering_log.json} donnent le nombre de valeurs imputées par règle, les statistiques apprises et
+les variables ajoutées.
+
+% =====================================================================================================
+\chapter{Analyse descriptive}\label{ch:analyse}
+
+L'analyse est faite dans \var{notebooks/07_analyse_descriptive.ipynb} sur le jeu préparé. Conventions :
+\begin{itemize}
+  \item le \textbf{prix au m²} ($\text{prix}/\text{surface}$) sert \emph{uniquement à décrire} : il contient la cible
+        et ne sera jamais une variable explicative ;
+  \item le prix étant très asymétrique, les liaisons sont mesurées par des statistiques de rang (corrélation de
+        Spearman $\rho$) et testées par des tests non paramétriques (Mann-Whitney, Kruskal-Wallis) ;
+  \item l'étage n'est étudié que sur ses valeurs observées, et la carte n'utilise que les coordonnées publiées par
+        les sites.
+\end{itemize}
+
+\section{Vue d'ensemble}
+\begin{figure}[H]
+\centering\fig{fig03_repartition.png}
+\caption{Répartition des annonces par source et par gouvernorat}
+\label{fig:repartition}
+\end{figure}
+
+Le jeu est déséquilibré (figure~\ref{fig:repartition}). Mubawab fournit 62,5\,\% des annonces. Tunis (52\,\%) et
+l'Ariana (34\,\%) dominent, devant Ben Arous (10\,\%) et la Manouba (3\,\%, 127 annonces) : les conclusions sur la
+Manouba sont donc fragiles.
+
+\section{Analyse univariée}
+\subsection{La variable cible}
+\begin{table}[H]
+\centering\small
+\caption{Statistiques descriptives du prix, de son logarithme et du prix au m²}\label{tab:cible}
+\begin{tabular}{lrrr}
+\toprule
+ & Prix (DT) & $\log_{10}$(prix) & Prix au m² (DT/m²) \\
+\midrule
+Moyenne & 430\,150 & 5,56 & 3\,477 \\
+Écart-type & 282\,479 & 0,25 & 1\,406 \\
+Minimum & 50\,000 & 4,70 & 522 \\
+5\textsuperscript{e} centile & 143\,800 & 5,16 & 1\,667 \\
+Médiane & 360\,000 & 5,56 & 3\,261 \\
+95\textsuperscript{e} centile & 950\,000 & 5,98 & 5\,935 \\
+Maximum & 2\,700\,000 & 6,43 & 13\,725 \\
+Coefficient d'asymétrie & 2,37 & 0,12 & 1,31 \\
+Coefficient d'aplatissement & 8,93 & 0,27 & 4,07 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering\fig{fig04_prix_distribution.png}
+\caption{Distribution du prix, de son logarithme, et diagramme quantile-quantile de $\log_{10}$(prix)}
+\label{fig:prix}
+\end{figure}
+
+Le prix médian est de 360\,000~DT (tableau~\ref{tab:cible}) et 90\,\% des annonces sont entre 143\,800 et 950\,000~DT. La distribution est très
+asymétrique à droite (asymétrie 2,37). Son \textbf{logarithme est presque normal} (asymétrie 0,12, coefficient de
+corrélation du diagramme Q-Q $r = 0{,}999$, figure~\ref{fig:prix}) : c'est l'échelle naturelle de la cible. Le prix
+au m² (médiane 3\,261~DT/m², figure~\ref{fig:prixm2}) varie relativement moins que le prix (coefficient de variation
+0,40 contre 0,66).
+
+\begin{figure}[H]
+\centering\fig[0.65]{fig05_prix_m2.png}
+\caption{Distribution du prix au m²}
+\label{fig:prixm2}
+\end{figure}
+
+\subsection{Variables numériques}
+\begin{figure}[H]
+\centering\fig{fig06_numeriques.png}
+\caption{Distributions des variables numériques}
+\label{fig:numeriques}
+\end{figure}
+
+La figure~\ref{fig:numeriques} montre les distributions des variables numériques.
+\begin{itemize}
+  \item \textbf{Surface} : médiane 116~m², 90\,\% des biens entre 56 et 220~m², asymétrique à droite.
+  \item \textbf{Chambres} : S+3 (38\,\%) et S+2 (37\,\%) dominent, devant S+1 (17\,\%).
+  \item \textbf{Salles de bain} : une seule dans 54\,\% des cas.
+  \item \textbf{Étage observé} : médiane 2 (de $-1$ à 20).
+  \item \textbf{Ancienneté de l'annonce} : médiane 99 jours, avec une longue traîne (certaines annonces sont en
+        ligne depuis plusieurs années).
+\end{itemize}
+
+\textbf{Valeurs atypiques.} Selon la règle de l'écart interquartile ($[Q_1 - 1{,}5\,\mathrm{IQR} ;
+Q_3 + 1{,}5\,\mathrm{IQR}]$), 4,6\,\% des prix et 3,6\,\% des surfaces sont atypiques. Ce sont des biens réels
+(penthouses, duplex, biens à La Marsa ou à Gammarth), déjà contrôlés par le nettoyage. Ils sont \textbf{conservés} ;
+le passage au logarithme réduit leur poids.
+
+\subsection{Variables catégorielles}
+\begin{figure}[H]
+\centering\fig{fig07_categorielles.png}
+\caption{Sous-type, état du bien et type d'annonceur}
+\label{fig:categorielles}
+\end{figure}
+
+\begin{figure}[H]
+\centering\fig[0.8]{fig08_equipements.png}
+\caption{Équipements après imputation (\% d'annonces)}
+\label{fig:equipements}
+\end{figure}
+
+\begin{figure}[H]
+\centering\fig[0.62]{fig09_zones.png}
+\caption{Les 20 zones les plus représentées}
+\label{fig:zones}
+\end{figure}
+
+Le jeu compte (figure~\ref{fig:categorielles}) 94\,\% d'appartements \og simples\fg{}, 4\,\% de duplex et environ 1\,\% chacun de triplex, studios et
+penthouses. La piscine (6\,\%) et le meublé (4\,\%) sont rares. L'ascenseur, le parking, la climatisation et la
+cuisine équipée concernent 50 à 64\,\% des annonces. Il y a 95 zones, mais les 20 premières regroupent 82\,\% des
+annonces et 54 zones ont moins de 10 annonces (figure~\ref{fig:zones}).
+
+\section{Analyse bivariée}
+\subsection{Prix et surface}
+\begin{figure}[H]
+\centering\fig[0.62]{fig10_prix_surface.png}
+\caption{Prix selon la surface (échelles logarithmiques)}
+\label{fig:prixsurface}
+\end{figure}
+
+La surface est la variable la plus liée au prix ($\rho = 0{,}73$, figure~\ref{fig:prixsurface}). En échelle log-log, la relation est linéaire avec
+une pente de 0,97 ($R^2 = 0{,}52$) : \textbf{le prix est presque proportionnel à la surface}. Le prix au m² ne dépend
+donc pas de la taille du bien ($\rho = -0{,}02$).
+
+\subsection{Localisation}
+\begin{figure}[H]
+\centering\fig[0.7]{fig11_prix_m2_gouvernorat.png}
+\caption{Prix au m² par gouvernorat}
+\label{fig:gouvernorat}
+\end{figure}
+
+\begin{figure}[H]
+\centering\fig[0.78]{fig12_prix_m2_zones.png}
+\caption{Prix au m² médian et intervalle interquartile par zone (zones d'au moins 25 annonces)}
+\label{fig:zonesprix}
+\end{figure}
+
+\begin{figure}[H]
+\centering\fig[0.62]{fig13_carte_prix_m2.png}
+\caption{Carte des annonces géolocalisées par les sites, colorées selon le prix au m²}
+\label{fig:carte}
+\end{figure}
+
+La localisation fixe le \textbf{prix au m²} :
+\begin{itemize}
+  \item par gouvernorat (figure~\ref{fig:gouvernorat}) : Tunis 3\,750, Ariana 3\,226, Manouba 2\,300 et Ben Arous
+        2\,167~DT/m² en médiane (Kruskal-Wallis : $H = 760$, $p \approx 10^{-164}$) ;
+  \item par zone (figure~\ref{fig:zonesprix}) : l'écart va de 1 à 2,8, des Berges du Lac~2, des Jardins de Carthage
+        et de La Marsa (environ 5\,000~DT/m²) à Radès, El Mourouj et Ben Arous (environ 2\,000~DT/m²) ;
+  \item la carte (figure~\ref{fig:carte}) montre un gradient vers le littoral nord-est (Lac, Carthage, La Marsa,
+        Gammarth) ; le sud (Ben Arous) et l'ouest (Manouba) sont moins chers.
+\end{itemize}
+
+\subsection{Typologie et état}
+\begin{figure}[H]
+\centering\fig{fig14_prix_typologie.png}
+\caption{Prix selon le nombre de chambres et de salles de bain}
+\label{fig:typologie}
+\end{figure}
+
+\begin{table}[H]
+\centering\small
+\caption{Prix médians par sous-type et par état du bien}\label{tab:typologie}
+\begin{tabular}{lrrrr}
+\toprule
+ & Effectif & Prix médian (DT) & Prix au m² médian & Surface médiane (m²) \\
+\midrule
+appartement & 3\,738 & 350\,000 & 3\,217 & 114 \\
+triplex & 43 & 950\,000 & 3\,519 & 254 \\
+duplex & 152 & 690\,000 & 3\,947 & 172 \\
+studio & 31 & 250\,000 & 4\,000 & 50 \\
+penthouse & 29 & 1\,300\,000 & 4\,118 & 224 \\
+\midrule
+jamais habité / rénové & 864 & 420\,000 & 4\,109 & 115 \\
+bon état / habitable & 1\,429 & 375\,000 & 3\,231 & 121 \\
+à rénover & 48 & 255\,000 & 2\,292 & 111 \\
+inconnu (hors Mubawab) & 1\,652 & 312\,000 & 2\,835 & 111 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Les salles de bain ($\rho = 0{,}59$) et les chambres ($\rho = 0{,}45$) suivent la surface
+(figure~\ref{fig:typologie}). Les penthouses, duplex et studios sont plus chers au m² que les appartements
+(tableau~\ref{tab:typologie}). Un bien \og jamais habité / rénové\fg{} se vend 27\,\% plus cher au m² qu'un bien
+\og bon état\fg{}, et un bien \og à rénover\fg{} 29\,\% moins cher. L'\textbf{étage}, en revanche, n'a \textbf{aucun
+lien} avec le prix au m² ($\rho = -0{,}08$ sur les valeurs observées).
+
+\subsection{Équipements}
+\begin{figure}[H]
+\centering\fig[0.75]{fig15_equipements_prix.png}
+\caption{Prix au m² médian avec et sans chaque équipement (test de Mann-Whitney ; n.s. : non significatif au seuil de 5\,\%)}
+\label{fig:equipementsprix}
+\end{figure}
+
+La piscine (+39\,\%), le jardin (+30\,\%) et la climatisation (+23\,\%) vont avec les plus forts écarts de prix au m²
+(figure~\ref{fig:equipementsprix}). Le nombre d'équipements est corrélé au prix au m² ($\rho = 0{,}35$). Ces écarts
+mêlent toutefois l'effet de l'équipement à celui du \textbf{standing et de la zone} : les résidences avec piscine sont
+dans les quartiers chers. Ce sont des \textbf{associations, pas des effets causaux}. La terrasse ne montre pas d'écart
+significatif ; le balcon va même avec un prix au m² un peu plus bas ($-10$\,\%, mais seulement 105 annonces
+\og non\fg{}).
+
+\subsection{Effet de la source}
+\begin{figure}[H]
+\centering\fig[0.7]{fig16_source.png}
+\caption{Prix au m² par site source}
+\label{fig:source}
+\end{figure}
+
+Le prix au m² médian de Mubawab est 28\,\% plus élevé que celui des autres sites (figure~\ref{fig:source}). Mais
+\textbf{à zone égale}, l'écart médian de chaque source à la médiane de sa zone n'est que de $-5{,}5$\,\% (Tecnocasa) à
+$+1{,}6$\,\% (Mubawab, Menzili). La différence vient donc surtout du fait que Mubawab couvre davantage les zones
+chères.
+
+\subsection{Corrélations entre variables numériques}
+\begin{figure}[H]
+\centering\fig[0.7]{fig17_correlations.png}
+\caption{Matrice des corrélations de Spearman (valeurs observées)}
+\label{fig:correlations}
+\end{figure}
+
+Les variables les plus corrélées au prix sont la surface (0,71), les salles de bain (0,59), les chambres (0,43), le
+nombre d'équipements (0,40) et les coordonnées (longitude 0,37, latitude 0,33) ; l'étage ne l'est pas
+(figure~\ref{fig:correlations}). Deux familles de variables se dégagent : la \textbf{taille} (surface, salles de
+bain, chambres), corrélée au prix total mais pas au prix au m², et la \textbf{position} (longitude, latitude),
+corrélée surtout au prix au m² (0,47 et 0,36). Surface, chambres et salles de bain sont aussi fortement corrélées
+entre elles ($\rho$ de 0,59 à 0,77).
+
+\section{Analyse multivariée}
+\subsection{Matrice de nuages de points}
+\begin{figure}[H]
+\centering\fig[0.68]{fig18_scatter_matrix.png}
+\caption{Matrice de nuages de points (échantillon de 1\,500 annonces dont l'étage est observé)}
+\label{fig:scattermatrix}
+\end{figure}
+
+La matrice (figure~\ref{fig:scattermatrix}) confirme la relation linéaire entre $\log$(prix) et $\log$(surface), la
+forte liaison entre surface, chambres et salles de bain, et l'absence de structure pour l'étage.
+
+\subsection{Analyse en composantes principales}
+L'ACP porte sur huit variables actives centrées-réduites qui décrivent le logement et l'annonce, \textbf{sans le
+prix} : $\log$(surface), chambres, salles de bain, latitude, longitude, nombre d'équipements, ancienneté de l'annonce
+et nombre de photos. Le logarithme du prix et le prix au m² sont projetés comme \textbf{variables supplémentaires}.
+
+\begin{figure}[H]
+\centering\fig{fig19_acp.png}
+\caption{ACP : éboulis des valeurs propres et cercle des corrélations du premier plan}
+\label{fig:acp}
+\end{figure}
+
+\begin{table}[H]
+\centering\small
+\caption{Corrélations des variables avec les trois premiers axes de l'ACP}\label{tab:acp}
+\begin{tabular}{lrrr}
+\toprule
+Variable & F1 (31,4\,\%) & F2 (18,6\,\%) & F3 (11,7\,\%) \\
+\midrule
+$\log$(surface) & \textbf{0,87} & $-0{,}27$ & 0,04 \\
+salles de bain & \textbf{0,81} & $-0{,}14$ & 0,00 \\
+chambres & \textbf{0,76} & $-0{,}49$ & 0,04 \\
+nombre d'équipements & 0,45 & \textbf{0,53} & $-0{,}07$ \\
+ancienneté de l'annonce & 0,29 & \textbf{0,55} & 0,13 \\
+longitude & 0,18 & \textbf{0,49} & \textbf{0,71} \\
+latitude & 0,23 & \textbf{0,46} & $-$\textbf{0,61} \\
+nombre de photos & 0,37 & 0,35 & $-0{,}18$ \\
+\midrule
+$\log$(prix) (suppl.) & \textbf{0,75} & 0,14 & 0,05 \\
+prix au m² (suppl.) & 0,11 & \textbf{0,45} & 0,08 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Deux axes ont une valeur propre supérieure à 1 (critère de Kaiser) et résument 50\,\% de l'inertie
+(figure~\ref{fig:acp}, tableau~\ref{tab:acp}) :
+\begin{itemize}
+  \item \textbf{F1 (31\,\%) est un axe de taille} (surface, salles de bain, chambres). Le logarithme du prix est
+        porté par F1 (0,75).
+  \item \textbf{F2 (19\,\%) est un axe de position et de qualité de l'annonce} (coordonnées, équipements,
+        ancienneté, photos). Le prix au m² est porté par F2 (0,45), et presque pas par F1 (0,11).
+\end{itemize}
+L'ACP résume le chapitre : \textbf{la taille fixe le prix total, la position et le niveau de prestations fixent le prix
+au m²}.
+
+\subsection{Segmentation exploratoire par k-means}
+À titre descriptif, on recherche des groupes de logements avec l'algorithme des k-means (centres mobiles) appliqué
+aux mêmes variables actives que l'ACP. Le nombre de groupes est choisi avec l'indice de silhouette et la méthode du
+coude, pour $k$ de 2 à 10.
+
+\begin{figure}[H]
+\centering\fig[0.85]{fig20_choix_k.png}
+\caption{Choix du nombre de groupes : inertie intra-classe et indice de silhouette}
+\label{fig:choixk}
+\end{figure}
+
+L'indice de silhouette reste \textbf{faible pour tout $k$} (de 0,15 à 0,20, maximum pour $k = 2$,
+figure~\ref{fig:choixk}) et la courbe d'inertie ne présente pas de coude net. Il n'y a donc \textbf{pas de groupes
+naturels bien séparés} : le marché est un continuum. Les deux segments obtenus coupent l'axe F1, c'est-à-dire la
+taille (figure~\ref{fig:segments}, tableau~\ref{tab:segments}).
+
+\begin{figure}[H]
+\centering\fig[0.68]{fig21_segments_acp.png}
+\caption{Segments k-means ($k = 2$) projetés sur le premier plan de l'ACP}
+\label{fig:segments}
+\end{figure}
+
+\begin{table}[H]
+\centering\small
+\caption{Profil des segments (médianes ; le prix est une variable illustrative)}\label{tab:segments}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Segment & Effectif & Surface & Chambres & Équip. & Prix (DT) & Prix/m² & Ben Arous + Manouba \\
+\midrule
+1 : compacts & 1\,971 & 85 & 2 & 4 & 255\,600 & 3\,000 & 22\,\% \\
+2 : spacieux & 2\,022 & 146 & 3 & 6 & 499\,000 & 3\,458 & 5\,\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Vu la faible silhouette, cette segmentation reste un outil de description et n'est pas retenue comme résultat de
+modélisation.
+
+\section{Synthèse de l'analyse}
+\begin{enumerate}
+  \item \textbf{Cible} : prix très asymétrique, logarithme presque normal. Il faut modéliser $\log$(prix) et
+        exprimer les erreurs en DT après retour à l'échelle d'origine.
+  \item \textbf{Variables les plus explicatives} : la surface, puis la localisation (zone, gouvernorat, coordonnées),
+        puis les salles de bain, les chambres, l'état du bien, le sous-type et les équipements de standing (piscine,
+        jardin, climatisation, ascenseur, parking).
+  \item \textbf{Variables peu informatives} : étage, meublé, balcon, ancienneté de l'annonce, nombre de photos.
+  \item \textbf{Structure} : deux dimensions principales, la taille et la position ; pas de segments naturels.
+\end{enumerate}
+
+% =====================================================================================================
+\chapter*{Conclusion et perspectives}
+\addcontentsline{toc}{chapter}{Conclusion et perspectives}
+
+La partie~1 a produit un jeu de données original et traçable de \textbf{3\,993 annonces de vente d'appartements du
+Grand Tunis}, collecté sur cinq sites le 17~décembre~2026, nettoyé par des règles mesurées et documentées, puis
+complété par une imputation prudente qui signale chaque valeur imputée. L'analyse descriptive montre que le prix est
+d'abord déterminé par la \textbf{surface} (le prix est presque proportionnel à la surface) et que la
+\textbf{localisation} fixe le niveau du prix au m², qui varie du simple à près du triple entre les quartiers.
+
+\paragraph{Conséquences pour la partie 2.}
+\begin{itemize}
+  \item Modéliser $\log$(prix) ; comparer des modèles linéaires (avec $\log$(surface)) et des modèles à base
+        d'arbres, avec un modèle de référence \og prix au m² médian de la zone $\times$ surface\fg{}.
+  \item \textbf{Colinéarité} surface / chambres / salles de bain : à surveiller (régularisation) pour les modèles
+        linéaires.
+  \item \textbf{Zone} : les zones rares sont déjà regroupées (45 modalités, section~\ref{sec:features}) ; reste à
+        encoder \var{zone_groupee}, par la cible ou en codage disjonctif, à l'intérieur de la validation croisée.
+  \item \textbf{Source} : garder la source comme variable de contrôle et vérifier les erreurs par source (Mubawab
+        représente 62,5\,\% des données).
+  \item \textbf{Imputation} (section~\ref{sec:imputation}) : la réapprendre sur l'échantillon d'apprentissage de
+        chaque pli, pour éviter toute fuite.
+\end{itemize}
+
+\paragraph{Limites.} Les prix sont des \textbf{prix demandés} et non des prix de vente ; la collecte est un instantané
+d'une journée ; une partie des coordonnées sont approximatives (centre du quartier) ; les doublons \emph{entre}
+sources ne sont pas traités ; les règles de périmètre n'ont pas été validées de façon indépendante.
+
+% =====================================================================================================
+\appendix
+\chapter{Reproduction des résultats}\label{an:repro}
+
+Le dépôt contient le code, les données brutes et transformées, les notebooks et les tests (151 tests automatisés).
+Sous Windows (Linux/macOS : \var{.venv/bin/python}) :
+
+\begin{lstlisting}
+python -m venv .venv
+.venv/Scripts/python -m pip install -r requirements.txt
+.venv/Scripts/python -m cleaning.run          # data/csv     -> data/cleaned/data-cleaned.csv
+.venv/Scripts/python -m cleaning.imputation   # data-cleaned -> data/cleaned/data-imputed.csv
+.venv/Scripts/python -m cleaning.feature_engineering   # -> data/cleaned/data-features.csv
+.venv/Scripts/python -m pytest                # tests
+cd notebooks
+../.venv/Scripts/jupyter-nbconvert --to notebook --execute --inplace 07_analyse_descriptive.ipynb
+\end{lstlisting}
+
+\begin{table}[H]
+\centering\small
+\caption{Organisation du dépôt}
+\begin{tabularx}{\linewidth}{lL}
+\toprule
+Dossier & Contenu \\
+\midrule
+\var{collecte/}, \var{immo/}, \var{config/} & spiders Scrapy, extraction et contrôles, configuration de la collecte \\
+\var{data/raw/} & exports bruts JSONL et bilans de collecte \\
+\var{data/csv/} & un CSV par source, dictionnaire des colonnes \\
+\var{cleaning/} & nettoyage (\var{run.py}), imputation (\var{imputation.py}), construction de variables (\var{feature_engineering.py}) \\
+\var{data/cleaned/} & jeux nettoyé, imputé et final (\var{data-features.csv}), dictionnaires, journaux \\
+\var{notebooks/} & exploration (00 à 06) et analyse descriptive (07) \\
+\var{docs/} & documentation de chaque étape (01 à 09) \\
+\var{tests/} & tests automatisés \\
+\var{rapport/} & ce rapport, ses figures et le schéma de la chaîne de traitement \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\end{document}
