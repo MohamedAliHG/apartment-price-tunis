@@ -1,0 +1,25 @@
+{
+ "entree": "data/cleaned/data-imputed.csv",
+ "sortie": "data/cleaned/data-features.csv",
+ "lignes": 3993,
+ "colonnes": 61,
+ "colonnes_ajoutees": [
+  "log_prix",
+  "log_surface",
+  "nb_equipements",
+  "zone_groupee",
+  "sous_type_appartement",
+  "sous_type_duplex",
+  "sous_type_penthouse",
+  "sous_type_studio",
+  "sous_type_triplex",
+  "gouvernorat_ariana",
+  "gouvernorat_ben_arous",
+  "gouvernorat_manouba",
+  "gouvernorat_tunis"
+ ],
+ "MIN_ZONE": 10,
+ "zones_avant": 95,
+ "zones_apres": 45,
+ "annonces_dans_zones_regroupees": 203
+}
