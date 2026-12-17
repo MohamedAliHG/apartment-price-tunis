@@ -1,0 +1,66 @@
+{
+ "source": "menzili",
+ "type_collecte": "pilote",
+ "horodatage_export": "20261217-084043",
+ "version_schema": "0.2",
+ "version_extracteur": "0.2",
+ "version_regles": "0.2",
+ "parametres": {
+  "delai_s": 2,
+  "graine_temoins": 2026,
+  "exclusion": "67 annonces de mise au point",
+  "pagination_mubawab": "autorisée par le groupe (:p:N)"
+ },
+ "pages_de_liste": [
+  {
+   "strate": "perimetre",
+   "zone": "tunis",
+   "page": 3,
+   "url": "https://www.menzili.tn/vente/appartement/tunis?page=3",
+   "statut_http": 200,
+   "cartes_sur_la_page": 24,
+   "compteur_site": 83,
+   "nombre": "toutes",
+   "date_telechargement": "2026-12-17T08:23:44Z"
+  },
+  {
+   "strate": "temoin",
+   "zone": "tunis-location",
+   "page": 1,
+   "url": "https://www.menzili.tn/location/appartement/tunis",
+   "statut_http": 200,
+   "cartes_sur_la_page": 26,
+   "compteur_site": 290,
+   "nombre": 3,
+   "date_telechargement": "2026-12-17T08:24:07Z"
+  },
+  {
+   "strate": "temoin",
+   "zone": "sousse",
+   "page": 1,
+   "url": "https://www.menzili.tn/vente/appartement/sousse",
+   "statut_http": 200,
+   "cartes_sur_la_page": 26,
+   "compteur_site": 39,
+   "nombre": 2,
+   "date_telechargement": "2026-12-17T08:24:09Z"
+  },
+  {
+   "strate": "temoin",
+   "zone": "tunis-villa",
+   "page": 1,
+   "url": "https://www.menzili.tn/vente/villa/tunis",
+   "statut_http": 200,
+   "cartes_sur_la_page": 26,
+   "compteur_site": 37,
+   "nombre": 2,
+   "date_telechargement": "2026-12-17T08:24:13Z"
+  }
+ ],
+ "fiches_exportees": 30,
+ "erreurs": [],
+ "decisions": {
+  "retenir": 22,
+  "exclure": 8
+ }
+}

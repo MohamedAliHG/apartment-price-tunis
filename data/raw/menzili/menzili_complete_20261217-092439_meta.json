@@ -1,0 +1,224 @@
+{
+ "source": "menzili",
+ "mode": "complete",
+ "horodatage": "20261217-092439",
+ "debut": "2026-12-17T09:24:39Z",
+ "fin": "2026-12-17T09:31:41Z",
+ "raison_fin": "finished",
+ "versions": {
+  "schema": "0.2",
+  "extracteur": "0.3",
+  "regles": "0.3"
+ },
+ "parametres": {
+  "delai_s": 2.0,
+  "requetes_simultanees_par_site": 1,
+  "limite_annonces": null,
+  "limite_pages_par_depart": 200,
+  "robots_txt": "respecté"
+ },
+ "departs": [
+  {
+   "zone": "Tunis",
+   "url": "https://www.menzili.tn/vente/appartement/tunis"
+  },
+  {
+   "zone": "Ariana",
+   "url": "https://www.menzili.tn/vente/appartement/ariana"
+  },
+  {
+   "zone": "Ben Arous",
+   "url": "https://www.menzili.tn/vente/appartement/ben-arous"
+  },
+  {
+   "zone": "Manouba",
+   "url": "https://www.menzili.tn/vente/appartement/manouba"
+  }
+ ],
+ "sans_fiches": false,
+ "couverture_par_recherche": {
+  "Tunis": {
+   "compteur_site": 83,
+   "annonces_distinctes_vues": 80,
+   "pages_lues": 5
+  },
+  "Ariana": {
+   "compteur_site": 49,
+   "annonces_distinctes_vues": 48,
+   "pages_lues": 3
+  },
+  "Ben Arous": {
+   "compteur_site": 28,
+   "annonces_distinctes_vues": 28,
+   "pages_lues": 3
+  },
+  "Manouba": {
+   "compteur_site": 8,
+   "annonces_distinctes_vues": 8,
+   "pages_lues": 2
+  }
+ },
+ "pages": [
+  {
+   "zone": "Tunis",
+   "page": 1,
+   "url": "https://www.menzili.tn/vente/appartement/tunis",
+   "cartes": 26,
+   "nouvelles_pour_la_recherche": 26,
+   "nouvelles_pour_la_source": 26,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 1,
+   "url": "https://www.menzili.tn/vente/appartement/ariana",
+   "cartes": 26,
+   "nouvelles_pour_la_recherche": 26,
+   "nouvelles_pour_la_source": 26,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 1,
+   "url": "https://www.menzili.tn/vente/appartement/ben-arous",
+   "cartes": 26,
+   "nouvelles_pour_la_recherche": 26,
+   "nouvelles_pour_la_source": 26,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Manouba",
+   "page": 1,
+   "url": "https://www.menzili.tn/vente/appartement/manouba",
+   "cartes": 8,
+   "nouvelles_pour_la_recherche": 8,
+   "nouvelles_pour_la_source": 8,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 2,
+   "url": "https://www.menzili.tn/vente/appartement/tunis?page=2",
+   "cartes": 24,
+   "nouvelles_pour_la_recherche": 23,
+   "nouvelles_pour_la_source": 23,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 2,
+   "url": "https://www.menzili.tn/vente/appartement/ariana?page=2",
+   "cartes": 23,
+   "nouvelles_pour_la_recherche": 22,
+   "nouvelles_pour_la_source": 22,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 2,
+   "url": "https://www.menzili.tn/vente/appartement/ben-arous?page=2",
+   "cartes": 2,
+   "nouvelles_pour_la_recherche": 2,
+   "nouvelles_pour_la_source": 2,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Manouba",
+   "page": 2,
+   "url": "https://www.menzili.tn/vente/appartement/manouba?page=2",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 3,
+   "url": "https://www.menzili.tn/vente/appartement/tunis?page=3",
+   "cartes": 24,
+   "nouvelles_pour_la_recherche": 22,
+   "nouvelles_pour_la_source": 22,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 2
+  },
+  {
+   "zone": "Ariana",
+   "page": 3,
+   "url": "https://www.menzili.tn/vente/appartement/ariana?page=3",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 3,
+   "url": "https://www.menzili.tn/vente/appartement/ben-arous?page=3",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 4,
+   "url": "https://www.menzili.tn/vente/appartement/tunis?page=4",
+   "cartes": 9,
+   "nouvelles_pour_la_recherche": 9,
+   "nouvelles_pour_la_source": 9,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 5,
+   "url": "https://www.menzili.tn/vente/appartement/tunis?page=5",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  }
+ ],
+ "bilan": {
+  "pages_liste": 13,
+  "cartes_vues": 168,
+  "doublons_ignores": 0,
+  "repetitions_meme_recherche": 4,
+  "fiches_demandees": 164,
+  "fiches_exportees": 164
+ },
+ "decisions_perimetre": {
+  "retenir": 151,
+  "exclure": 11,
+  "a_verifier": 2
+ },
+ "qualite_prix": {
+  "exploitable": 155,
+  "absent": 7,
+  "a_verifier": 2
+ },
+ "arret_pagination": [
+  "Manouba : page 2 vide (fin des résultats)",
+  "Ariana : page 3 vide (fin des résultats)",
+  "Ben Arous : page 3 vide (fin des résultats)",
+  "Tunis : page 5 vide (fin des résultats)"
+ ],
+ "annonces_indisponibles": [],
+ "erreurs": [],
+ "stats_scrapy": {
+  "downloader/request_count": 178,
+  "downloader/response_count": 178,
+  "elapsed_time_seconds": 421.44796225999926
+ }
+}

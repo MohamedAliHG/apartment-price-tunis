@@ -1,0 +1,239 @@
+localite;delegation;gouvernorat;statut
+# Référentiel initial localité -> délégation -> gouvernorat.
+# STATUT « hypothese » : établi à partir de connaissances générales, NON vérifié sur une source officielle
+# (découpage administratif INS / ministère de l'Intérieur). À valider et compléter avant le nettoyage.
+# Délégation vide = rattachement à la délégation incertain, gouvernorat jugé fiable.
+# Les lignes de gouvernorats hors périmètre servent à détecter les mentions hors Grand Tunis.
+# Gouvernorats séparés par « | » = homonyme (ex. Cité Olympique existe à El Menzah et à Radès) :
+# la localité est signalée mais n'est utilisée ni pour décider ni pour détecter un conflit.
+# v0.3 : « El Menzah » seul est homonyme (délégation El Menzah à Tunis ; El Menzah 5 à 9 dans l'Ariana) ;
+# variantes ajoutées après le pilote : Boumhal, Hammam Chatt, Manzah, Jardin d'el Menzah, Hergla.
+tunis;;Tunis;hypothese
+tunis ville;;Tunis;hypothese
+bab el bhar;Bab El Bhar;Tunis;hypothese
+lafayette;Bab El Bhar;Tunis;hypothese
+la fayette;Bab El Bhar;Tunis;hypothese
+centre ville tunis;;Tunis;hypothese
+bab souika;Bab Souika;Tunis;hypothese
+medina de tunis;Médina;Tunis;hypothese
+carthage;Carthage;Tunis;hypothese
+sidi bou said;Carthage;Tunis;hypothese
+salammbo;Carthage;Tunis;hypothese
+cite el khadra;Cité El Khadra;Tunis;hypothese
+el khadra;Cité El Khadra;Tunis;hypothese
+el khadhra;Cité El Khadra;Tunis;hypothese
+djebel jelloud;Djebel Jelloud;Tunis;hypothese
+el kabaria;El Kabaria;Tunis;hypothese
+el menzah;;Tunis|Ariana;hypothese
+menzah;;Tunis|Ariana;hypothese
+manzah;;Tunis|Ariana;hypothese
+menzah 1;El Menzah;Tunis;hypothese
+el menzah 1;El Menzah;Tunis;hypothese
+menzah 2;El Menzah;Tunis;hypothese
+menzah 3;El Menzah;Tunis;hypothese
+menzah 4;El Menzah;Tunis;hypothese
+el menzah 2;El Menzah;Tunis;hypothese
+el menzah 3;El Menzah;Tunis;hypothese
+el menzah 2;El Menzah;Tunis;hypothese
+menzah 3;El Menzah;Tunis;hypothese
+menzah 4;El Menzah;Tunis;hypothese
+el menzah 2;El Menzah;Tunis;hypothese
+el menzah 3;El Menzah;Tunis;hypothese
+el manar;El Menzah;Tunis;hypothese
+manar;El Menzah;Tunis;hypothese
+manar 1;El Menzah;Tunis;hypothese
+manar 2;El Menzah;Tunis;hypothese
+el manar 1;El Menzah;Tunis;hypothese
+el manar 2;El Menzah;Tunis;hypothese
+cite olympique;;Tunis|Ben Arous;hypothese
+mutuelleville;;Tunis;hypothese
+belvedere;;Tunis;hypothese
+montfleury;;Tunis;hypothese
+centre urbain nord;;Tunis;hypothese
+el omrane;El Omrane;Tunis;hypothese
+el omrane superieur;El Omrane Supérieur;Tunis;hypothese
+el ouardia;El Ouardia;Tunis;hypothese
+ettahrir;Ettahrir;Tunis;hypothese
+ezzouhour;Ezzouhour;Tunis;hypothese
+hrairia;Hraïria;Tunis;hypothese
+sejoumi;Séjoumi;Tunis;hypothese
+sidi el bechir;Sidi El Béchir;Tunis;hypothese
+sidi hassine;Sidi Hassine;Tunis;hypothese
+la goulette;La Goulette;Tunis;hypothese
+berges du lac;;Tunis;hypothese
+les berges du lac;;Tunis;hypothese
+lac 1;;Tunis;hypothese
+lac 2;;Tunis;hypothese
+berges du lac 1;;Tunis;hypothese
+berges du lac 2;;Tunis;hypothese
+les berges du lac 1;;Tunis;hypothese
+les berges du lac 2;;Tunis;hypothese
+la marsa;La Marsa;Tunis;hypothese
+marsa;La Marsa;Tunis;hypothese
+gammarth;La Marsa;Tunis;hypothese
+ain zaghouan;La Marsa;Tunis;hypothese
+ain zaghouane;La Marsa;Tunis;hypothese
+ain zaghouen;La Marsa;Tunis;hypothese
+bhar lazreg;La Marsa;Tunis;hypothese
+sidi daoud;La Marsa;Tunis;hypothese
+aouina;;Tunis;hypothese
+el aouina;;Tunis;hypothese
+l aouina;;Tunis;hypothese
+laouina;;Tunis;hypothese
+laaouina;;Tunis;hypothese
+cite el wahat;;Tunis;hypothese
+le kram;Le Kram;Tunis;hypothese
+kram;Le Kram;Tunis;hypothese
+jardins de carthage;Le Kram;Tunis;hypothese
+jardin de carthage;Le Kram;Tunis;hypothese
+les jardins de carthage;Le Kram;Tunis;hypothese
+le bardo;Le Bardo;Tunis;hypothese
+bardo;Le Bardo;Tunis;hypothese
+ariana;;Ariana;hypothese
+ariana ville;Ariana Ville;Ariana;hypothese
+ariana centre;Ariana Ville;Ariana;hypothese
+ariana superieur;Ariana Ville;Ariana;hypothese
+riadh el andalous;Ariana Ville;Ariana;hypothese
+riadh al andalous;Ariana Ville;Ariana;hypothese
+riadh andalous;Ariana Ville;Ariana;hypothese
+riadh landalous;Ariana Ville;Ariana;hypothese
+ennasr;Ariana Ville;Ariana;hypothese
+cite ennasr;Ariana Ville;Ariana;hypothese
+ennasr 1;Ariana Ville;Ariana;hypothese
+ennasr 2;Ariana Ville;Ariana;hypothese
+cite ennasr 1;Ariana Ville;Ariana;hypothese
+cite ennasr 2;Ariana Ville;Ariana;hypothese
+menzah 5;Ariana Ville;Ariana;hypothese
+menzah 6;Ariana Ville;Ariana;hypothese
+menzah 7;Ariana Ville;Ariana;hypothese
+menzah 7bis;Ariana Ville;Ariana;hypothese
+menzah 8;Ariana Ville;Ariana;hypothese
+menzah 9;Ariana Ville;Ariana;hypothese
+menzah 9a;Ariana Ville;Ariana;hypothese
+menzah 9b;Ariana Ville;Ariana;hypothese
+menzah 9c;Ariana Ville;Ariana;hypothese
+el menzah 5;Ariana Ville;Ariana;hypothese
+el menzah 6;Ariana Ville;Ariana;hypothese
+el menzah 7;Ariana Ville;Ariana;hypothese
+el menzah 8;Ariana Ville;Ariana;hypothese
+el menzah 9;Ariana Ville;Ariana;hypothese
+el menzah 9a;Ariana Ville;Ariana;hypothese
+el menzah 9b;Ariana Ville;Ariana;hypothese
+el menzah 9c;Ariana Ville;Ariana;hypothese
+el menzah 7bis;Ariana Ville;Ariana;hypothese
+el menzah 7 bis;Ariana Ville;Ariana;hypothese
+menzah 7 bis;Ariana Ville;Ariana;hypothese
+manzah 5;Ariana Ville;Ariana;hypothese
+manzah 6;Ariana Ville;Ariana;hypothese
+manzah 7;Ariana Ville;Ariana;hypothese
+manzah 8;Ariana Ville;Ariana;hypothese
+manzah 9;Ariana Ville;Ariana;hypothese
+manzah 9c;Ariana Ville;Ariana;hypothese
+jardins d el menzah;;Ariana;hypothese
+jardins el menzah;;Ariana;hypothese
+les jardins el menzah;;Ariana;hypothese
+les jardins el menzah 2;;Ariana;hypothese
+jardins d el menzah 2;;Ariana;hypothese
+jardin d el menzah;;Ariana;hypothese
+jardin el menzah;;Ariana;hypothese
+jardin d el menzah 1;;Ariana;hypothese
+jardin d el menzah 2;;Ariana;hypothese
+jardins el menzah 1;;Ariana;hypothese
+jardins el menzah 2;;Ariana;hypothese
+cite nozha;Ariana Ville;Ariana;hypothese
+nozha;Ariana Ville;Ariana;hypothese
+el ghazela;Raoued;Ariana;hypothese
+ghazela;Raoued;Ariana;hypothese
+cite el ghazela;Raoued;Ariana;hypothese
+pole technologique;Raoued;Ariana;hypothese
+enkhilette;;Ariana;hypothese
+raoued;Raoued;Ariana;hypothese
+la soukra;La Soukra;Ariana;hypothese
+soukra;La Soukra;Ariana;hypothese
+la soukra ville;La Soukra;Ariana;hypothese
+nouvelle soukra;La Soukra;Ariana;hypothese
+la nouvelle soukra;La Soukra;Ariana;hypothese
+chotrana;La Soukra;Ariana;hypothese
+borj louzir;La Soukra;Ariana;hypothese
+sidi frej;La Soukra;Ariana;hypothese
+mnihla;Mnihla;Ariana;hypothese
+ettadhamen;Ettadhamen;Ariana;hypothese
+kalaat el andalous;Kalâat el-Andalous;Ariana;hypothese
+sidi thabet;Sidi Thabet;Ariana;hypothese
+ben arous;Ben Arous;Ben Arous;hypothese
+bou mhel;Bou Mhel el-Bassatine;Ben Arous;hypothese
+boumhel;Bou Mhel el-Bassatine;Ben Arous;hypothese
+bou mhel bassatine;Bou Mhel el-Bassatine;Ben Arous;hypothese
+bou mhel el bassatine;Bou Mhel el-Bassatine;Ben Arous;hypothese
+boumhal;Bou Mhel el-Bassatine;Ben Arous;hypothese
+bou mhal;Bou Mhel el-Bassatine;Ben Arous;hypothese
+boumhal el bassatine;Bou Mhel el-Bassatine;Ben Arous;hypothese
+boumhal el basatine;Bou Mhel el-Bassatine;Ben Arous;hypothese
+bou mhel el basatine;Bou Mhel el-Bassatine;Ben Arous;hypothese
+el mourouj;El Mourouj;Ben Arous;hypothese
+mourouj;El Mourouj;Ben Arous;hypothese
+ezzahra;Ezzahra;Ben Arous;hypothese
+ezzahra ville;Ezzahra;Ben Arous;hypothese
+fouchana;Fouchana;Ben Arous;hypothese
+hammam chott;Hammam Chott;Ben Arous;hypothese
+hammam chatt;Hammam Chott;Ben Arous;hypothese
+hammam echatt;Hammam Chott;Ben Arous;hypothese
+borj cedria;Hammam Chott;Ben Arous;hypothese
+hammam lif;Hammam Lif;Ben Arous;hypothese
+mohamedia;Mohamedia;Ben Arous;hypothese
+medina jedida;Medina Jedida;Ben Arous;hypothese
+madina jadida;Medina Jedida;Ben Arous;hypothese
+nouvelle medina;Medina Jedida;Ben Arous;hypothese
+la nouvelle medina;Medina Jedida;Ben Arous;hypothese
+nouvelle madina;Medina Jedida;Ben Arous;hypothese
+megrine;Mégrine;Ben Arous;hypothese
+mornag;Mornag;Ben Arous;hypothese
+rades;Radès;Ben Arous;hypothese
+chouchet rades;Radès;Ben Arous;hypothese
+choucha;Radès;Ben Arous;hypothese
+rades meliane;Radès;Ben Arous;hypothese
+manouba;;Manouba;hypothese
+la manouba;Manouba;Manouba;hypothese
+manouba ville;Manouba;Manouba;hypothese
+manouba centre;Manouba;Manouba;hypothese
+mannouba;Manouba;Manouba;hypothese
+sidi amor;Manouba;Manouba;hypothese
+cite les oranges;Manouba;Manouba;hypothese
+cite les orangers;Manouba;Manouba;hypothese
+cite orange;Manouba;Manouba;hypothese
+sprols;Manouba;Manouba;hypothese
+den den;Den Den;Manouba;hypothese
+denden;Den Den;Manouba;hypothese
+danden;Den Den;Manouba;hypothese
+douar hicher;Douar Hicher;Manouba;hypothese
+el battan;El Battan;Manouba;hypothese
+jedaida;Jedaida;Manouba;hypothese
+mornaguia;Mornaguia;Manouba;hypothese
+oued ellil;Oued Ellil;Manouba;hypothese
+tebourba;Tebourba;Manouba;hypothese
+sousse;;Sousse;hypothese
+hergla;;Sousse;hypothese
+sahloul;;Sousse;hypothese
+kantaoui;;Sousse;hypothese
+chott mariem;;Sousse;hypothese
+chatt mariem;;Sousse;hypothese
+chatt meriem;;Sousse;hypothese
+hammam sousse;;Sousse;hypothese
+hergla;;Sousse;hypothese
+hammamet;;Nabeul;hypothese
+yasmine hammamet;;Nabeul;hypothese
+nabeul;;Nabeul;hypothese
+kelibia;;Nabeul;hypothese
+korba;;Nabeul;hypothese
+monastir;;Monastir;hypothese
+mahdia;;Mahdia;hypothese
+sfax;;Sfax;hypothese
+bizerte;;Bizerte;hypothese
+kairouan;;Kairouan;hypothese
+djerba;;Médenine;hypothese
+gabes;;Gabès;hypothese
+gafsa;;Gafsa;hypothese
+zaghouan;;Zaghouan;hypothese
+beja;;Béja;hypothese
+jendouba;;Jendouba;hypothese
+tozeur;;Tozeur;hypothese

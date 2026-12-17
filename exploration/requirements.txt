@@ -1,0 +1,2 @@
+# Les dépendances du projet sont dans requirements.txt (racine). L'exploration n'utilise que parsel.
+-r ../requirements.txt

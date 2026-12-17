@@ -1,0 +1,491 @@
+{
+ "_methode": "Étiquetage manuel des 67 fiches de l'échantillon, établi en lisant titre, description et champs structurés, avant l'écriture des règles de contrôle. Valeurs : oui / non / a_verifier (cas limite). Les conflits de gouvernorat reposent sur le référentiel de localités (hypothèse à valider).",
+ "etiquettes": {
+  "8044306": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8438334": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8357862": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8308360": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Duplex (entrée indépendante) : inclus selon la règle P1, marqué duplex"
+  },
+  "8443552": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8346412": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Titre sans type (« Une terrasse royale ») ; description : appartement S+3 en rez-de-jardin"
+  },
+  "8426077": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8413804": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8111784": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "7974145": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "non",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "« Complexe résidentiel » de 500 m² (immeuble entier), pas un appartement"
+  },
+  "8408798": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8358031": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8461232": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Duplex S+3 neuf : inclus selon la règle P1, marqué duplex"
+  },
+  "8439843": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "7924079": {
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": true,
+   "note": "« El Menzah 9 » situé à Tunis par Mubawab ; El Menzah 9 relève du gouvernorat de l'Ariana (référentiel, hypothèse à valider)"
+  },
+  "6b22d19783ada23b4719b827": {
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": true,
+   "note": "Déclaré Tunis/Tunis ; description : La Nouvelle Soukra (Ariana)"
+  },
+  "6b22cddb6e3f411b920ff3d3": {
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": true,
+   "note": "Déclaré Tunis/Tunis ; titre : Nouvelle Médina (Ben Arous)"
+  },
+  "6b22d0e9d9a026896d947d69": {
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": true,
+   "note": "Vente réelle (titre « A VENDRE », 375 000) mais champ transaction « À Louer » : erreur du champ structuré ; une règle prudente doit renvoyer à vérification ; délégation déclarée L Aouina (Tunis) mais accroche de la description : La Nouvelle Soukra (Ariana) — même critère que 6b22d197 (correction faite avant l'exécution des règles)"
+  },
+  "6b237cd7d9a026896d94ab7d": {
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location 750 DT/mois"
+  },
+  "6b16cab0920e23c64e93e3d9": {
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b22c22bd9a026896d9477f9": {
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b22c1b183ada23b4719b241": {
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b2379ba83ada23b4719e512": {
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location 750 DT/mois"
+  },
+  "6b22bfcf6e3f411b920fee9e": {
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b227455d9a026896d945dd8": {
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b22cdf2d9a026896d947c71": {
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b22f46d83ada23b4719c8ae": {
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Vente ; prix 185 = 185 000 DT (unité en milliers)"
+  },
+  "6b1dab246e3f411b920e5ae2": {
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6ad6330eedf59475163ca1f1": {
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b16783f967dc94f142d33a9": {
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6ad22c0405d5690b8c1253cc": {
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "« a louer », 1 200 DT"
+  },
+  "74286": {
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "74526": {
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "74304": {
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "74130": {
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "71966": {
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "73957": {
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "65333": {
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "70157": {
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "72096": {
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "74289": {
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "60262": {
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "74383": {
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtkfgh6m002b10bexe44rtvi": {
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "non",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Villa / maison en pierre classée « Appartement »"
+  },
+  "cmwj7ncav002urrin0mpbm5tv": {
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmxf4kb3e00fef3u6ku6cggmf": {
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmwj0dius006y1m9jjvvcfxx1": {
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmus996tw02k9tvlte7rmzffz": {
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmv8n6dab00md3nvy6bx8gic7": {
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmvs8xoml00e711czchwkhe6q": {
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmvma0rgf002i10k4lav45pow": {
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmvtdovem00pbbx6r04a974p6": {
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmvsjjb96004aaaktfavqajex": {
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmvpq192k00h44m6xz5falkk8": {
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmu717lo804btxf0h7ighqyn0": {
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "269764": {
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "265852": {
+   "source": "affare",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "« A louer un duplex », 7 000 : location dans la catégorie vente"
+  },
+  "270881": {
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "270148": {
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": true,
+   "note": "« Manar 1 » déclaré Ariana ; El Manar relève du gouvernorat de Tunis (référentiel, hypothèse à valider)"
+  },
+  "271004": {
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "270911": {
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "270222": {
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Titre « A vendre » sans type ; catégorie appartements ; description : appartements"
+  },
+  "270519": {
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "270224": {
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "268422": {
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "255118": {
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "268942": {
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "a_verifier",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "« Étage de villa » : cas limite, à trancher par la règle de périmètre (P2)"
+  }
+ }
+}

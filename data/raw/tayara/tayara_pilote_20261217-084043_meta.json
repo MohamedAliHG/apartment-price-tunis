@@ -1,0 +1,72 @@
+{
+ "source": "tayara",
+ "type_collecte": "pilote",
+ "horodatage_export": "20261217-084043",
+ "version_schema": "0.2",
+ "version_extracteur": "0.2",
+ "version_regles": "0.2",
+ "parametres": {
+  "delai_s": 2,
+  "graine_temoins": 2026,
+  "exclusion": "67 annonces de mise au point",
+  "pagination_mubawab": "autorisée par le groupe (:p:N)"
+ },
+ "pages_de_liste": [
+  {
+   "strate": "perimetre",
+   "zone": "ariana",
+   "page": 2,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=2",
+   "statut_http": 200,
+   "cartes_sur_la_page": 30,
+   "compteur_site": 827,
+   "nombre": "toutes",
+   "date_telechargement": "2026-12-17T08:23:33Z"
+  },
+  {
+   "strate": "perimetre",
+   "zone": "la-manouba",
+   "page": 2,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/la-manouba/?page=2",
+   "statut_http": 200,
+   "cartes_sur_la_page": 30,
+   "compteur_site": 60,
+   "nombre": "toutes",
+   "date_telechargement": "2026-12-17T08:23:36Z"
+  },
+  {
+   "strate": "temoin",
+   "zone": "nabeul",
+   "page": 1,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/nabeul/",
+   "statut_http": 200,
+   "cartes_sur_la_page": 30,
+   "compteur_site": 328,
+   "nombre": 3,
+   "date_telechargement": "2026-12-17T08:23:55Z"
+  },
+  {
+   "strate": "temoin",
+   "zone": "tunis-maisons",
+   "page": 1,
+   "url": "https://www.tayara.tn/listing/c/immobilier/maisons-et-villas/l/tunis/",
+   "statut_http": 200,
+   "cartes_sur_la_page": 30,
+   "compteur_site": 670,
+   "nombre": 3,
+   "date_telechargement": "2026-12-17T08:23:58Z"
+  }
+ ],
+ "fiches_exportees": 65,
+ "erreurs": [
+  {
+   "url": "https://www.tayara.tn/item/6b2253ad83ada23b4719894d/",
+   "erreur": "annonce indisponible : page sans adDetails (annonce retirée : redirection vers une page de liste)"
+  }
+ ],
+ "decisions": {
+  "retenir": 21,
+  "exclure": 38,
+  "a_verifier": 6
+ }
+}

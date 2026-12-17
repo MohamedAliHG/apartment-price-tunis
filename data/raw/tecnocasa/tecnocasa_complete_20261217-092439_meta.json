@@ -1,0 +1,346 @@
+{
+ "source": "tecnocasa",
+ "mode": "complete",
+ "horodatage": "20261217-092439",
+ "debut": "2026-12-17T09:24:39Z",
+ "fin": "2026-12-17T10:14:12Z",
+ "raison_fin": "finished",
+ "versions": {
+  "schema": "0.2",
+  "extracteur": "0.3",
+  "regles": "0.3"
+ },
+ "parametres": {
+  "delai_s": 2.0,
+  "requetes_simultanees_par_site": 1,
+  "limite_annonces": null,
+  "limite_pages_par_depart": 200,
+  "robots_txt": "respecté"
+ },
+ "departs": [
+  {
+   "zone": "Grand Tunis",
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html"
+  }
+ ],
+ "sans_fiches": false,
+ "couverture_par_recherche": {
+  "Grand Tunis": {
+   "compteur_site": 405,
+   "annonces_distinctes_vues": 405,
+   "pages_lues": 28
+  }
+ },
+ "pages": [
+  {
+   "zone": "Grand Tunis",
+   "page": 1,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 2,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-2",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 3,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-3",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 4,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-4",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 5,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-5",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 6,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-6",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 7,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-7",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 8,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-8",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 9,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-9",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 10,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-10",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 11,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-11",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 12,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-12",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 13,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-13",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 14,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-14",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 15,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-15",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 16,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-16",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 17,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-17",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 18,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-18",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 19,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-19",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 20,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-20",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 21,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-21",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 22,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-22",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 23,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-23",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 24,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-24",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 25,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-25",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 26,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-26",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 27,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-27",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Grand Tunis",
+   "page": 28,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-28",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 15
+  }
+ ],
+ "bilan": {
+  "pages_liste": 28,
+  "cartes_vues": 420,
+  "doublons_ignores": 0,
+  "repetitions_meme_recherche": 15,
+  "fiches_demandees": 405,
+  "fiches_exportees": 404
+ },
+ "decisions_perimetre": {
+  "retenir": 404
+ },
+ "qualite_prix": {
+  "exploitable": 404
+ },
+ "arret_pagination": [
+  "Grand Tunis : page 28 sans annonce nouvelle pour cette recherche (page répétée par le site)"
+ ],
+ "annonces_indisponibles": [
+  {
+   "url": "https://www.tecnocasa.tn/vendre/appartement/grand-tunis/la-soukra/65169.html",
+   "motif": "HTTP 404"
+  }
+ ],
+ "erreurs": [],
+ "stats_scrapy": {
+  "downloader/request_count": 465,
+  "downloader/response_count": 434,
+  "retry/count": 31,
+  "elapsed_time_seconds": 2972.4771069649996
+ }
+}

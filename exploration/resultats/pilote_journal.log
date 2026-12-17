@@ -1,0 +1,67 @@
+2026-12-17 09:23:30,610 INFO liste perimetre mubawab ben-arous p2 -> 200, 33 cartes, compteur site 263
+2026-12-17 09:23:33,496 INFO liste perimetre tayara ariana p2 -> 200, 30 cartes, compteur site 827
+2026-12-17 09:23:36,325 INFO liste perimetre tayara la-manouba p2 -> 200, 30 cartes, compteur site 60
+2026-12-17 09:23:39,327 INFO liste perimetre tecnocasa grand-tunis p3 -> 200, 15 cartes, compteur site 404
+2026-12-17 09:23:44,080 INFO liste perimetre menzili tunis p3 -> 200, 24 cartes, compteur site 83
+2026-12-17 09:23:46,871 INFO liste perimetre affare ariana p2 -> 200, 30 cartes, compteur site 195
+2026-12-17 09:23:49,846 INFO liste temoin mubawab hammamet p1 -> 200, 33 cartes, compteur site 305
+2026-12-17 09:23:52,836 INFO liste temoin mubawab tunis-location p1 -> 200, 33 cartes, compteur site 904
+2026-12-17 09:23:55,710 INFO liste temoin tayara nabeul p1 -> 200, 30 cartes, compteur site 328
+2026-12-17 09:23:58,482 INFO liste temoin tayara tunis-maisons p1 -> 200, 30 cartes, compteur site 670
+2026-12-17 09:24:01,474 INFO liste temoin tecnocasa grand-tunis-location p1 -> 200, 15 cartes, compteur site 320
+2026-12-17 09:24:04,512 INFO liste temoin tecnocasa sousse p1 -> 200, 15 cartes, compteur site 165
+2026-12-17 09:24:07,229 INFO liste temoin menzili tunis-location p1 -> 200, 26 cartes, compteur site 290
+2026-12-17 09:24:09,989 INFO liste temoin menzili sousse p1 -> 200, 26 cartes, compteur site 39
+2026-12-17 09:24:13,085 INFO liste temoin menzili tunis-villa p1 -> 200, 26 cartes, compteur site 37
+2026-12-17 09:24:15,866 INFO liste temoin affare sousse p1 -> 200, 30 cartes, compteur site 480
+2026-12-17 09:24:19,776 INFO liste temoin affare tunis-location p1 -> 200, 30 cartes, compteur site 1256
+2026-12-17 09:24:22,655 INFO liste temoin affare tunis-maison p1 -> 200, 30 cartes, compteur site 90
+2026-12-17 09:24:31,669 INFO sélection perimetre mubawab ben-arous : 33 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,673 INFO sélection perimetre tayara ariana : 30 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,679 INFO sélection perimetre tayara la-manouba : 30 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,681 INFO sélection perimetre tecnocasa grand-tunis : 15 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,692 INFO sélection perimetre menzili tunis : 23 fiches (1 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,695 INFO sélection perimetre affare ariana : 30 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,720 INFO sélection temoin mubawab hammamet : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,749 INFO sélection temoin mubawab tunis-location : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,756 INFO sélection temoin tayara nabeul : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,760 INFO sélection temoin tayara tunis-maisons : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,761 INFO sélection temoin tecnocasa grand-tunis-location : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,763 INFO sélection temoin tecnocasa sousse : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,775 INFO sélection temoin menzili tunis-location : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,787 INFO sélection temoin menzili sousse : 2 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,798 INFO sélection temoin menzili tunis-villa : 2 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,801 INFO sélection temoin affare sousse : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,804 INFO sélection temoin affare tunis-location : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:24:31,807 INFO sélection temoin affare tunis-maison : 2 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:29:37,044 ERROR échec https://www.tecnocasa.tn/vendre/appartement/grand-tunis/la-manouba/73566.html : The read operation timed out
+2026-12-17 09:30:27,932 ERROR échec https://www.tecnocasa.tn/vendre/appartement/grand-tunis/bou-mhel-el-bassatine/74219.html : The read operation timed out
+2026-12-17 09:31:02,880 ERROR échec https://www.tecnocasa.tn/vendre/appartement/grand-tunis/jardins-de-carthage/74087.html : The read operation timed out
+2026-12-17 09:31:35,336 ERROR échec https://www.tecnocasa.tn/vendre/appartement/grand-tunis/ennasr/73348.html : The read operation timed out
+2026-12-17 09:35:34,300 ERROR échec https://www.tecnocasa.tn/louer/appartement/grand-tunis/aouina/74541.html : The read operation timed out
+2026-12-17 09:36:16,794 ERROR échec https://www.tecnocasa.tn/vendre/appartement/sousse/sahloul/72915.html : The read operation timed out
+2026-12-17 09:37:02,142 INFO fiches : Counter({('tayara', 200): 66, ('mubawab', 200): 39, ('affare', 200): 38, ('menzili', 200): 30, ('tecnocasa', 200): 15, ('tecnocasa', 'The read operation timed out'): 6})
+2026-12-17 09:37:07,543 ERROR extraction https://www.tayara.tn/item/6b2253ad83ada23b4719894d/ : KeyError('adDetails')
+2026-12-17 09:37:30,123 INFO sélection perimetre mubawab ben-arous : 33 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,129 INFO sélection perimetre tayara ariana : 30 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,134 INFO sélection perimetre tayara la-manouba : 30 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,136 INFO sélection perimetre tecnocasa grand-tunis : 15 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,148 INFO sélection perimetre menzili tunis : 23 fiches (1 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,151 INFO sélection perimetre affare ariana : 30 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,184 INFO sélection temoin mubawab hammamet : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,216 INFO sélection temoin mubawab tunis-location : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,222 INFO sélection temoin tayara nabeul : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,227 INFO sélection temoin tayara tunis-maisons : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,229 INFO sélection temoin tecnocasa grand-tunis-location : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,231 INFO sélection temoin tecnocasa sousse : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,243 INFO sélection temoin menzili tunis-location : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,256 INFO sélection temoin menzili sousse : 2 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,269 INFO sélection temoin menzili tunis-villa : 2 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,272 INFO sélection temoin affare sousse : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,275 INFO sélection temoin affare tunis-location : 3 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:30,277 INFO sélection temoin affare tunis-maison : 2 fiches (0 cartes exclues : mise au point ou doublon)
+2026-12-17 09:37:54,033 INFO fiches : Counter({('tayara', 200): 66, ('mubawab', 200): 39, ('affare', 200): 38, ('menzili', 200): 30, ('tecnocasa', 200): 21})
+2026-12-17 09:38:01,146 WARNING annonce indisponible https://www.tayara.tn/item/6b2253ad83ada23b4719894d/ : page sans adDetails (annonce retirée : redirection vers une page de liste)
+2026-12-17 09:40:42,941 WARNING annonce indisponible https://www.tayara.tn/item/6b2253ad83ada23b4719894d/ : page sans adDetails (annonce retirée : redirection vers une page de liste)
+2026-12-17 09:50:41,256 WARNING annonce indisponible https://www.tayara.tn/item/6b2253ad83ada23b4719894d/ : page sans adDetails (annonce retirée : redirection vers une page de liste)
+2026-12-17 09:52:47,342 WARNING annonce indisponible https://www.tayara.tn/item/6b2253ad83ada23b4719894d/ : page sans adDetails (annonce retirée : redirection vers une page de liste)

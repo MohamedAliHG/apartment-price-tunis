@@ -1,0 +1,218 @@
+[
+ {
+  "source": "mubawab",
+  "zone": "tunis-et-banlieue-nord",
+  "page": 1,
+  "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre",
+  "fichier": "cache/listes/mubawab__tunis-et-banlieue-nord__p1.html",
+  "date_telechargement": "2026-12-17T06:24:11Z",
+  "statut_http": 200
+ },
+ {
+  "source": "mubawab",
+  "zone": "ariana",
+  "page": 1,
+  "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre",
+  "fichier": "cache/listes/mubawab__ariana__p1.html",
+  "date_telechargement": "2026-12-17T06:26:30Z",
+  "statut_http": 200
+ },
+ {
+  "source": "mubawab",
+  "zone": "ben-arous",
+  "page": 1,
+  "url": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre",
+  "fichier": "cache/listes/mubawab__ben-arous__p1.html",
+  "date_telechargement": "2026-12-17T06:26:34Z",
+  "statut_http": 200
+ },
+ {
+  "source": "mubawab",
+  "zone": "la-manouba",
+  "page": 1,
+  "url": "https://www.mubawab.tn/fr/st/la-manouba/appartements-a-vendre",
+  "fichier": "cache/listes/mubawab__la-manouba__p1.html",
+  "date_telechargement": "2026-12-17T06:24:17Z",
+  "statut_http": 200
+ },
+ {
+  "source": "mubawab",
+  "zone": "tunis-ville",
+  "page": 1,
+  "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre",
+  "fichier": "cache/listes/mubawab__tunis-ville__p1.html",
+  "date_telechargement": "2026-12-17T06:24:09Z",
+  "statut_http": 200
+ },
+ {
+  "source": "mubawab",
+  "zone": "tunis-ville",
+  "page": 2,
+  "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:2",
+  "fichier": "cache/listes/mubawab__tunis-ville__p2.html",
+  "date_telechargement": "2026-12-17T06:49:40Z",
+  "statut_http": 200
+ },
+ {
+  "source": "tayara",
+  "zone": "tunis",
+  "page": 1,
+  "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/",
+  "fichier": "cache/listes/tayara__tunis__p1.html",
+  "date_telechargement": "2026-12-17T06:28:16Z",
+  "statut_http": 200
+ },
+ {
+  "source": "tayara",
+  "zone": "tunis",
+  "page": 2,
+  "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=2",
+  "fichier": "cache/listes/tayara__tunis__p2.html",
+  "date_telechargement": "2026-12-17T06:28:59Z",
+  "statut_http": 200
+ },
+ {
+  "source": "tayara",
+  "zone": "ariana",
+  "page": 1,
+  "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/",
+  "fichier": "cache/listes/tayara__ariana__p1.html",
+  "date_telechargement": "2026-12-17T06:29:05Z",
+  "statut_http": 200
+ },
+ {
+  "source": "tayara",
+  "zone": "ben-arous",
+  "page": 1,
+  "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/",
+  "fichier": "cache/listes/tayara__ben-arous__p1.html",
+  "date_telechargement": "2026-12-17T06:29:09Z",
+  "statut_http": 200
+ },
+ {
+  "source": "tayara",
+  "zone": "la-manouba",
+  "page": 1,
+  "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/la-manouba/",
+  "fichier": "cache/listes/tayara__la-manouba__p1.html",
+  "date_telechargement": "2026-12-17T06:29:12Z",
+  "statut_http": 200
+ },
+ {
+  "source": "tecnocasa",
+  "zone": "grand-tunis",
+  "page": 1,
+  "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html",
+  "fichier": "cache/listes/tecnocasa__grand-tunis__p1.html",
+  "date_telechargement": "2026-12-17T06:29:43Z",
+  "statut_http": 200
+ },
+ {
+  "source": "tecnocasa",
+  "zone": "grand-tunis",
+  "page": 2,
+  "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-2",
+  "fichier": "cache/listes/tecnocasa__grand-tunis__p2.html",
+  "date_telechargement": "2026-12-17T06:54:59Z",
+  "statut_http": 200
+ },
+ {
+  "source": "menzili",
+  "zone": "tunis",
+  "page": 1,
+  "url": "https://www.menzili.tn/vente/appartement/tunis",
+  "fichier": "cache/listes/menzili__tunis__p1.html",
+  "date_telechargement": "2026-12-17T06:27:17Z",
+  "statut_http": 200
+ },
+ {
+  "source": "menzili",
+  "zone": "tunis",
+  "page": 2,
+  "url": "https://www.menzili.tn/vente/appartement/tunis?page=2",
+  "fichier": "cache/listes/menzili__tunis__p2.html",
+  "date_telechargement": "2026-12-17T06:54:55Z",
+  "statut_http": 200
+ },
+ {
+  "source": "menzili",
+  "zone": "ariana",
+  "page": 1,
+  "url": "https://www.menzili.tn/vente/appartement/ariana",
+  "fichier": "cache/listes/menzili__ariana__p1.html",
+  "date_telechargement": "2026-12-17T06:27:20Z",
+  "statut_http": 200
+ },
+ {
+  "source": "menzili",
+  "zone": "ben-arous",
+  "page": 1,
+  "url": "https://www.menzili.tn/vente/appartement/ben-arous",
+  "fichier": "cache/listes/menzili__ben-arous__p1.html",
+  "date_telechargement": "2026-12-17T06:27:23Z",
+  "statut_http": 200
+ },
+ {
+  "source": "menzili",
+  "zone": "manouba",
+  "page": 1,
+  "url": "https://www.menzili.tn/vente/appartement/manouba",
+  "fichier": "cache/listes/menzili__manouba__p1.html",
+  "date_telechargement": "2026-12-17T06:27:25Z",
+  "statut_http": 200
+ },
+ {
+  "source": "affare",
+  "zone": "tunis",
+  "page": 1,
+  "url": "https://www.affare.tn/petites-annonces/tunis/vente-appartement",
+  "fichier": "cache/listes/affare__tunis__p1.html",
+  "date_telechargement": "2026-12-17T06:31:04Z",
+  "statut_http": 200
+ },
+ {
+  "source": "affare",
+  "zone": "tunis",
+  "page": 2,
+  "url": "https://www.affare.tn/petites-annonces/tunis/vente-appartement?o=2",
+  "fichier": "cache/listes/affare__tunis__p2.html",
+  "date_telechargement": "2026-12-17T07:01:14Z",
+  "statut_http": 200
+ },
+ {
+  "source": "affare",
+  "zone": "tunis",
+  "page": 3,
+  "url": "https://www.affare.tn/petites-annonces/tunis/vente-appartement?o=3",
+  "fichier": "cache/listes/affare__tunis__p3.html",
+  "date_telechargement": "2026-12-17T07:01:17Z",
+  "statut_http": 200
+ },
+ {
+  "source": "affare",
+  "zone": "ariana",
+  "page": 1,
+  "url": "https://www.affare.tn/petites-annonces/ariana/vente-appartement",
+  "fichier": "cache/listes/affare__ariana__p1.html",
+  "date_telechargement": "2026-12-17T06:31:07Z",
+  "statut_http": 200
+ },
+ {
+  "source": "affare",
+  "zone": "ben-arous",
+  "page": 1,
+  "url": "https://www.affare.tn/petites-annonces/ben-arous/vente-appartement",
+  "fichier": "cache/listes/affare__ben-arous__p1.html",
+  "date_telechargement": "2026-12-17T06:31:10Z",
+  "statut_http": 200
+ },
+ {
+  "source": "affare",
+  "zone": "manouba",
+  "page": 1,
+  "url": "https://www.affare.tn/petites-annonces/manouba/vente-appartement",
+  "fichier": "cache/listes/affare__manouba__p1.html",
+  "date_telechargement": "2026-12-17T06:31:13Z",
+  "statut_http": 200
+ }
+]

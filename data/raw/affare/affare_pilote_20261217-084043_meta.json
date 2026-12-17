@@ -1,0 +1,78 @@
+{
+ "source": "affare",
+ "type_collecte": "pilote",
+ "horodatage_export": "20261217-084043",
+ "version_schema": "0.2",
+ "version_extracteur": "0.2",
+ "version_regles": "0.2",
+ "parametres": {
+  "delai_s": 2,
+  "graine_temoins": 2026,
+  "exclusion": "67 annonces de mise au point",
+  "pagination_mubawab": "autorisée par le groupe (:p:N)"
+ },
+ "pages_de_liste": [
+  {
+   "strate": "perimetre",
+   "zone": "ariana",
+   "page": 2,
+   "url": "https://www.affare.tn/petites-annonces/ariana/vente-appartement?o=2",
+   "statut_http": 200,
+   "cartes_sur_la_page": 30,
+   "compteur_site": 195,
+   "nombre": "toutes",
+   "date_telechargement": "2026-12-17T08:23:46Z"
+  },
+  {
+   "strate": "temoin",
+   "zone": "sousse",
+   "page": 1,
+   "url": "https://www.affare.tn/petites-annonces/sousse/vente-appartement",
+   "statut_http": 200,
+   "cartes_sur_la_page": 30,
+   "compteur_site": 480,
+   "nombre": 3,
+   "date_telechargement": "2026-12-17T08:24:15Z"
+  },
+  {
+   "strate": "temoin",
+   "zone": "tunis-location",
+   "page": 1,
+   "url": "https://www.affare.tn/petites-annonces/tunis/location-appartement",
+   "statut_http": 200,
+   "cartes_sur_la_page": 30,
+   "compteur_site": 1256,
+   "nombre": 3,
+   "date_telechargement": "2026-12-17T08:24:19Z"
+  },
+  {
+   "strate": "temoin",
+   "zone": "tunis-maison",
+   "page": 1,
+   "url": "https://www.affare.tn/petites-annonces/tunis/vente-maison",
+   "statut_http": 200,
+   "cartes_sur_la_page": 30,
+   "compteur_site": 90,
+   "nombre": 2,
+   "date_telechargement": "2026-12-17T08:24:22Z"
+  }
+ ],
+ "fiches_exportees": 38,
+ "erreurs": [],
+ "decisions": {
+  "retenir": 29,
+  "a_verifier": 1,
+  "exclure": 8
+ },
+ "corrections": [
+  {
+   "date": "2026-12-17T11:37:56Z",
+   "transformation": "T5 corrigé : masquage des numéros au format international collé (+216XXXXXXXX, 00216XXXXXXXX)",
+   "script": "collecte/masquage_correctif.py",
+   "annonces_corrigees": 1,
+   "valeurs_champs": 1,
+   "valeurs_variantes": 1,
+   "note": "champs de texte libre et leurs copies dans variantes ; aucune autre valeur modifiée"
+  }
+ ]
+}

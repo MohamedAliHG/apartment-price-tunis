@@ -1,0 +1,3240 @@
+{
+ "version_regles": "0.3",
+ "exports": {},
+ "erreurs_collecte": [
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id_carte": "6b2253ad83ada23b4719894d",
+   "url": "https://www.tayara.tn/item/6b2253ad83ada23b4719894d/",
+   "zone": "ariana",
+   "fichier": "cache_pilote/fiches/tayara/835eab5964.html",
+   "statut_http": 200,
+   "url_finale": "https://www.tayara.tn/item/6b2253ad83ada23b4719894d/",
+   "date_telechargement": "2026-12-17T08:37:30Z",
+   "erreur": "annonce indisponible : page sans adDetails (annonce retirée : redirection vers une page de liste)"
+  }
+ ],
+ "bilan": {
+  "perimetre": {
+   "mubawab": {
+    "collectees": 33,
+    "retenir": 32,
+    "prix_exploitable": 26,
+    "utilisable_modele": 26,
+    "prix_absent": 7,
+    "a_verifier": 1
+   },
+   "tayara": {
+    "collectees": 59,
+    "retenir": 21,
+    "prix_exploitable": 23,
+    "utilisable_modele": 20,
+    "exclure": 32,
+    "prix_absent": 8,
+    "prix_a_verifier": 28,
+    "a_verifier": 6
+   },
+   "tecnocasa": {
+    "collectees": 15,
+    "retenir": 15,
+    "prix_exploitable": 15,
+    "utilisable_modele": 15
+   },
+   "menzili": {
+    "collectees": 23,
+    "retenir": 22,
+    "prix_exploitable": 21,
+    "utilisable_modele": 20,
+    "prix_absent": 2,
+    "exclure": 1
+   },
+   "affare": {
+    "collectees": 30,
+    "retenir": 29,
+    "prix_absent": 5,
+    "utilisable_modele": 23,
+    "prix_exploitable": 24,
+    "prix_a_verifier": 1,
+    "a_verifier": 1
+   }
+  },
+  "temoin": {
+   "mubawab": {
+    "collectees": 6,
+    "exclure": 6,
+    "prix_exploitable": 3,
+    "utilisable_modele": 0,
+    "prix_a_verifier": 3
+   },
+   "tayara": {
+    "collectees": 6,
+    "exclure": 6,
+    "prix_exploitable": 2,
+    "utilisable_modele": 0,
+    "prix_a_verifier": 3,
+    "prix_absent": 1
+   },
+   "tecnocasa": {
+    "collectees": 6,
+    "exclure": 6,
+    "prix_a_verifier": 3,
+    "utilisable_modele": 0,
+    "prix_exploitable": 3
+   },
+   "menzili": {
+    "collectees": 7,
+    "exclure": 7,
+    "prix_a_verifier": 4,
+    "utilisable_modele": 0,
+    "prix_exploitable": 3
+   },
+   "affare": {
+    "collectees": 8,
+    "exclure": 8,
+    "prix_exploitable": 4,
+    "utilisable_modele": 0,
+    "prix_absent": 2,
+    "prix_a_verifier": 2
+   }
+  }
+ },
+ "comparaison": {
+  "perimetre": {
+   "mubawab/vente": {
+    "correct": 33
+   },
+   "mubawab/appartement": {
+    "correct": 33
+   },
+   "mubawab/grand_tunis": {
+    "correct": 33
+   },
+   "mubawab/decision": {
+    "correct": 33
+   },
+   "mubawab/conflit_gouvernorat": {
+    "vrai_negatif": 33
+   },
+   "tayara/vente": {
+    "correct": 54,
+    "renvoye_a_verifier": 5
+   },
+   "tayara/appartement": {
+    "correct": 59
+   },
+   "tayara/grand_tunis": {
+    "correct": 59
+   },
+   "tayara/decision": {
+    "correct": 54,
+    "renvoye_a_verifier": 5
+   },
+   "tayara/conflit_gouvernorat": {
+    "vrai_negatif": 58,
+    "vrai_positif": 1
+   },
+   "tecnocasa/vente": {
+    "correct": 15
+   },
+   "tecnocasa/appartement": {
+    "correct": 15
+   },
+   "tecnocasa/grand_tunis": {
+    "correct": 15
+   },
+   "tecnocasa/decision": {
+    "correct": 15
+   },
+   "tecnocasa/conflit_gouvernorat": {
+    "vrai_negatif": 14,
+    "faux_negatif": 1
+   },
+   "menzili/vente": {
+    "correct": 23
+   },
+   "menzili/appartement": {
+    "correct": 23
+   },
+   "menzili/grand_tunis": {
+    "correct": 23
+   },
+   "menzili/decision": {
+    "correct": 23
+   },
+   "menzili/conflit_gouvernorat": {
+    "vrai_negatif": 23
+   },
+   "affare/vente": {
+    "correct": 30
+   },
+   "affare/appartement": {
+    "correct": 29,
+    "renvoye_a_verifier": 1
+   },
+   "affare/grand_tunis": {
+    "correct": 30
+   },
+   "affare/decision": {
+    "correct": 29,
+    "renvoye_a_verifier": 1
+   },
+   "affare/conflit_gouvernorat": {
+    "vrai_negatif": 28,
+    "vrai_positif": 2
+   }
+  },
+  "temoin": {
+   "mubawab/vente": {
+    "correct": 6
+   },
+   "mubawab/appartement": {
+    "correct": 6
+   },
+   "mubawab/grand_tunis": {
+    "correct": 6
+   },
+   "mubawab/decision": {
+    "correct": 6
+   },
+   "mubawab/conflit_gouvernorat": {
+    "vrai_negatif": 6
+   },
+   "tayara/vente": {
+    "correct": 5,
+    "erreur": 1
+   },
+   "tayara/appartement": {
+    "correct": 4,
+    "renvoye_a_verifier": 2
+   },
+   "tayara/grand_tunis": {
+    "correct": 5,
+    "erreur": 1
+   },
+   "tayara/decision": {
+    "correct": 6
+   },
+   "tayara/conflit_gouvernorat": {
+    "vrai_negatif": 5,
+    "vrai_positif": 1
+   },
+   "tecnocasa/vente": {
+    "correct": 6
+   },
+   "tecnocasa/appartement": {
+    "correct": 6
+   },
+   "tecnocasa/grand_tunis": {
+    "correct": 6
+   },
+   "tecnocasa/decision": {
+    "correct": 6
+   },
+   "tecnocasa/conflit_gouvernorat": {
+    "vrai_negatif": 5,
+    "faux_negatif": 1
+   },
+   "menzili/vente": {
+    "correct": 7
+   },
+   "menzili/appartement": {
+    "correct": 7
+   },
+   "menzili/grand_tunis": {
+    "correct": 7
+   },
+   "menzili/decision": {
+    "correct": 7
+   },
+   "menzili/conflit_gouvernorat": {
+    "vrai_negatif": 7
+   },
+   "affare/vente": {
+    "correct": 8
+   },
+   "affare/appartement": {
+    "correct": 8
+   },
+   "affare/grand_tunis": {
+    "correct": 8
+   },
+   "affare/decision": {
+    "correct": 8
+   },
+   "affare/conflit_gouvernorat": {
+    "vrai_negatif": 8
+   }
+  }
+ },
+ "ecarts": [
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b040ccc93934e16d5b841d6",
+   "critere": "vente",
+   "regle": "a_verifier",
+   "attendu": "non",
+   "classe": "renvoye_a_verifier",
+   "titre": "s+1 jamais habité ",
+   "motifs": [
+    "vente=a_verifier (V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "note": "Champ « À Vendre » mais description « met à la location », prix 1 200 : location"
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b225779d9a026896d9450d4",
+   "critere": "vente",
+   "regle": "a_verifier",
+   "attendu": "oui",
+   "classe": "renvoye_a_verifier",
+   "titre": "A VENDRE – S+3 VIDE – 470 MDT  – SOUKRA – TEL <TEL> – T2.130",
+   "motifs": [
+    "vente=a_verifier (V1 transaction structurée « À Louer »)"
+   ],
+   "note": "Titre « A VENDRE – S+3 – 470 MDT », prix 470 000, mais champ transaction « À Louer » : vente réelle, champ erroné"
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b2249ebd9a026896d944c33",
+   "critere": "vente",
+   "regle": "a_verifier",
+   "attendu": "non",
+   "classe": "renvoye_a_verifier",
+   "titre": "ENNASR 2 | ÉLÉGANCE, CONFORT & ESPACE VERT – APPARTEMENT S+2 AVEC JARDIN PRIVATIF A LOUER ",
+   "motifs": [
+    "vente=a_verifier (V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "note": "Champ « À Vendre » mais description « A LOUER », prix 1 650 : location"
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6afdaaeb28cf9f77de90df36",
+   "critere": "vente",
+   "regle": "a_verifier",
+   "attendu": "oui",
+   "classe": "renvoye_a_verifier",
+   "titre": "affaire dinvestissment a ne pas raté ",
+   "motifs": [
+    "vente=a_verifier (aucun indice exploitable)"
+   ],
+   "note": "Titre sans transaction, description en arabe : appartement à Sprols Manouba « pour habiter ou investir » (vente) ; prix 135 = milliers"
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6aabbe6592f69e6be2455c71",
+   "critere": "vente",
+   "regle": "a_verifier",
+   "attendu": "oui",
+   "classe": "renvoye_a_verifier",
+   "titre": "A vendre un appartement S+3 à manouba Cité Les Orangers",
+   "motifs": [
+    "vente=a_verifier (V1 transaction structurée « À Louer »)"
+   ],
+   "note": "Titre « A vendre », prix 260 000, mais champ transaction « À Louer » : vente réelle, champ erroné"
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "72471",
+   "critere": "conflit_gouvernorat",
+   "regle": false,
+   "attendu": true,
+   "classe": "erreur",
+   "titre": "S+3 en vente",
+   "motifs": [
+    "région du site « Grand Tunis »",
+    "localités du référentiel : el menzah→Tunis|Ariana, menzah 7→Ariana, el menzah→Tunis|Ariana, menzah 7→Ariana",
+    "localités citées : el menzah 7→Ariana"
+   ],
+   "note": "Municipalité Tecnocasa « El Menzah » (Tunis dans le référentiel) mais quartier « Menzah 7 » (Ariana)"
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "268938",
+   "critere": "appartement",
+   "regle": "a_verifier",
+   "attendu": "non",
+   "classe": "renvoye_a_verifier",
+   "titre": "Bureau s2 à ariana",
+   "motifs": [
+    "appartement=a_verifier (A2 mots contradictoires : « s2 » et « bureau »)"
+   ],
+   "note": "Titre « Bureau s2 », description « à vendre un bureau » : pas un appartement"
+  },
+  {
+   "strate": "temoin",
+   "source": "tayara",
+   "id": "6b229ded83ada23b4719a700",
+   "critere": "appartement",
+   "regle": "a_verifier",
+   "attendu": "oui",
+   "classe": "renvoye_a_verifier",
+   "titre": "A louer S+2  à Boumhal BEL AIR ",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)",
+    "appartement=a_verifier (A1 type structuré « 60be84bd50ab95b45b08a09d »)"
+   ],
+   "note": "Catégorie maisons et villas ; « A louer S+2 », appartements ; Boumhal (Ben Arous) déclaré Tunis/Tunis"
+  },
+  {
+   "strate": "temoin",
+   "source": "tayara",
+   "id": "6b225d416e3f411b920fc9f5",
+   "critere": "appartement",
+   "regle": "a_verifier",
+   "attendu": "oui",
+   "classe": "renvoye_a_verifier",
+   "titre": "Duplex meublé S+2 avec jardin à louer à Gammarth MDL0764",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)",
+    "appartement=a_verifier (A1 type structuré « 60be84bd50ab95b45b08a09d »)"
+   ],
+   "note": "Catégorie maisons et villas ; duplex S+2 en résidence (appartement, P1) à louer"
+  },
+  {
+   "strate": "temoin",
+   "source": "tayara",
+   "id": "6b228c6bd9a026896d9466a0",
+   "critere": "vente",
+   "regle": "oui",
+   "attendu": "a_verifier",
+   "classe": "erreur",
+   "titre": "وسيط عقاري",
+   "motifs": [
+    "appartement=non (A1 type structuré « 60be84bd50ab95b45b08a09d »)"
+   ],
+   "note": "Annonce d'un intermédiaire (« وسيط عقاري ») pour toute la Tunisie : aucun bien"
+  },
+  {
+   "strate": "temoin",
+   "source": "tayara",
+   "id": "6b228c6bd9a026896d9466a0",
+   "critere": "grand_tunis",
+   "regle": "oui",
+   "attendu": "a_verifier",
+   "classe": "erreur",
+   "titre": "وسيط عقاري",
+   "motifs": [
+    "appartement=non (A1 type structuré « 60be84bd50ab95b45b08a09d »)"
+   ],
+   "note": "Annonce d'un intermédiaire (« وسيط عقاري ») pour toute la Tunisie : aucun bien"
+  },
+  {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "id": "74627",
+   "critere": "conflit_gouvernorat",
+   "regle": false,
+   "attendu": true,
+   "classe": "erreur",
+   "titre": "Duplex en location",
+   "motifs": [
+    "région du site « Grand Tunis »",
+    "localités du référentiel : el menzah→Tunis|Ariana, menzah 8→Ariana, el menzah→Tunis|Ariana, menzah 8→Ariana"
+   ],
+   "note": "Location ; duplex ; « El Menzah » / « Menzah 8 » (même cas que 72471)"
+  }
+ ],
+ "decisions": [
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8111785",
+   "titre": "Fabuleux appartement S2 à vendre à Bou Mhel",
+   "prix": 335000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8361830",
+   "titre": "Appartement à l'achat à El Mourouj 3.2 belles chambres",
+   "prix": "Prix à consulter",
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "absent",
+   "motifs": [],
+   "motifs_prix": [
+    "prix non numérique « Prix à consulter »"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8441292",
+   "titre": "Opportunité d'un S1 à la Nouvelle Medina",
+   "prix": 180000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8462708",
+   "titre": "Nous vous proposons un bel appartement S+3",
+   "prix": 315000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8458687",
+   "titre": "À vendre un bel appartement S+2",
+   "prix": 245000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8439917",
+   "titre": "S+2 en vente",
+   "prix": 239700.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8440184",
+   "titre": "S+2 en vente",
+   "prix": 320000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "4086",
+   "titre": "Le projet immobilier Résidence Emna",
+   "prix": "Prix à consulter",
+   "decision": "a_verifier",
+   "attendu": "a_verifier",
+   "qualite_prix": "absent",
+   "motifs": [
+    "vente=a_verifier (aucun indice exploitable)",
+    "appartement=a_verifier (A1 type structuré « p »; A1b lien Mubawab /fr/p/ (projet ou lotissement))"
+   ],
+   "motifs_prix": [
+    "prix non numérique « Prix à consulter »"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8447848",
+   "titre": "S+1 en vente",
+   "prix": 243600.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8312660",
+   "titre": "Vente d'un bel appartement à S2 de 104m² Ben Arous",
+   "prix": "Prix à consulter",
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "absent",
+   "motifs": [],
+   "motifs_prix": [
+    "prix non numérique « Prix à consulter »"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "7934677",
+   "titre": "Appartement à l'achat à Bou Mhel",
+   "prix": "Prix à consulter",
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "absent",
+   "motifs": [],
+   "motifs_prix": [
+    "prix non numérique « Prix à consulter »"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8445355",
+   "titre": "Superbe appartement à vendre à Mornag. 3 belles chambres",
+   "prix": 288000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8053643",
+   "titre": "Appartement en vente à Rades A 4 7",
+   "prix": "Prix à consulter",
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "absent",
+   "motifs": [],
+   "motifs_prix": [
+    "prix non numérique « Prix à consulter »"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8053648",
+   "titre": "Superbe appartement à vendre à Rades A 3 11",
+   "prix": "Prix à consulter",
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "absent",
+   "motifs": [],
+   "motifs_prix": [
+    "prix non numérique « Prix à consulter »"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8465067",
+   "titre": "S+2 en vente",
+   "prix": 135000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8447843",
+   "titre": "S+2 en vente",
+   "prix": 120000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8447852",
+   "titre": "S+2 en vente",
+   "prix": 336000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8447855",
+   "titre": "S+2 en vente",
+   "prix": 341600.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8447859",
+   "titre": "S+3 en vente",
+   "prix": 350000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8440151",
+   "titre": "S+2 en vente",
+   "prix": 220000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8450353",
+   "titre": "S+2 en vente",
+   "prix": 140000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8386944",
+   "titre": "S+3 en vente",
+   "prix": 220000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8459195",
+   "titre": "S+2 en vente",
+   "prix": 170000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8450416",
+   "titre": "S+3 en vente",
+   "prix": 260000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8410115",
+   "titre": "S+2 en vente",
+   "prix": 250000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8467065",
+   "titre": "A vendre un appartement s+1 à la Nouvelle Medina",
+   "prix": 170000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8464462",
+   "titre": "A Vendre un appartement S2 Rades Meliane",
+   "prix": 160000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8377394",
+   "titre": "A vendre Appartement S2 Medina Jadida",
+   "prix": 250000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8465976",
+   "titre": "Appartement à l'achat à El Mourouj 5.6 pièces",
+   "prix": 185000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8317919",
+   "titre": "Appartement S2 de 100m² à La Nouvelle Médina",
+   "prix": 240000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8465552",
+   "titre": "Appartement s+3 à Mégrine coteaux 120m²",
+   "prix": 230000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8465540",
+   "titre": "Duplex s+3 150m² à Mégrine Jawhra",
+   "prix": 450000.0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "id": "8465438",
+   "titre": "Vend appartement à Hammam Chatt. 1 Pièce. Meublé",
+   "prix": "Prix à consulter",
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "absent",
+   "motifs": [],
+   "motifs_prix": [
+    "prix non numérique « Prix à consulter »"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b228d7dd9a026896d9466f9",
+   "titre": "À VENDRE – APPARTEMENT S+4 TRANSFORME EN S+3 À EL MENZAH 6",
+   "prix": 335000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b2288526e3f411b920fdc55",
+   "titre": "A vendre un appartement s+2 bonne orientation chez promoteur disponible immédiatement avec ppkss a la nouvelle soukra ",
+   "prix": 375000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": [
+    "le texte exprime un montant en milliers (mdt / md / mille)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b22870b6e3f411b920fdbcf",
+   "titre": "À LOUER BEL APPARTEMENT S+2 À ENNKHILET",
+   "prix": 0,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "absent",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 0 ≤ 10 (factice probable)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "677d70a6b7de28167ed0a01a",
+   "titre": "A vendre un appartement style duplex à Ennasr ❤️",
+   "prix": 600000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": [
+    "le texte exprime un montant en milliers (mdt / md / mille)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b2282786e3f411b920fda4e",
+   "titre": "location appartement s1 haut standing à Ennaser ",
+   "prix": 0,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "absent",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 0 ≤ 10 (factice probable)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b22766a83ada23b4719989b",
+   "titre": "Ennasr 2 à Louer joli Appt S+1",
+   "prix": 0,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "absent",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 0 ≤ 10 (factice probable)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6af1b1cd28cf9f77de8b2583",
+   "titre": "À VENDRE – Appartement S+1 à La Soukra",
+   "prix": 220000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b226d486e3f411b920fd1aa",
+   "titre": "A louer bel appartement s+2 ariana ville ",
+   "prix": 700,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 700 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b040ccc93934e16d5b841d6",
+   "titre": "s+1 jamais habité ",
+   "prix": 1200,
+   "decision": "a_verifier",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=a_verifier (V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1200 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b226beb6e3f411b920fd109",
+   "titre": "S+1/2/3 luxueux meublés par nuitée ",
+   "prix": 70,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »)"
+   ],
+   "motifs_prix": [
+    "valeur 70 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6ab6e3d226fc672960dbcb15",
+   "titre": "À vendre S3 à Riadh andalous ",
+   "prix": 390000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b226767d9a026896d94579b",
+   "titre": "A louer bel appartement s0 meublé manzah8 climatisé chauffé ",
+   "prix": 700,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 700 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b22656383ada23b47198ffe",
+   "titre": "A louer bel appartement s0 meublé manzah8 climatisé chauffé ",
+   "prix": 700,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 700 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b22622b6e3f411b920fcbb2",
+   "titre": "A louer s+2 ariana borj louzir rue Mostafa Mouhsen ",
+   "prix": 700,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 700 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b00001228cf9f77de91ea0d",
+   "titre": "location ain zaghouane s+3 haut standing",
+   "prix": 1850,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1850 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b2259966e3f411b920fc8a7",
+   "titre": "location  ennasr2 s+1 haut standing ",
+   "prix": 1000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1000 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b2257fe83ada23b47198ab0",
+   "titre": "À louer magnifique appartement S+1 HS à La Nouvelle Soukra",
+   "prix": 1,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "absent",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1 ≤ 10 (factice probable)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b225779d9a026896d9450d4",
+   "titre": "A VENDRE – S+3 VIDE – 470 MDT  – SOUKRA – TEL <TEL> – T2.130",
+   "prix": 470000,
+   "decision": "a_verifier",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "vente=a_verifier (V1 transaction structurée « À Louer »)"
+   ],
+   "motifs_prix": [
+    "le texte exprime un montant en milliers (mdt / md / mille)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6a646a837b31d9554f448ccb",
+   "titre": "a vendre S+3 a ennasr",
+   "prix": 325000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6a646b6e4956ba003a479387",
+   "titre": "a vendre S+3 a ennasr",
+   "prix": 325000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b084e3028cf9f77de9555f8",
+   "titre": "a louer s1 jamais habité a ennasr",
+   "prix": 1250,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1250 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b016897856ce79226c12d6a",
+   "titre": "Riadh el Andalous à louer s+1 meublé",
+   "prix": 1250,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1250 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b1f79cb6e3f411b920ef707",
+   "titre": "Riadh el Andalous à louer s+1",
+   "prix": 800,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 800 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6aeeede193934e16d5aed512",
+   "titre": "location  ennasr2 s+2 avec suite haut standing ",
+   "prix": 1699,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1699 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6a608d8a7b31d9554f42b2e7",
+   "titre": "À Vendre – Magnifique S+2 avec vue panoramique sur la mer à Raoued Plage",
+   "prix": 400000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6ad8d1dfedf59475163db6de",
+   "titre": "Appartement S+3 à vendre à La Soukra ",
+   "prix": 380000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b224a06d9a026896d944c40",
+   "titre": "📍LA SOUKRA  : APPARTEMENT S+2 A VENDRE",
+   "prix": 410000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": [
+    "le texte exprime un montant en milliers (mdt / md / mille)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b2249ebd9a026896d944c33",
+   "titre": "ENNASR 2 | ÉLÉGANCE, CONFORT & ESPACE VERT – APPARTEMENT S+2 AVEC JARDIN PRIVATIF A LOUER ",
+   "prix": 1650,
+   "decision": "a_verifier",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=a_verifier (V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1650 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b2249d683ada23b471985ba",
+   "titre": "ENNASR 2 – APPARTEMENT S+2 DE HAUT STANDING À LOUER\n",
+   "prix": 2000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 2000 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b059e2a93934e16d5b90533",
+   "titre": "A louer un appartement S+2 à manouba",
+   "prix": 1300,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1300 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b015c1528cf9f77de925c4d",
+   "titre": "Bel Appt S+1",
+   "prix": 95000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6b00657828cf9f77de921713",
+   "titre": "Appartement neuf à louer à Manouba 140m",
+   "prix": 0,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "absent",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 0 ≤ 10 (factice probable)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6adf83fc93934e16d5a83324",
+   "titre": "A louer appartement S+1 hst à denden",
+   "prix": 750,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 750 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6afed3ba93934e16d5b64bc4",
+   "titre": "S+1  pour activité  commerciale ou médicale",
+   "prix": 700,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 700 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6afdaaeb28cf9f77de90df36",
+   "titre": "affaire dinvestissment a ne pas raté ",
+   "prix": 135,
+   "decision": "a_verifier",
+   "attendu": "retenir",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=a_verifier (aucun indice exploitable)"
+   ],
+   "motifs_prix": [
+    "valeur 135 < 1 000 : milliers de dinars ou loyer",
+    "le texte exprime un montant en milliers (mdt / md / mille)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6aabbe6592f69e6be2455c71",
+   "titre": "A vendre un appartement S+3 à manouba Cité Les Orangers",
+   "prix": 260000,
+   "decision": "a_verifier",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "vente=a_verifier (V1 transaction structurée « À Louer »)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6af4a4bc93934e16d5b18d50",
+   "titre": "À louer  Superbe appartement S+3 ",
+   "prix": 900,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 900 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6af9f9d028cf9f77de8f3128",
+   "titre": "Appartement s2 ",
+   "prix": 750,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 750 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6af1b58093934e16d5b00bf8",
+   "titre": "a vendre grand S+1 ksar said",
+   "prix": 55000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6af0a59828cf9f77de8ab6e2",
+   "titre": "S+1 à vendre Mannouba neuf 270000",
+   "prix": 270000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6aeec84e28cf9f77de89e2ef",
+   "titre": "S+3 au RDC à la Manouba",
+   "prix": 949,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 949 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6aeb24ad93934e16d5ad2573",
+   "titre": "appartement a cite el mechtel",
+   "prix": 0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "absent",
+   "motifs": [],
+   "motifs_prix": [
+    "valeur 0 ≤ 10 (factice probable)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6ae98e7a28cf9f77de878e52",
+   "titre": "S+2 Haut Standing, Manouba",
+   "prix": 850,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 850 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6ae6e1aa93934e16d5ab5b11",
+   "titre": "S+3 au RDC Manouba",
+   "prix": 950,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 950 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6ae3335193934e16d5a9b9c9",
+   "titre": "Etage de villa à vendre ",
+   "prix": 245000,
+   "decision": "a_verifier",
+   "attendu": "a_verifier",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "appartement=a_verifier (A2 étage de villa (cas limite, règle P2))"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6ae1080028cf9f77de83f512",
+   "titre": "À LOUER : Bel appartement S+2 neuf à Jedaida – Manouba",
+   "prix": 600,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 600 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "69e115518e208f398164e840",
+   "titre": "À vendre des appartements direct promoteur manouba",
+   "prix": 273000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": [
+    "le texte exprime un montant en milliers (mdt / md / mille)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6a367cec11fc36f5d733440d",
+   "titre": "A louer appartement S+1 meublé à manouba ",
+   "prix": 0,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "absent",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 0 ≤ 10 (factice probable)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6adf149828cf9f77de830b39",
+   "titre": "Bel Appartement ",
+   "prix": 750,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 750 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6add12b928cf9f77de826b03",
+   "titre": "a vendre S +3 résidence Aïcha Manoubia ",
+   "prix": 265000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6ab64e2a92f69e6be24ad8bb",
+   "titre": "A vendre un appartement S+2 hst situé au Rdc à manouba",
+   "prix": 344000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6a5fcf937b31d9554f426de7",
+   "titre": "Appartement S+3 à Vendre",
+   "prix": 234000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6ab7f91e26fc672960dc3f47",
+   "titre": "Appartement tranquille, bien situé, propre.",
+   "prix": 115000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": [
+    "le texte exprime un montant en milliers (mdt / md / mille)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6ab765eb92f69e6be24b5fc4",
+   "titre": "Vente Appartement S+2",
+   "prix": 180000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6ab4c65426fc672960da9d04",
+   "titre": "Étage de villa, S+2, Manouba ",
+   "prix": 850,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)",
+    "appartement=a_verifier (A2 étage de villa (cas limite, règle P2))"
+   ],
+   "motifs_prix": [
+    "valeur 850 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6ab46d6192f69e6be24a00bc",
+   "titre": "s+1 a louer",
+   "prix": 480,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 480 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6ab038db26fc672960d84496",
+   "titre": "un jolie appartement idéal pour les étudiantes ou bien les jeunes filles travailleuses",
+   "prix": 400,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »)"
+   ],
+   "motifs_prix": [
+    "valeur 400 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6915ba7f265523b710e3e03a",
+   "titre": "A vendre appartement s3 hst à manouba",
+   "prix": 320000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "id": "6a2d4007ec535ff6e15559ce",
+   "titre": "A louer un appartement S+3 hst meublé à denden",
+   "prix": 0,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "absent",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 0 ≤ 10 (factice probable)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "72872",
+   "titre": "S+3 en vente",
+   "prix": 385000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "73168",
+   "titre": "S+4 en vente",
+   "prix": 390000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "73709",
+   "titre": "S+3 en vente",
+   "prix": 375000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "74183",
+   "titre": "S+2 en vente",
+   "prix": 320000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "73566",
+   "titre": "S+1 en vente",
+   "prix": 160000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "72263",
+   "titre": "S+4 en vente",
+   "prix": 450000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "74308",
+   "titre": "Studio en vente",
+   "prix": 120000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "71217",
+   "titre": "S+2 en vente",
+   "prix": 190000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "66465",
+   "titre": "S+2 en vente",
+   "prix": 460000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "72471",
+   "titre": "S+3 en vente",
+   "prix": 255000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "74219",
+   "titre": "S+3 en vente",
+   "prix": 220000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "73752",
+   "titre": "S+2 en vente",
+   "prix": 710000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "74087",
+   "titre": "Studio en vente",
+   "prix": 300000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "73348",
+   "titre": "Duplex en vente",
+   "prix": 430000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "id": "71419",
+   "titre": "S+2 en vente",
+   "prix": 150000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmu70ote204amxf0hc0ph4m35",
+   "titre": "A vendre appartement S+2 situé au Rdc au bardo 2 ras tabia",
+   "prix": 220000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmu5sp7rv026axf0hk06zcoxj",
+   "titre": "À vendre – Appartement S+2 à Ras Tabia, Bardo 2",
+   "prix": 215000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmu3yuerj052awdn3e3wdh86u",
+   "titre": "À vendre – Appartement S+2 avec parking à Beb Saadoun",
+   "prix": 270000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmu2h8iyn033iwdn31a5jkuf0",
+   "titre": "A Vendre Magnifique Appartement S+2 à Montfleury",
+   "prix": 450000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtwy8fpp004fbzxqehos1ae4",
+   "titre": "À vendre – Appartements neufs en première occupation à La Goulette",
+   "prix": "Prix sur demande",
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "absent",
+   "motifs": [],
+   "motifs_prix": [
+    "prix non numérique « Prix sur demande »"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtvrv9uv00lumft8umdpn31s",
+   "titre": "À vendre appartement s+4 - les jardins de carthage",
+   "prix": 580000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtst2mhr01fmpc9uri7lnhj6",
+   "titre": "A Vendre Coquet Appartement S+1 à Ain Zaghouan Nord",
+   "prix": 330000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtst1kl801fhpc9u7ry1yxiz",
+   "titre": "A Vendre Appartement S+2 à Ain Zaghouan Nord",
+   "prix": 646000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtsszv3w01fdpc9uu40462mp",
+   "titre": "A Vendre Appartement S+3 à Ain Zaghouan Nord",
+   "prix": 767000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtssymwi01f9pc9utd4ff18c",
+   "titre": "A Vendre Luxueux Duplex à Ain Zaghouan Nord",
+   "prix": 1329000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtkfot8u00as10bebgsuv1ud",
+   "titre": "À vendre – S+2 avec jardin et piscine à Gammarth",
+   "prix": "Prix sur demande",
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "absent",
+   "motifs": [],
+   "motifs_prix": [
+    "prix non numérique « Prix sur demande »"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtkfgpcl002n10bet7p4p6s9",
+   "titre": "À vendre – S+1 avec Jardin",
+   "prix": 388000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtk6m5gw008022oyvnhz27wv",
+   "titre": "A vendre s+3 avec jardin au coeur de La Marsa",
+   "prix": 950000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtk5z4un005c22oyoduyimn3",
+   "titre": "A vendre appartement S+2 avec jardins et piscine à Gammarth",
+   "prix": 1700000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtk2qri201fibn6snu4hqnu4",
+   "titre": "À vendre – Appartement S+3 de 213 m² au Lac 2",
+   "prix": 1000000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtk13a5i017wbn6sb1ih5nsj",
+   "titre": "À vendre – Appartement S+2 neuf au 5ème étage à Ain Zaghouan Nord",
+   "prix": 535000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtjzneah011mbn6sfrdiktst",
+   "titre": "À vendre – Appartement S+1 avec jardin aux Jardins de Carthage",
+   "prix": 388000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmthnn4qw05ug5kfx618rdx40",
+   "titre": "Appartement au deuxième étage avec parking à vendre à Ain Zaghouan",
+   "prix": 298000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtf09z5k01vz5kfxnqcmom51",
+   "titre": "À vendre un appartement en S+1 aux jardins de l'aouina",
+   "prix": 188000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmtbqqcsc0001lh51v1cejeru",
+   "titre": "À vendre : Appartement S+2 de 120 m² dans une résidence sécurisée à Cité Wahat",
+   "prix": 340000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmt43vksj000xrk4hbjf923sn",
+   "titre": "V260104 -  A V LOCAL 6259/3018 M2 R2  DIVISIBLE EN DEUX  TUNIS NORD",
+   "prix": 62590000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "appartement=non (A2 autre type de bien : « local »)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmt1ikifr006qf2zwqtjh568l",
+   "titre": "À vendre appartement S2 haut standing Ain Zaghouan Nord",
+   "prix": 350000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "id": "cmt1bxv340039f2zw0tjrhnx1",
+   "titre": "A vendre un appartement S2 rénové La Marsa",
+   "prix": 320000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "269874",
+   "titre": "À Vendre Appartement S+4 RDC avec Terrasse El Menzah 9C",
+   "prix": 0,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "absent",
+   "motifs": [],
+   "motifs_prix": [
+    "valeur 0 ≤ 10 (factice probable)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "270073",
+   "titre": "Appartement S+2 À Ariana Essoghra",
+   "prix": 290000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "266118",
+   "titre": "À vendre appartement S+3 à Riadh Landalous",
+   "prix": 385000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "266114",
+   "titre": "À vendre appartement S+2 à Ennasr 2",
+   "prix": 320000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "266132",
+   "titre": "À vendre appartement S+1 à Riadh Landalous",
+   "prix": 208000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "269712",
+   "titre": "APPARTEMENT S+4 AVEC SUITE PARENTALE MENZAH 7 BIS",
+   "prix": 475000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "269498",
+   "titre": "À VENDRE SUPERBE APPARTEMENT S+2 DE HAUT STANDING ENNASR 2",
+   "prix": 450000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "269419",
+   "titre": "A coté école René Descartes S+2 DE 131 M² À VENDRE ENNASR 2",
+   "prix": 445000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "269371",
+   "titre": "A vendre appartement S+2 à La Nouvelle Soukra",
+   "prix": 457000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "269372",
+   "titre": "A vendre appartement S+1 à La Nouvelle Soukra",
+   "prix": 298000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "269351",
+   "titre": "S+2 avec grande terrasse Ennasr 2",
+   "prix": 370000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "269293",
+   "titre": "RIADH ANDALOUS À VENDRE APPARTEMENT S+3",
+   "prix": 385,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "a_verifier",
+   "motifs": [],
+   "motifs_prix": [
+    "valeur 385 < 1 000 : milliers de dinars ou loyer",
+    "le texte exprime un montant en milliers (mdt / md / mille)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "269257",
+   "titre": "Appartement S2 Ennasr 2",
+   "prix": 370000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "269246",
+   "titre": "POUR LABORATOIRE CABINET MEDICAL OU AUTRES",
+   "prix": 390000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "269212",
+   "titre": "TRES BONNE OPPORTUNITE PRIX CHOC SEULEMENT A 280 MD",
+   "prix": 280000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": [
+    "le texte exprime un montant en milliers (mdt / md / mille)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "269214",
+   "titre": "Charmant Appartement mis à la vente à Ennaser",
+   "prix": 430000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "268937",
+   "titre": "Appartement s3 à cité Naser",
+   "prix": 390000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "268938",
+   "titre": "Bureau s2 à ariana",
+   "prix": 210000,
+   "decision": "a_verifier",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "appartement=a_verifier (A2 mots contradictoires : « s2 » et « bureau »)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "267819",
+   "titre": "ENNASR 2 à Vendre appt S+1 avec Terrasse",
+   "prix": null,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "absent",
+   "motifs": [],
+   "motifs_prix": [
+    "aucun prix servi",
+    "le texte exprime un montant en milliers (mdt / md / mille)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "268906",
+   "titre": "A vendre un appartement S+3 à cité ennasr",
+   "prix": 275000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "266252",
+   "titre": "À Vendre Appartement S+3 à Ennasr 2",
+   "prix": 270000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "268246",
+   "titre": "À VENDRE Appartement S+2 au Manar 2",
+   "prix": 260000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "268218",
+   "titre": "A vendre un appartement S+4 à la Soukra",
+   "prix": 375000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "266079",
+   "titre": "Menzah 7 à vendre appt S+3 bien situé",
+   "prix": null,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "absent",
+   "motifs": [],
+   "motifs_prix": [
+    "aucun prix servi"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "267003",
+   "titre": "MENZAH 7 à VENDRE APPT S+3",
+   "prix": null,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "absent",
+   "motifs": [],
+   "motifs_prix": [
+    "aucun prix servi"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "268157",
+   "titre": "Joli s2 a vendre",
+   "prix": 260000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": [
+    "le texte exprime un montant en milliers (mdt / md / mille)"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "267878",
+   "titre": "A Vendre Un Appartement en s+4 à Manzah 9C",
+   "prix": null,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "absent",
+   "motifs": [],
+   "motifs_prix": [
+    "aucun prix servi"
+   ]
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "263115",
+   "titre": "A Vendre Appartement S+2 à Jardin d el Menzah",
+   "prix": 280000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "257834",
+   "titre": "A Vendre Appartement S+2 à Jardin d'el Menzah",
+   "prix": 270000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "id": "267659",
+   "titre": "Appartement s1 à chotrana 1",
+   "prix": 270000,
+   "decision": "retenir",
+   "attendu": "retenir",
+   "qualite_prix": "exploitable",
+   "motifs": [],
+   "motifs_prix": []
+  },
+  {
+   "strate": "temoin",
+   "source": "mubawab",
+   "id": "8418226",
+   "titre": "Offre Exceptionnelle – S2 à 400 m de la Mer",
+   "prix": 560000.0,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "grand_tunis=non (G3 localités du référentiel : hammamet→Nabeul, hammamet→Nabeul, hammamet→Nabeul, hammamet→Nabeul)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "temoin",
+   "source": "mubawab",
+   "id": "8408877",
+   "titre": "À vendre s+3 avec deux terrasses cité el wafa – afh2",
+   "prix": 595000.0,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "grand_tunis=non (G3 localités du référentiel : hammamet→Nabeul, hammamet→Nabeul, hammamet→Nabeul, hammamet→Nabeul)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "temoin",
+   "source": "mubawab",
+   "id": "8434274",
+   "titre": "A vendre appartement s3",
+   "prix": 690000.0,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "grand_tunis=non (G3 localités du référentiel : hammamet→Nabeul, hammamet→Nabeul, hammamet→Nabeul, hammamet→Nabeul; G4 localités citées : hammamet→Nabeul)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "temoin",
+   "source": "mubawab",
+   "id": "8471904",
+   "titre": "Appartement Location Les berges du lac 1 Tunis",
+   "prix": 4500.0,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « http://purl.org/goodrelations/v1#LeaseOut »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 4500 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "mubawab",
+   "id": "8234341",
+   "titre": "Appartement S1 lac 1",
+   "prix": 1500.0,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « http://purl.org/goodrelations/v1#LeaseOut »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1500 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "mubawab",
+   "id": "8443161",
+   "titre": "Loft S2 meublé à louer aux Berges du Lac 2",
+   "prix": 2900.0,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « http://purl.org/goodrelations/v1#LeaseOut »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 2900 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "tayara",
+   "id": "6b1189e9edaeba2eed2cd601",
+   "titre": "À vendre: S+2 dans une résidence à cité el wafa,Nabeul.",
+   "prix": 370000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "grand_tunis=non (G1 gouvernorat déclaré « Nabeul »; G4 localités citées : nabeul→Nabeul)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "temoin",
+   "source": "tayara",
+   "id": "6b1960c2920e23c64e94da6f",
+   "titre": "Location Annuelle: S+2 meublé dans une résidence à cité el wafa,Nabeul.",
+   "prix": 950,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)",
+    "grand_tunis=non (G1 gouvernorat déclaré « Nabeul »; G4 localités citées : nabeul→Nabeul, nabeul→Nabeul)"
+   ],
+   "motifs_prix": [
+    "valeur 950 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "tayara",
+   "id": "6b2100026e3f411b920f6648",
+   "titre": "Appartement S+2 avec terrasse a Jinen Mansoura Kelibia",
+   "prix": 200000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "grand_tunis=non (G1 gouvernorat déclaré « Nabeul »; G3 localités du référentiel : kelibia→Nabeul; G4 localités citées : kelibia→Nabeul, kelibia→Nabeul)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "temoin",
+   "source": "tayara",
+   "id": "6b229ded83ada23b4719a700",
+   "titre": "A louer S+2  à Boumhal BEL AIR ",
+   "prix": 1200,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)",
+    "appartement=a_verifier (A1 type structuré « 60be84bd50ab95b45b08a09d »)"
+   ],
+   "motifs_prix": [
+    "valeur 1200 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "tayara",
+   "id": "6b225d416e3f411b920fc9f5",
+   "titre": "Duplex meublé S+2 avec jardin à louer à Gammarth MDL0764",
+   "prix": 4000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « À Louer »; V3 mots de vente/location dans le titre ou l'accroche)",
+    "appartement=a_verifier (A1 type structuré « 60be84bd50ab95b45b08a09d »)"
+   ],
+   "motifs_prix": [
+    "valeur 4000 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "tayara",
+   "id": "6b228c6bd9a026896d9466a0",
+   "titre": "وسيط عقاري",
+   "prix": 0,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "absent",
+   "motifs": [
+    "appartement=non (A1 type structuré « 60be84bd50ab95b45b08a09d »)"
+   ],
+   "motifs_prix": [
+    "valeur 0 ≤ 10 (factice probable)"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "id": "74577",
+   "titre": "S+1 en location",
+   "prix": 1650,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « Location »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1650 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "id": "74627",
+   "titre": "Duplex en location",
+   "prix": 2400,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « Location »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 2400 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "id": "74541",
+   "titre": "S+3 en location",
+   "prix": 1700,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « Location »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1700 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "id": "74256",
+   "titre": "S+2 en vente",
+   "prix": 235000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "grand_tunis=non (G2 région du site « Sousse »; G3 localités du référentiel : hergla→Sousse, hergla→Sousse, hergla→Sousse)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "id": "74249",
+   "titre": "S+5 en vente",
+   "prix": 760000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "grand_tunis=non (G2 région du site « Sousse »; G3 localités du référentiel : sousse→Sousse, sousse→Sousse)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "id": "72915",
+   "titre": "S+1 en vente",
+   "prix": 200000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "grand_tunis=non (G2 région du site « Sousse »; G3 localités du référentiel : sahloul→Sousse, sahloul→Sousse, sahloul→Sousse, sahloul→Sousse)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "temoin",
+   "source": "menzili",
+   "id": "cmx7le0wu006i1316kbgt0y2l",
+   "titre": "A Louer Appartement S+1 Vide à Ain Zaghouan Nord",
+   "prix": 1350,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « Location »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1350 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "menzili",
+   "id": "cmxdfyx7i00rkv4ddhronwoh7",
+   "titre": "Partage un appartement de 3 pièces pour une fille",
+   "prix": 300,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « Location »)"
+   ],
+   "motifs_prix": [
+    "valeur 300 < 1 000 : milliers de dinars ou loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "menzili",
+   "id": "cmxg44k0o005y7ghjrfkkl2hk",
+   "titre": "À LOUER | APPARTEMENT S+1 – HAUT STANDING,Ain Zaghouan",
+   "prix": 1500,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « Location »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1500 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "menzili",
+   "id": "cmxd4pgsz00lzjfg6ccdxwxuu",
+   "titre": "(S+3) à Bouhsina el Ghazali Direct Promoteur",
+   "prix": 445000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "grand_tunis=non (G1 gouvernorat déclaré « Sousse »; G3 localités du référentiel : sousse→Sousse, sousse→Sousse, sousse→Sousse)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "temoin",
+   "source": "menzili",
+   "id": "cmx4qhp8a001jwt8zya7can0v",
+   "titre": "(S+1) à Sahloul 4 avec Place de Parking au Sous Sol",
+   "prix": 1000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "grand_tunis=non (G1 gouvernorat déclaré « Sousse »; G3 localités du référentiel : hammam sousse→Sousse, sahloul→Sousse, sahloul→Sousse, sousse→Sousse; G4 localités citées : sahloul→Sousse)"
+   ],
+   "motifs_prix": [
+    "valeur 1000 entre 1 000 et 29 999 : ordre de grandeur d'un loyer",
+    "incohérence : vente, mais prix de l'ordre d'un loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "menzili",
+   "id": "cmubclibz01hqel2n5evori42",
+   "titre": "A vendre Villa 2S+5 avec grand jardin à cité romena",
+   "prix": 820000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "appartement=non (A1 type structuré « Villa »; A2 autre type de bien : « villa »)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "temoin",
+   "source": "menzili",
+   "id": "cmxorcafp00la4q6ypg0e54hn",
+   "titre": "Villa avec piscine et jardin à Gammarth Supérieur",
+   "prix": 1900000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "appartement=non (A1 type structuré « Villa »; A2 autre type de bien : « villa »)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "temoin",
+   "source": "affare",
+   "id": "271125",
+   "titre": "S+2 avec meubles Prés de la Mer à Hammam Sousse",
+   "prix": 319000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "grand_tunis=non (G1 gouvernorat déclaré « Sousse »; G3 localités du référentiel : hammam sousse→Sousse; G4 localités citées : hammam sousse→Sousse)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "temoin",
+   "source": "affare",
+   "id": "248860",
+   "titre": "Appartement S+2 dans Une Résidance Pieds dans l Eau",
+   "prix": 450000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "grand_tunis=non (G1 gouvernorat déclaré « Sousse »; G3 localités du référentiel : chatt mariem→Sousse)"
+   ],
+   "motifs_prix": [
+    "le texte exprime un montant en milliers (mdt / md / mille)"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "affare",
+   "id": "268059",
+   "titre": "A vendre appartement S+2 à Hammam Sousse plage",
+   "prix": null,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "absent",
+   "motifs": [
+    "grand_tunis=non (G1 gouvernorat déclaré « Sousse »; G3 localités du référentiel : hammam sousse→Sousse; G4 localités citées : hammam sousse→Sousse, hammam sousse→Sousse)"
+   ],
+   "motifs_prix": [
+    "aucun prix servi"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "affare",
+   "id": "270974",
+   "titre": "Centre urbain Nord à louer appt S2",
+   "prix": null,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "absent",
+   "motifs": [
+    "vente=non (V1 transaction structurée « Appartements à louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "aucun prix servi"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "affare",
+   "id": "261718",
+   "titre": "Duplex S2 vue mer meublé au Golden Tulip",
+   "prix": 3000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « Appartements à louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 3000 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "affare",
+   "id": "271183",
+   "titre": "A louer studio indépendant à la Marsa",
+   "prix": 1300,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "a_verifier",
+   "motifs": [
+    "vente=non (V1 transaction structurée « Appartements à louer »; V3 mots de vente/location dans le titre ou l'accroche)"
+   ],
+   "motifs_prix": [
+    "valeur 1300 entre 1 000 et 29 999 : ordre de grandeur d'un loyer"
+   ]
+  },
+  {
+   "strate": "temoin",
+   "source": "affare",
+   "id": "266879",
+   "titre": "À vendre villa avec jardin et studio à saint clément bardo",
+   "prix": 580000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "appartement=non (A1 type structuré « Maisons à vendre »; A2 mots contradictoires : « studio » et « villa »)"
+   ],
+   "motifs_prix": []
+  },
+  {
+   "strate": "temoin",
+   "source": "affare",
+   "id": "266864",
+   "titre": "A vendre Villa S+3 à El agba Diar Ben Mahmoud",
+   "prix": 450000,
+   "decision": "exclure",
+   "attendu": "exclure",
+   "qualite_prix": "exploitable",
+   "motifs": [
+    "appartement=non (A1 type structuré « Maisons à vendre »; A2 mots contradictoires : « s+3 » et « villa »)"
+   ],
+   "motifs_prix": []
+  }
+ ],
+ "compteurs_sites": [
+  {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "zone": "ben-arous",
+   "page": 2,
+   "url": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre:p:2",
+   "compteur_site": 263,
+   "cartes_sur_la_page": 33
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "zone": "ariana",
+   "page": 2,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=2",
+   "compteur_site": 827,
+   "cartes_sur_la_page": 30
+  },
+  {
+   "strate": "perimetre",
+   "source": "tayara",
+   "zone": "la-manouba",
+   "page": 2,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/la-manouba/?page=2",
+   "compteur_site": 60,
+   "cartes_sur_la_page": 30
+  },
+  {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "zone": "grand-tunis",
+   "page": 3,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-3",
+   "compteur_site": 404,
+   "cartes_sur_la_page": 15
+  },
+  {
+   "strate": "perimetre",
+   "source": "menzili",
+   "zone": "tunis",
+   "page": 3,
+   "url": "https://www.menzili.tn/vente/appartement/tunis?page=3",
+   "compteur_site": 83,
+   "cartes_sur_la_page": 24
+  },
+  {
+   "strate": "perimetre",
+   "source": "affare",
+   "zone": "ariana",
+   "page": 2,
+   "url": "https://www.affare.tn/petites-annonces/ariana/vente-appartement?o=2",
+   "compteur_site": 195,
+   "cartes_sur_la_page": 30
+  },
+  {
+   "strate": "temoin",
+   "source": "mubawab",
+   "zone": "hammamet",
+   "page": 1,
+   "url": "https://www.mubawab.tn/fr/st/hammamet/appartements-a-vendre",
+   "compteur_site": 305,
+   "cartes_sur_la_page": 33
+  },
+  {
+   "strate": "temoin",
+   "source": "mubawab",
+   "zone": "tunis-location",
+   "page": 1,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-louer",
+   "compteur_site": 904,
+   "cartes_sur_la_page": 33
+  },
+  {
+   "strate": "temoin",
+   "source": "tayara",
+   "zone": "nabeul",
+   "page": 1,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/nabeul/",
+   "compteur_site": 328,
+   "cartes_sur_la_page": 30
+  },
+  {
+   "strate": "temoin",
+   "source": "tayara",
+   "zone": "tunis-maisons",
+   "page": 1,
+   "url": "https://www.tayara.tn/listing/c/immobilier/maisons-et-villas/l/tunis/",
+   "compteur_site": 670,
+   "cartes_sur_la_page": 30
+  },
+  {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "zone": "grand-tunis-location",
+   "page": 1,
+   "url": "https://www.tecnocasa.tn/louer/appartement/nord-est-ne/grand-tunis.html",
+   "compteur_site": 320,
+   "cartes_sur_la_page": 15
+  },
+  {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "zone": "sousse",
+   "page": 1,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/centre-est-ce/sousse.html",
+   "compteur_site": 165,
+   "cartes_sur_la_page": 15
+  },
+  {
+   "strate": "temoin",
+   "source": "menzili",
+   "zone": "tunis-location",
+   "page": 1,
+   "url": "https://www.menzili.tn/location/appartement/tunis",
+   "compteur_site": 290,
+   "cartes_sur_la_page": 26
+  },
+  {
+   "strate": "temoin",
+   "source": "menzili",
+   "zone": "sousse",
+   "page": 1,
+   "url": "https://www.menzili.tn/vente/appartement/sousse",
+   "compteur_site": 39,
+   "cartes_sur_la_page": 26
+  },
+  {
+   "strate": "temoin",
+   "source": "menzili",
+   "zone": "tunis-villa",
+   "page": 1,
+   "url": "https://www.menzili.tn/vente/villa/tunis",
+   "compteur_site": 37,
+   "cartes_sur_la_page": 26
+  },
+  {
+   "strate": "temoin",
+   "source": "affare",
+   "zone": "sousse",
+   "page": 1,
+   "url": "https://www.affare.tn/petites-annonces/sousse/vente-appartement",
+   "compteur_site": 480,
+   "cartes_sur_la_page": 30
+  },
+  {
+   "strate": "temoin",
+   "source": "affare",
+   "zone": "tunis-location",
+   "page": 1,
+   "url": "https://www.affare.tn/petites-annonces/tunis/location-appartement",
+   "compteur_site": 1256,
+   "cartes_sur_la_page": 30
+  },
+  {
+   "strate": "temoin",
+   "source": "affare",
+   "zone": "tunis-maison",
+   "page": 1,
+   "url": "https://www.affare.tn/petites-annonces/tunis/vente-maison",
+   "compteur_site": 90,
+   "cartes_sur_la_page": 30
+  }
+ ]
+}

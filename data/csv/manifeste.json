@@ -1,0 +1,116 @@
+{
+ "genere_le": "2026-12-17T15:01:56Z",
+ "script": "collecte/export_csv.py",
+ "format": {
+  "encodage": "UTF-8 sans BOM",
+  "separateur": ",",
+  "guillemets": "si nécessaire (RFC 4180)",
+  "fin_de_ligne": "\\n",
+  "valeur_absente": "cellule vide"
+ },
+ "sources": {
+  "mubawab": {
+   "jsonl": [
+    {
+     "passage": "principal",
+     "fichier": "data/raw/mubawab/mubawab_complete_20261217-092439.jsonl",
+     "sha256": "2c82880957ce86875131998c842160ea711f5ae90745c380f61d899fc1feca17"
+    },
+    {
+     "passage": "complement",
+     "fichier": "data/raw/mubawab/mubawab_complete-complement_20261217-115131.jsonl",
+     "sha256": "07917761421e31495b8de27c20799d0b00599187c125664420bab2d17cafb451"
+    }
+   ],
+   "csv_annonces": "data/csv/mubawab_annonces.csv",
+   "lignes_annonces": 3302,
+   "csv_retenir": "data/csv/mubawab_retenir.csv",
+   "lignes_retenir": 3151,
+   "decisions": {
+    "a_verifier": 108,
+    "retenir": 3151,
+    "exclure": 43
+   },
+   "colonnes": 142,
+   "utilisables_modele": 2562
+  },
+  "tayara": {
+   "jsonl": [
+    {
+     "passage": "principal",
+     "fichier": "data/raw/tayara/tayara_complete_20261217-092439.jsonl",
+     "sha256": "8d90a8cf84ca17de8cc490a039e0200815d3e876997b9f5442a11c7c7eb20744"
+    }
+   ],
+   "csv_annonces": "data/csv/tayara_annonces.csv",
+   "lignes_annonces": 2883,
+   "csv_retenir": "data/csv/tayara_retenir.csv",
+   "lignes_retenir": 918,
+   "decisions": {
+    "retenir": 918,
+    "a_verifier": 77,
+    "exclure": 1888
+   },
+   "colonnes": 98,
+   "utilisables_modele": 725
+  },
+  "tecnocasa": {
+   "jsonl": [
+    {
+     "passage": "principal",
+     "fichier": "data/raw/tecnocasa/tecnocasa_complete_20261217-092439.jsonl",
+     "sha256": "8a37661bf222bda67987c808f017c02625b387a73a6ed9dacb559432f0047edc"
+    }
+   ],
+   "csv_annonces": "data/csv/tecnocasa_annonces.csv",
+   "lignes_annonces": 404,
+   "csv_retenir": "data/csv/tecnocasa_retenir.csv",
+   "lignes_retenir": 404,
+   "decisions": {
+    "retenir": 404
+   },
+   "colonnes": 160,
+   "utilisables_modele": 404
+  },
+  "menzili": {
+   "jsonl": [
+    {
+     "passage": "principal",
+     "fichier": "data/raw/menzili/menzili_complete_20261217-092439.jsonl",
+     "sha256": "933ee4094fd9b656451b3bf83ee352ec1285e0d5ff6b8d114b51204cc37a16be"
+    }
+   ],
+   "csv_annonces": "data/csv/menzili_annonces.csv",
+   "lignes_annonces": 164,
+   "csv_retenir": "data/csv/menzili_retenir.csv",
+   "lignes_retenir": 151,
+   "decisions": {
+    "retenir": 151,
+    "exclure": 11,
+    "a_verifier": 2
+   },
+   "colonnes": 113,
+   "utilisables_modele": 143
+  },
+  "affare": {
+   "jsonl": [
+    {
+     "passage": "principal",
+     "fichier": "data/raw/affare/affare_complete_20261217-092439.jsonl",
+     "sha256": "d076c54905b9c3ba6c24f669ccb796f1b5da5fe2b090a1c5cfb0b33062bd9520"
+    }
+   ],
+   "csv_annonces": "data/csv/affare_annonces.csv",
+   "lignes_annonces": 419,
+   "csv_retenir": "data/csv/affare_retenir.csv",
+   "lignes_retenir": 393,
+   "decisions": {
+    "retenir": 393,
+    "a_verifier": 19,
+    "exclure": 7
+   },
+   "colonnes": 114,
+   "utilisables_modele": 332
+  }
+ }
+}

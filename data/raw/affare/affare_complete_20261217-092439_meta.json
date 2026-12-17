@@ -1,0 +1,323 @@
+{
+ "source": "affare",
+ "mode": "complete",
+ "horodatage": "20261217-092439",
+ "debut": "2026-12-17T09:24:39Z",
+ "fin": "2026-12-17T09:42:38Z",
+ "raison_fin": "finished",
+ "versions": {
+  "schema": "0.2",
+  "extracteur": "0.3",
+  "regles": "0.3"
+ },
+ "parametres": {
+  "delai_s": 2.0,
+  "requetes_simultanees_par_site": 1,
+  "limite_annonces": null,
+  "limite_pages_par_depart": 200,
+  "robots_txt": "respecté"
+ },
+ "departs": [
+  {
+   "zone": "Tunis",
+   "url": "https://www.affare.tn/petites-annonces/tunis/vente-appartement"
+  },
+  {
+   "zone": "Ariana",
+   "url": "https://www.affare.tn/petites-annonces/ariana/vente-appartement"
+  },
+  {
+   "zone": "Ben Arous",
+   "url": "https://www.affare.tn/petites-annonces/ben-arous/vente-appartement"
+  },
+  {
+   "zone": "Manouba",
+   "url": "https://www.affare.tn/petites-annonces/manouba/vente-appartement"
+  }
+ ],
+ "sans_fiches": false,
+ "couverture_par_recherche": {
+  "Tunis": {
+   "compteur_site": 124,
+   "annonces_distinctes_vues": 124,
+   "pages_lues": 6
+  },
+  "Ariana": {
+   "compteur_site": 195,
+   "annonces_distinctes_vues": 195,
+   "pages_lues": 8
+  },
+  "Ben Arous": {
+   "compteur_site": 80,
+   "annonces_distinctes_vues": 80,
+   "pages_lues": 4
+  },
+  "Manouba": {
+   "compteur_site": 20,
+   "annonces_distinctes_vues": 20,
+   "pages_lues": 2
+  }
+ },
+ "pages": [
+  {
+   "zone": "Tunis",
+   "page": 1,
+   "url": "https://www.affare.tn/petites-annonces/tunis/vente-appartement",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 1,
+   "url": "https://www.affare.tn/petites-annonces/ariana/vente-appartement",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 1,
+   "url": "https://www.affare.tn/petites-annonces/ben-arous/vente-appartement",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Manouba",
+   "page": 1,
+   "url": "https://www.affare.tn/petites-annonces/manouba/vente-appartement",
+   "cartes": 20,
+   "nouvelles_pour_la_recherche": 20,
+   "nouvelles_pour_la_source": 20,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 2,
+   "url": "https://www.affare.tn/petites-annonces/tunis/vente-appartement?o=2",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 2,
+   "url": "https://www.affare.tn/petites-annonces/ariana/vente-appartement?o=2",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 2,
+   "url": "https://www.affare.tn/petites-annonces/ben-arous/vente-appartement?o=2",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Manouba",
+   "page": 2,
+   "url": "https://www.affare.tn/petites-annonces/manouba/vente-appartement?o=2",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 3,
+   "url": "https://www.affare.tn/petites-annonces/tunis/vente-appartement?o=3",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 3,
+   "url": "https://www.affare.tn/petites-annonces/ariana/vente-appartement?o=3",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 3,
+   "url": "https://www.affare.tn/petites-annonces/ben-arous/vente-appartement?o=3",
+   "cartes": 20,
+   "nouvelles_pour_la_recherche": 20,
+   "nouvelles_pour_la_source": 20,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 4,
+   "url": "https://www.affare.tn/petites-annonces/tunis/vente-appartement?o=4",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 4,
+   "url": "https://www.affare.tn/petites-annonces/ariana/vente-appartement?o=4",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 4,
+   "url": "https://www.affare.tn/petites-annonces/ben-arous/vente-appartement?o=4",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 5,
+   "url": "https://www.affare.tn/petites-annonces/tunis/vente-appartement?o=5",
+   "cartes": 4,
+   "nouvelles_pour_la_recherche": 4,
+   "nouvelles_pour_la_source": 4,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 5,
+   "url": "https://www.affare.tn/petites-annonces/ariana/vente-appartement?o=5",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 6,
+   "url": "https://www.affare.tn/petites-annonces/tunis/vente-appartement?o=6",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 6,
+   "url": "https://www.affare.tn/petites-annonces/ariana/vente-appartement?o=6",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 7,
+   "url": "https://www.affare.tn/petites-annonces/ariana/vente-appartement?o=7",
+   "cartes": 15,
+   "nouvelles_pour_la_recherche": 15,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 8,
+   "url": "https://www.affare.tn/petites-annonces/ariana/vente-appartement?o=8",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  }
+ ],
+ "bilan": {
+  "pages_liste": 20,
+  "cartes_vues": 419,
+  "doublons_ignores": 0,
+  "repetitions_meme_recherche": 0,
+  "fiches_demandees": 419,
+  "fiches_exportees": 419
+ },
+ "decisions_perimetre": {
+  "retenir": 393,
+  "a_verifier": 19,
+  "exclure": 7
+ },
+ "qualite_prix": {
+  "a_verifier": 33,
+  "exploitable": 346,
+  "absent": 40
+ },
+ "arret_pagination": [
+  "Manouba : page 2 vide (fin des résultats)",
+  "Ben Arous : page 4 vide (fin des résultats)",
+  "Tunis : page 6 vide (fin des résultats)",
+  "Ariana : page 8 vide (fin des résultats)"
+ ],
+ "annonces_indisponibles": [],
+ "erreurs": [],
+ "stats_scrapy": {
+  "downloader/request_count": 440,
+  "downloader/response_count": 440,
+  "elapsed_time_seconds": 1078.741428116
+ },
+ "corrections": [
+  {
+   "date": "2026-12-17T11:37:56Z",
+   "transformation": "T5 corrigé : masquage des numéros au format international collé (+216XXXXXXXX, 00216XXXXXXXX)",
+   "script": "collecte/masquage_correctif.py",
+   "annonces_corrigees": 7,
+   "valeurs_champs": 7,
+   "valeurs_variantes": 7,
+   "note": "champs de texte libre et leurs copies dans variantes ; aucune autre valeur modifiée"
+  },
+  {
+   "date": "2026-12-17T14:56:45Z",
+   "transformation": "T5 corrigé : masquage des numéros au format international collé (+216XXXXXXXX, 00216XXXXXXXX) et masquages ponctuels de champs structurés (MASQUAGES_PONCTUELS)",
+   "script": "collecte/masquage_correctif.py",
+   "annonces_corrigees": 2,
+   "valeurs_champs": 4,
+   "valeurs_variantes": 0,
+   "note": "champs de texte libre et leurs copies dans variantes ; aucune autre valeur modifiée"
+  },
+  {
+   "date": "2026-12-17T14:59:14Z",
+   "transformation": "T5 corrigé : masquage des numéros au format international collé (+216XXXXXXXX, 00216XXXXXXXX), numéros dans les URL (masquer_url) et masquages ponctuels de champs structurés",
+   "script": "collecte/masquage_correctif.py",
+   "annonces_corrigees": 2,
+   "valeurs_champs": 2,
+   "valeurs_variantes": 0,
+   "note": "champs de texte libre et leurs copies dans variantes ; aucune autre valeur modifiée"
+  }
+ ]
+}

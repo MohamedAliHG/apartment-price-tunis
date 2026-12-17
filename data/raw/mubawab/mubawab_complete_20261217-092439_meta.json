@@ -1,0 +1,1456 @@
+{
+ "source": "mubawab",
+ "mode": "complete",
+ "horodatage": "20261217-092439",
+ "debut": "2026-12-17T09:24:39Z",
+ "fin": "2026-12-17T11:31:28Z",
+ "raison_fin": "shutdown",
+ "versions": {
+  "schema": "0.2",
+  "extracteur": "0.3",
+  "regles": "0.3"
+ },
+ "parametres": {
+  "delai_s": 2.0,
+  "requetes_simultanees_par_site": 1,
+  "limite_annonces": null,
+  "limite_pages_par_depart": 200,
+  "robots_txt": "respecté sauf pages :p:N (autorisation du groupe)"
+ },
+ "departs": [
+  {
+   "zone": "Tunis et banlieue nord",
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre"
+  },
+  {
+   "zone": "Tunis ville",
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre"
+  },
+  {
+   "zone": "Ariana",
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre"
+  },
+  {
+   "zone": "Ben Arous",
+   "url": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre"
+  },
+  {
+   "zone": "La Manouba",
+   "url": "https://www.mubawab.tn/fr/st/la-manouba/appartements-a-vendre"
+  }
+ ],
+ "sans_fiches": false,
+ "couverture_par_recherche": {
+  "Tunis et banlieue nord": {
+   "compteur_site": 1887,
+   "annonces_distinctes_vues": 1896,
+   "pages_lues": 60
+  },
+  "Tunis ville": {
+   "compteur_site": 800,
+   "annonces_distinctes_vues": 804,
+   "pages_lues": 26
+  },
+  "Ariana": {
+   "compteur_site": 1081,
+   "annonces_distinctes_vues": 1090,
+   "pages_lues": 35
+  },
+  "Ben Arous": {
+   "compteur_site": 263,
+   "annonces_distinctes_vues": 268,
+   "pages_lues": 10
+  },
+  "La Manouba": {
+   "compteur_site": 62,
+   "annonces_distinctes_vues": 62,
+   "pages_lues": 3
+  }
+ },
+ "pages": [
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 1,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 33,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 1,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 19,
+   "doublons_autres_recherches": 14,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 1,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 33,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 1,
+   "url": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 33,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "La Manouba",
+   "page": 1,
+   "url": "https://www.mubawab.tn/fr/st/la-manouba/appartements-a-vendre",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 33,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 2,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:2",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 24,
+   "doublons_autres_recherches": 9,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 2,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:2",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 24,
+   "doublons_autres_recherches": 9,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 2,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:2",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 2,
+   "url": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre:p:2",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "La Manouba",
+   "page": 2,
+   "url": "https://www.mubawab.tn/fr/st/la-manouba/appartements-a-vendre:p:2",
+   "cartes": 29,
+   "nouvelles_pour_la_recherche": 29,
+   "nouvelles_pour_la_source": 29,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 3,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:3",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 22,
+   "doublons_autres_recherches": 10,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 3,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:3",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 29,
+   "doublons_autres_recherches": 3,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 3,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:3",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 3,
+   "url": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre:p:3",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "La Manouba",
+   "page": 3,
+   "url": "https://www.mubawab.tn/fr/st/la-manouba/appartements-a-vendre:p:3",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 33
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 4,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:4",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 20,
+   "doublons_autres_recherches": 13,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 4,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:4",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 29,
+   "doublons_autres_recherches": 3,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 4,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:4",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 33,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 4,
+   "url": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre:p:4",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 5,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:5",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 22,
+   "doublons_autres_recherches": 11,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 5,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:5",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 3,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 5,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:5",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 5,
+   "url": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre:p:5",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 6,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:6",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 22,
+   "doublons_autres_recherches": 11,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 6,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:6",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 2,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 6,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:6",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 6,
+   "url": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre:p:6",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 7,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:7",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 19,
+   "doublons_autres_recherches": 13,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 7,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:7",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 31,
+   "doublons_autres_recherches": 2,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 7,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:7",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 7,
+   "url": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre:p:7",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 8,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:8",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 19,
+   "doublons_autres_recherches": 13,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 8,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:8",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 31,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 8,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:8",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 8,
+   "url": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre:p:8",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 9,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:9",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 17,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 9,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:9",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 31,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 9,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:9",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 9,
+   "url": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre:p:9",
+   "cartes": 7,
+   "nouvelles_pour_la_recherche": 7,
+   "nouvelles_pour_la_source": 7,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 10,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:10",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 21,
+   "doublons_autres_recherches": 12,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 10,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:10",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 31,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 10,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:10",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 10,
+   "url": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre:p:10",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 11,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:11",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 23,
+   "doublons_autres_recherches": 9,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 11,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:11",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 31,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 11,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:11",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 12,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:12",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 17,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 12,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:12",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 12,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:12",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 13,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:13",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 18,
+   "doublons_autres_recherches": 15,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 13,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:13",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 13,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:13",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 14,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:14",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 18,
+   "doublons_autres_recherches": 14,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 14,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:14",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 14,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:14",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 15,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:15",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 22,
+   "doublons_autres_recherches": 10,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 15,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:15",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 15,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:15",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 16,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:16",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 22,
+   "doublons_autres_recherches": 10,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 16,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:16",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 16,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:16",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 17,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:17",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 16,
+   "doublons_autres_recherches": 16,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 17,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:17",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 17,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:17",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 18,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:18",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 19,
+   "doublons_autres_recherches": 13,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 18,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:18",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 18,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:18",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 19,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:19",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 24,
+   "doublons_autres_recherches": 8,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 19,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:19",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 19,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:19",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 20,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:20",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 22,
+   "doublons_autres_recherches": 10,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 20,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:20",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 20,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:20",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 21,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:21",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 18,
+   "doublons_autres_recherches": 14,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 21,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:21",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 21,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:21",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 22,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:22",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 20,
+   "doublons_autres_recherches": 13,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 22,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:22",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 22,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:22",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 23,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:23",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 21,
+   "doublons_autres_recherches": 11,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 23,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:23",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 23,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:23",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 24,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:24",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 22,
+   "doublons_autres_recherches": 10,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 24,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:24",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 24,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:24",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 25,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:25",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 17,
+   "doublons_autres_recherches": 15,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 25,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:25",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 25,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:25",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 26,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:26",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 13,
+   "doublons_autres_recherches": 19,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis ville",
+   "page": 26,
+   "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre:p:26",
+   "cartes": 32,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 32
+  },
+  {
+   "zone": "Ariana",
+   "page": 26,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:26",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 1,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 27,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:27",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 33,
+   "nouvelles_pour_la_source": 16,
+   "doublons_autres_recherches": 17,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 27,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:27",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 28,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:28",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 21,
+   "doublons_autres_recherches": 11,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 28,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:28",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 31,
+   "nouvelles_pour_la_source": 31,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 2
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 29,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:29",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 24,
+   "doublons_autres_recherches": 8,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 29,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:29",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 30,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:30",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 19,
+   "doublons_autres_recherches": 13,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 30,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:30",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 31,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:31",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 21,
+   "doublons_autres_recherches": 11,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 31,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:31",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 32,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:32",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 18,
+   "doublons_autres_recherches": 14,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 32,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:32",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 33,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:33",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 22,
+   "doublons_autres_recherches": 10,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 33,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:33",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 32,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 34,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:34",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 22,
+   "doublons_autres_recherches": 10,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 34,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:34",
+   "cartes": 27,
+   "nouvelles_pour_la_recherche": 26,
+   "nouvelles_pour_la_source": 26,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 35,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:35",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 15,
+   "doublons_autres_recherches": 17,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 35,
+   "url": "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre:p:35",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 36,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:36",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 19,
+   "doublons_autres_recherches": 13,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 37,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:37",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 11,
+   "doublons_autres_recherches": 21,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 38,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:38",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 17,
+   "doublons_autres_recherches": 15,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 39,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:39",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 22,
+   "doublons_autres_recherches": 10,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 40,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:40",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 21,
+   "doublons_autres_recherches": 11,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 41,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:41",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 20,
+   "doublons_autres_recherches": 12,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 42,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:42",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 9,
+   "doublons_autres_recherches": 23,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 43,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:43",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 16,
+   "doublons_autres_recherches": 16,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 44,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:44",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 16,
+   "doublons_autres_recherches": 16,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 45,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:45",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 17,
+   "doublons_autres_recherches": 15,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 46,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:46",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 14,
+   "doublons_autres_recherches": 18,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 47,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:47",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 24,
+   "doublons_autres_recherches": 8,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 48,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:48",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 20,
+   "doublons_autres_recherches": 12,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 49,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:49",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 20,
+   "doublons_autres_recherches": 12,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 50,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:50",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 18,
+   "doublons_autres_recherches": 14,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 51,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:51",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 19,
+   "doublons_autres_recherches": 13,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 52,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:52",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 16,
+   "doublons_autres_recherches": 16,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 53,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:53",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 19,
+   "doublons_autres_recherches": 13,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 54,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:54",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 16,
+   "doublons_autres_recherches": 16,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 55,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:55",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 16,
+   "doublons_autres_recherches": 16,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 56,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:56",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 14,
+   "doublons_autres_recherches": 18,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 57,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:57",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 17,
+   "doublons_autres_recherches": 15,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 58,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:58",
+   "cartes": 33,
+   "nouvelles_pour_la_recherche": 32,
+   "nouvelles_pour_la_source": 24,
+   "doublons_autres_recherches": 8,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 59,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:59",
+   "cartes": 32,
+   "nouvelles_pour_la_recherche": 31,
+   "nouvelles_pour_la_source": 19,
+   "doublons_autres_recherches": 12,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis et banlieue nord",
+   "page": 60,
+   "url": "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre:p:60",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  }
+ ],
+ "bilan": {
+  "pages_liste": 134,
+  "cartes_vues": 4285,
+  "doublons_ignores": 818,
+  "repetitions_meme_recherche": 165,
+  "fiches_demandees": 3302,
+  "fiches_exportees": 1734
+ },
+ "decisions_perimetre": {
+  "a_verifier": 69,
+  "retenir": 1642,
+  "exclure": 23
+ },
+ "qualite_prix": {
+  "exploitable": 1388,
+  "absent": 345,
+  "a_verifier": 1
+ },
+ "arret_pagination": [
+  "La Manouba : page 3 sans annonce nouvelle pour cette recherche (page répétée par le site)",
+  "Ben Arous : page 10 vide (fin des résultats)",
+  "Tunis ville : page 26 sans annonce nouvelle pour cette recherche (page répétée par le site)",
+  "Ariana : page 35 vide (fin des résultats)",
+  "Tunis et banlieue nord : page 60 vide (fin des résultats)"
+ ],
+ "annonces_indisponibles": [],
+ "erreurs": [],
+ "stats_scrapy": {
+  "downloader/request_count": 3024,
+  "downloader/response_count": 3021,
+  "retry/count": 1155,
+  "elapsed_time_seconds": 7608.720557309001
+ },
+ "corrections": [
+  {
+   "date": "2026-12-17T14:59:17Z",
+   "transformation": "T5 corrigé : masquage des numéros au format international collé (+216XXXXXXXX, 00216XXXXXXXX), numéros dans les URL (masquer_url) et masquages ponctuels de champs structurés",
+   "script": "collecte/masquage_correctif.py",
+   "annonces_corrigees": 3,
+   "valeurs_champs": 3,
+   "valeurs_variantes": 0,
+   "note": "champs de texte libre et leurs copies dans variantes ; aucune autre valeur modifiée"
+  }
+ ]
+}

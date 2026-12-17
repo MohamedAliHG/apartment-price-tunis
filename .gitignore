@@ -1,0 +1,25 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Pages HTML complètes téléchargées pendant l'exploration :
+# elles contiennent des données personnelles (téléphones, noms) -> jamais versionnées.
+# Les manifestes exploration/cache/listes.json et fiches.json (URL, dates, statuts) restent versionnés.
+exploration/cache/listes/
+exploration/cache/fiches/
+exploration/cache_pilote/listes/
+exploration/cache_pilote/fiches/
+
+# Essais des spiders (petits volumes) : régénérables, non versionnés
+data/essais/
+.pytest_cache/
+
+# Données collectées (volumineuses, textes de sites tiers) : partagées hors de git, vérifiables par
+# les empreintes SHA-256 de data/csv/manifeste.json. Les résumés _meta.json, bilans, journaux,
+# dictionnaire, manifeste et LISEZMOI restent versionnés.
+data/raw/**/*.jsonl
+data/csv/*.csv
+!data/csv/dictionnaire_colonnes.csv
+data/raw/*.out
+*.tmp

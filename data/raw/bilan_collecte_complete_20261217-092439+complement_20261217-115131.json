@@ -1,0 +1,704 @@
+{
+ "mode": "complete",
+ "horodatage": "20261217-092439",
+ "journal": {
+  "niveaux": {},
+  "messages_frequents": []
+ },
+ "sources": {
+  "mubawab": {
+   "raison_fin": "shutdown",
+   "debut": "2026-12-17T09:24:39Z",
+   "fin": "2026-12-17T11:31:28Z",
+   "complement_de": [],
+   "deja_exportes_ignores": 0,
+   "duree_s": 7608.720557309001,
+   "requetes": 3024,
+   "nouvelles_tentatives": 1155,
+   "statuts_http": {},
+   "motifs_nouvelles_tentatives": {},
+   "delai_s": 2.0,
+   "retry_after": {},
+   "refus_robots": 0,
+   "pages_liste": 134,
+   "cartes_vues": 4285,
+   "annonces_distinctes": 3302,
+   "doublons_entre_recherches": 818,
+   "repetitions_meme_recherche": 165,
+   "fiches_demandees": 3302,
+   "fiches_exportees": 1734,
+   "annonces_indisponibles": 0,
+   "urls_indisponibles": [],
+   "motifs_indisponibles": {},
+   "erreurs": 0,
+   "erreurs_pages_liste": 0,
+   "erreurs_fiches": 0,
+   "types_erreurs": {},
+   "fiches_sans_suite": 1568,
+   "decisions": {
+    "a_verifier": 69,
+    "retenir": 1642,
+    "exclure": 23
+   },
+   "qualite_prix": {
+    "exploitable": 1388,
+    "absent": 345,
+    "a_verifier": 1
+   },
+   "utilisables_modele": 1353,
+   "conflits_gouvernorat": 92,
+   "export": {
+    "fichier": "data/raw/mubawab/mubawab_complete_20261217-092439.jsonl",
+    "lignes": 1734,
+    "lignes_invalides": 0,
+    "ids_dupliques": 0,
+    "champs_manquants": {},
+    "versions": {
+     "0.2 / 0.3 / 0.3": 1734
+    },
+    "cles_personnelles": 0,
+    "telephones_residuels": 0,
+    "telephones_dans_url": 0,
+    "taille_octets": 27776930,
+    "coherent_avec_meta": true
+   },
+   "recherches": [
+    {
+     "zone": "Tunis et banlieue nord",
+     "pages": 60,
+     "cartes": 1946,
+     "distinctes_recherche": 1896,
+     "compteur_site": 1887,
+     "raison_arret": "page 60 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    },
+    {
+     "zone": "Tunis ville",
+     "pages": 26,
+     "cartes": 857,
+     "distinctes_recherche": 804,
+     "compteur_site": 800,
+     "raison_arret": "page 26 sans annonce nouvelle pour cette recherche (page répétée par le site)",
+     "partielle": false,
+     "motifs": []
+    },
+    {
+     "zone": "Ariana",
+     "pages": 35,
+     "cartes": 1116,
+     "distinctes_recherche": 1090,
+     "compteur_site": 1081,
+     "raison_arret": "page 35 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    },
+    {
+     "zone": "Ben Arous",
+     "pages": 10,
+     "cartes": 271,
+     "distinctes_recherche": 268,
+     "compteur_site": 263,
+     "raison_arret": "page 10 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    },
+    {
+     "zone": "La Manouba",
+     "pages": 3,
+     "cartes": 95,
+     "distinctes_recherche": 62,
+     "compteur_site": 62,
+     "raison_arret": "page 3 sans annonce nouvelle pour cette recherche (page répétée par le site)",
+     "partielle": false,
+     "motifs": []
+    }
+   ],
+   "couverture_partielle": [
+    {
+     "zone": "(fiches)",
+     "motifs": [
+      "1568 fiche(s) demandée(s) jamais reçue(s) (exécution interrompue : shutdown)"
+     ]
+    }
+   ],
+   "complement": {
+    "raison_fin": "finished",
+    "debut": "2026-12-17T11:51:31Z",
+    "fin": "2026-12-17T14:49:31Z",
+    "complement_de": [
+     "data/raw/mubawab/mubawab_complete_20261217-092439.jsonl"
+    ],
+    "deja_exportes_ignores": 1729,
+    "duree_s": 10679.120322651,
+    "requetes": 1708,
+    "nouvelles_tentatives": 1,
+    "statuts_http": {
+     "200": 1703,
+     "301": 4
+    },
+    "motifs_nouvelles_tentatives": {
+     "scrapy.exceptions.DownloadTimeoutError": 1
+    },
+    "delai_s": 5.0,
+    "retry_after": {},
+    "refus_robots": 0,
+    "pages_liste": 134,
+    "cartes_vues": 4284,
+    "annonces_distinctes": 3297,
+    "doublons_entre_recherches": 818,
+    "repetitions_meme_recherche": 169,
+    "fiches_demandees": 1568,
+    "fiches_exportees": 1568,
+    "annonces_indisponibles": 0,
+    "urls_indisponibles": [],
+    "motifs_indisponibles": {},
+    "erreurs": 0,
+    "erreurs_pages_liste": 0,
+    "erreurs_fiches": 0,
+    "types_erreurs": {},
+    "fiches_sans_suite": 0,
+    "decisions": {
+     "retenir": 1509,
+     "a_verifier": 39,
+     "exclure": 20
+    },
+    "qualite_prix": {
+     "exploitable": 1238,
+     "absent": 327,
+     "a_verifier": 3
+    },
+    "utilisables_modele": 1209,
+    "conflits_gouvernorat": 103,
+    "export": {
+     "fichier": "data/raw/mubawab/mubawab_complete-complement_20261217-115131.jsonl",
+     "lignes": 1568,
+     "lignes_invalides": 0,
+     "ids_dupliques": 0,
+     "champs_manquants": {},
+     "versions": {
+      "0.2 / 0.3 / 0.3": 1568
+     },
+     "cles_personnelles": 0,
+     "telephones_residuels": 0,
+     "telephones_dans_url": 0,
+     "taille_octets": 25924390,
+     "coherent_avec_meta": true
+    },
+    "recherches": [
+     {
+      "zone": "Tunis et banlieue nord",
+      "pages": 60,
+      "cartes": 1946,
+      "distinctes_recherche": 1891,
+      "compteur_site": 1887,
+      "raison_arret": "page 60 vide (fin des résultats)",
+      "partielle": false,
+      "motifs": []
+     },
+     {
+      "zone": "Tunis ville",
+      "pages": 26,
+      "cartes": 857,
+      "distinctes_recherche": 804,
+      "compteur_site": 800,
+      "raison_arret": "page 26 sans annonce nouvelle pour cette recherche (page répétée par le site)",
+      "partielle": false,
+      "motifs": []
+     },
+     {
+      "zone": "Ariana",
+      "pages": 35,
+      "cartes": 1115,
+      "distinctes_recherche": 1090,
+      "compteur_site": 1081,
+      "raison_arret": "page 35 vide (fin des résultats)",
+      "partielle": false,
+      "motifs": []
+     },
+     {
+      "zone": "Ben Arous",
+      "pages": 10,
+      "cartes": 271,
+      "distinctes_recherche": 268,
+      "compteur_site": 263,
+      "raison_arret": "page 10 vide (fin des résultats)",
+      "partielle": false,
+      "motifs": []
+     },
+     {
+      "zone": "La Manouba",
+      "pages": 3,
+      "cartes": 95,
+      "distinctes_recherche": 62,
+      "compteur_site": 62,
+      "raison_arret": "page 3 sans annonce nouvelle pour cette recherche (page répétée par le site)",
+      "partielle": false,
+      "motifs": []
+     }
+    ],
+    "couverture_partielle": []
+   },
+   "cumul": {
+    "fiches_exportees": 3302,
+    "exportees_principal": 1734,
+    "exportees_complement": 1568,
+    "ids_dans_les_deux_exports": 0,
+    "annonces_distinctes": 3302,
+    "annonces_indisponibles": 0,
+    "erreurs": 0,
+    "decisions": {
+     "a_verifier": 108,
+     "retenir": 3151,
+     "exclure": 43
+    },
+    "qualite_prix": {
+     "exploitable": 2626,
+     "absent": 672,
+     "a_verifier": 4
+    },
+    "utilisables_modele": 2562,
+    "conflits_gouvernorat": 195,
+    "couverture_partielle": [],
+    "recherches": [
+     {
+      "zone": "Tunis et banlieue nord",
+      "pages": 60,
+      "cartes": 1946,
+      "distinctes_recherche": 1891,
+      "compteur_site": 1887,
+      "raison_arret": "page 60 vide (fin des résultats)",
+      "partielle": false,
+      "motifs": []
+     },
+     {
+      "zone": "Tunis ville",
+      "pages": 26,
+      "cartes": 857,
+      "distinctes_recherche": 804,
+      "compteur_site": 800,
+      "raison_arret": "page 26 sans annonce nouvelle pour cette recherche (page répétée par le site)",
+      "partielle": false,
+      "motifs": []
+     },
+     {
+      "zone": "Ariana",
+      "pages": 35,
+      "cartes": 1115,
+      "distinctes_recherche": 1090,
+      "compteur_site": 1081,
+      "raison_arret": "page 35 vide (fin des résultats)",
+      "partielle": false,
+      "motifs": []
+     },
+     {
+      "zone": "Ben Arous",
+      "pages": 10,
+      "cartes": 271,
+      "distinctes_recherche": 268,
+      "compteur_site": 263,
+      "raison_arret": "page 10 vide (fin des résultats)",
+      "partielle": false,
+      "motifs": []
+     },
+     {
+      "zone": "La Manouba",
+      "pages": 3,
+      "cartes": 95,
+      "distinctes_recherche": 62,
+      "compteur_site": 62,
+      "raison_arret": "page 3 sans annonce nouvelle pour cette recherche (page répétée par le site)",
+      "partielle": false,
+      "motifs": []
+     }
+    ]
+   }
+  },
+  "tayara": {
+   "raison_fin": "finished",
+   "debut": "2026-12-17T09:24:39Z",
+   "fin": "2026-12-17T11:30:39Z",
+   "complement_de": [],
+   "deja_exportes_ignores": 0,
+   "duree_s": 7559.318755839,
+   "requetes": 3022,
+   "nouvelles_tentatives": 2,
+   "statuts_http": {},
+   "motifs_nouvelles_tentatives": {},
+   "delai_s": 2.0,
+   "retry_after": {},
+   "refus_robots": 0,
+   "pages_liste": 103,
+   "cartes_vues": 2916,
+   "annonces_distinctes": 2914,
+   "doublons_entre_recherches": 0,
+   "repetitions_meme_recherche": 2,
+   "fiches_demandees": 2914,
+   "fiches_exportees": 2883,
+   "annonces_indisponibles": 1,
+   "urls_indisponibles": [
+    "https://www.tayara.tn/listing/c/undefined/undefined/"
+   ],
+   "motifs_indisponibles": {
+    "page sans adDetails (annonce retirée : redirection vers une page de liste)": 1
+   },
+   "erreurs": 0,
+   "erreurs_pages_liste": 0,
+   "erreurs_fiches": 0,
+   "types_erreurs": {},
+   "fiches_sans_suite": 30,
+   "decisions": {
+    "retenir": 918,
+    "a_verifier": 77,
+    "exclure": 1888
+   },
+   "qualite_prix": {
+    "exploitable": 773,
+    "a_verifier": 1818,
+    "absent": 292
+   },
+   "utilisables_modele": 725,
+   "conflits_gouvernorat": 249,
+   "export": {
+    "fichier": "data/raw/tayara/tayara_complete_20261217-092439.jsonl",
+    "lignes": 2883,
+    "lignes_invalides": 0,
+    "ids_dupliques": 0,
+    "champs_manquants": {},
+    "versions": {
+     "0.2 / 0.3 / 0.3": 2883
+    },
+    "cles_personnelles": 0,
+    "telephones_residuels": 0,
+    "telephones_dans_url": 0,
+    "taille_octets": 26692044,
+    "coherent_avec_meta": true
+   },
+   "recherches": [
+    {
+     "zone": "Tunis",
+     "pages": 56,
+     "cartes": 1637,
+     "distinctes_recherche": 1635,
+     "compteur_site": 1636,
+     "raison_arret": "page 56 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    },
+    {
+     "zone": "Ariana",
+     "pages": 29,
+     "cartes": 826,
+     "distinctes_recherche": 826,
+     "compteur_site": 826,
+     "raison_arret": "page 29 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    },
+    {
+     "zone": "Ben Arous",
+     "pages": 15,
+     "cartes": 393,
+     "distinctes_recherche": 393,
+     "compteur_site": 393,
+     "raison_arret": "page 15 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    },
+    {
+     "zone": "La Manouba",
+     "pages": 3,
+     "cartes": 60,
+     "distinctes_recherche": 60,
+     "compteur_site": 60,
+     "raison_arret": "page 3 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    }
+   ],
+   "couverture_partielle": [
+    {
+     "zone": "(fiches)",
+     "motifs": [
+      "30 fiche(s) demandée(s) jamais reçue(s) (exécution interrompue : finished)"
+     ]
+    }
+   ]
+  },
+  "tecnocasa": {
+   "raison_fin": "finished",
+   "debut": "2026-12-17T09:24:39Z",
+   "fin": "2026-12-17T10:14:12Z",
+   "complement_de": [],
+   "deja_exportes_ignores": 0,
+   "duree_s": 2972.4771069649996,
+   "requetes": 465,
+   "nouvelles_tentatives": 31,
+   "statuts_http": {},
+   "motifs_nouvelles_tentatives": {},
+   "delai_s": 2.0,
+   "retry_after": {},
+   "refus_robots": 0,
+   "pages_liste": 28,
+   "cartes_vues": 420,
+   "annonces_distinctes": 405,
+   "doublons_entre_recherches": 0,
+   "repetitions_meme_recherche": 15,
+   "fiches_demandees": 405,
+   "fiches_exportees": 404,
+   "annonces_indisponibles": 1,
+   "urls_indisponibles": [
+    "https://www.tecnocasa.tn/vendre/appartement/grand-tunis/la-soukra/65169.html"
+   ],
+   "motifs_indisponibles": {
+    "HTTP N": 1
+   },
+   "erreurs": 0,
+   "erreurs_pages_liste": 0,
+   "erreurs_fiches": 0,
+   "types_erreurs": {},
+   "fiches_sans_suite": 0,
+   "decisions": {
+    "retenir": 404
+   },
+   "qualite_prix": {
+    "exploitable": 404
+   },
+   "utilisables_modele": 404,
+   "conflits_gouvernorat": 3,
+   "export": {
+    "fichier": "data/raw/tecnocasa/tecnocasa_complete_20261217-092439.jsonl",
+    "lignes": 404,
+    "lignes_invalides": 0,
+    "ids_dupliques": 0,
+    "champs_manquants": {},
+    "versions": {
+     "0.2 / 0.3 / 0.3": 404
+    },
+    "cles_personnelles": 0,
+    "telephones_residuels": 0,
+    "telephones_dans_url": 0,
+    "taille_octets": 5302453,
+    "coherent_avec_meta": true
+   },
+   "recherches": [
+    {
+     "zone": "Grand Tunis",
+     "pages": 28,
+     "cartes": 420,
+     "distinctes_recherche": 405,
+     "compteur_site": 405,
+     "raison_arret": "page 28 sans annonce nouvelle pour cette recherche (page répétée par le site)",
+     "partielle": false,
+     "motifs": []
+    }
+   ],
+   "couverture_partielle": []
+  },
+  "menzili": {
+   "raison_fin": "finished",
+   "debut": "2026-12-17T09:24:39Z",
+   "fin": "2026-12-17T09:31:41Z",
+   "complement_de": [],
+   "deja_exportes_ignores": 0,
+   "duree_s": 421.44796225999926,
+   "requetes": 178,
+   "nouvelles_tentatives": 0,
+   "statuts_http": {},
+   "motifs_nouvelles_tentatives": {},
+   "delai_s": 2.0,
+   "retry_after": {},
+   "refus_robots": 0,
+   "pages_liste": 13,
+   "cartes_vues": 168,
+   "annonces_distinctes": 164,
+   "doublons_entre_recherches": 0,
+   "repetitions_meme_recherche": 4,
+   "fiches_demandees": 164,
+   "fiches_exportees": 164,
+   "annonces_indisponibles": 0,
+   "urls_indisponibles": [],
+   "motifs_indisponibles": {},
+   "erreurs": 0,
+   "erreurs_pages_liste": 0,
+   "erreurs_fiches": 0,
+   "types_erreurs": {},
+   "fiches_sans_suite": 0,
+   "decisions": {
+    "retenir": 151,
+    "exclure": 11,
+    "a_verifier": 2
+   },
+   "qualite_prix": {
+    "exploitable": 155,
+    "absent": 7,
+    "a_verifier": 2
+   },
+   "utilisables_modele": 143,
+   "conflits_gouvernorat": 1,
+   "export": {
+    "fichier": "data/raw/menzili/menzili_complete_20261217-092439.jsonl",
+    "lignes": 164,
+    "lignes_invalides": 0,
+    "ids_dupliques": 0,
+    "champs_manquants": {},
+    "versions": {
+     "0.2 / 0.3 / 0.3": 164
+    },
+    "cles_personnelles": 0,
+    "telephones_residuels": 0,
+    "telephones_dans_url": 0,
+    "taille_octets": 1991749,
+    "coherent_avec_meta": true
+   },
+   "recherches": [
+    {
+     "zone": "Tunis",
+     "pages": 5,
+     "cartes": 83,
+     "distinctes_recherche": 80,
+     "compteur_site": 83,
+     "raison_arret": "page 5 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    },
+    {
+     "zone": "Ariana",
+     "pages": 3,
+     "cartes": 49,
+     "distinctes_recherche": 48,
+     "compteur_site": 49,
+     "raison_arret": "page 3 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    },
+    {
+     "zone": "Ben Arous",
+     "pages": 3,
+     "cartes": 28,
+     "distinctes_recherche": 28,
+     "compteur_site": 28,
+     "raison_arret": "page 3 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    },
+    {
+     "zone": "Manouba",
+     "pages": 2,
+     "cartes": 8,
+     "distinctes_recherche": 8,
+     "compteur_site": 8,
+     "raison_arret": "page 2 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    }
+   ],
+   "couverture_partielle": []
+  },
+  "affare": {
+   "raison_fin": "finished",
+   "debut": "2026-12-17T09:24:39Z",
+   "fin": "2026-12-17T09:42:38Z",
+   "complement_de": [],
+   "deja_exportes_ignores": 0,
+   "duree_s": 1078.741428116,
+   "requetes": 440,
+   "nouvelles_tentatives": 0,
+   "statuts_http": {},
+   "motifs_nouvelles_tentatives": {},
+   "delai_s": 2.0,
+   "retry_after": {},
+   "refus_robots": 0,
+   "pages_liste": 20,
+   "cartes_vues": 419,
+   "annonces_distinctes": 419,
+   "doublons_entre_recherches": 0,
+   "repetitions_meme_recherche": 0,
+   "fiches_demandees": 419,
+   "fiches_exportees": 419,
+   "annonces_indisponibles": 0,
+   "urls_indisponibles": [],
+   "motifs_indisponibles": {},
+   "erreurs": 0,
+   "erreurs_pages_liste": 0,
+   "erreurs_fiches": 0,
+   "types_erreurs": {},
+   "fiches_sans_suite": 0,
+   "decisions": {
+    "retenir": 393,
+    "a_verifier": 19,
+    "exclure": 7
+   },
+   "qualite_prix": {
+    "a_verifier": 33,
+    "exploitable": 346,
+    "absent": 40
+   },
+   "utilisables_modele": 332,
+   "conflits_gouvernorat": 40,
+   "export": {
+    "fichier": "data/raw/affare/affare_complete_20261217-092439.jsonl",
+    "lignes": 419,
+    "lignes_invalides": 0,
+    "ids_dupliques": 0,
+    "champs_manquants": {},
+    "versions": {
+     "0.2 / 0.3 / 0.3": 419
+    },
+    "cles_personnelles": 0,
+    "telephones_residuels": 0,
+    "telephones_dans_url": 0,
+    "taille_octets": 3962785,
+    "coherent_avec_meta": true
+   },
+   "recherches": [
+    {
+     "zone": "Tunis",
+     "pages": 6,
+     "cartes": 124,
+     "distinctes_recherche": 124,
+     "compteur_site": 124,
+     "raison_arret": "page 6 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    },
+    {
+     "zone": "Ariana",
+     "pages": 8,
+     "cartes": 195,
+     "distinctes_recherche": 195,
+     "compteur_site": 195,
+     "raison_arret": "page 8 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    },
+    {
+     "zone": "Ben Arous",
+     "pages": 4,
+     "cartes": 80,
+     "distinctes_recherche": 80,
+     "compteur_site": 80,
+     "raison_arret": "page 4 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    },
+    {
+     "zone": "Manouba",
+     "pages": 2,
+     "cartes": 20,
+     "distinctes_recherche": 20,
+     "compteur_site": 20,
+     "raison_arret": "page 2 vide (fin des résultats)",
+     "partielle": false,
+     "motifs": []
+    }
+   ],
+   "couverture_partielle": []
+  }
+ },
+ "complement": "20261217-115131",
+ "journal_complement": {
+  "niveaux": {},
+  "messages_frequents": []
+ }
+}

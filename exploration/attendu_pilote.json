@@ -1,0 +1,1640 @@
+{
+ "_methode": "Étiquetage manuel des fiches de la collecte pilote (17/12/2026), établi en lisant titre, description et champs, AVANT l'exécution des règles sur ce lot (phase « faits » sans décisions). Valeurs : oui / non / a_verifier. Les conflits de gouvernorat reposent sur le référentiel de localités (hypothèse). Script : etiquetage_pilote.py",
+ "etiquettes": {
+  "8111785": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8361830": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8441292": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Description : « investissement locatif » (ne doit pas être lu comme une location)"
+  },
+  "8462708": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8458687": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8439917": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8440184": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "4086": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "a_verifier",
+   "appartement": "a_verifier",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Fiche « projet » /fr/p/ (programme immobilier, pas une annonce d'appartement), Cité el Ghazela Raoued (Ariana) trouvée sur une page Ben Arous ; aucune transaction déclarée"
+  },
+  "8447848": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8312660": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "7934677": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8445355": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8053643": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8053648": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8465067": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8447843": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8447852": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8447855": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8447859": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8440151": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8450353": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8386944": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8459195": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8450416": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8410115": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8467065": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8464462": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8377394": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8465976": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8317919": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8465552": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8465540": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Duplex : inclus (P1)"
+  },
+  "8465438": {
+   "strate": "perimetre",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "« Hammam Chatt » = Hammam Chott (Ben Arous), orthographe absente du référentiel"
+  },
+  "6b228d7dd9a026896d9466f9": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b2288526e3f411b920fdc55": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b22870b6e3f411b920fdbcf": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location ; prix 0"
+  },
+  "677d70a6b7de28167ed0a01a": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "« style duplex » : inclus (P1)"
+  },
+  "6b2282786e3f411b920fda4e": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location ; prix 0"
+  },
+  "6b22766a83ada23b4719989b": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location ; prix 0"
+  },
+  "6af1b1cd28cf9f77de8b2583": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b226d486e3f411b920fd1aa": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6b040ccc93934e16d5b841d6": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Champ « À Vendre » mais description « met à la location », prix 1 200 : location"
+  },
+  "6b226beb6e3f411b920fd109": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location à la nuitée, prix 70"
+  },
+  "6ab6e3d226fc672960dbcb15": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b226767d9a026896d94579b": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6b22656383ada23b47198ffe": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6b22622b6e3f411b920fcbb2": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6b00001228cf9f77de91ea0d": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": true,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location ; titre « ain zaghouane » (Tunis) mais déclaré Ariana / Ennasr"
+  },
+  "6b2259966e3f411b920fc8a7": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6b2257fe83ada23b47198ab0": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location ; prix 1"
+  },
+  "6b225779d9a026896d9450d4": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Titre « A VENDRE – S+3 – 470 MDT », prix 470 000, mais champ transaction « À Louer » : vente réelle, champ erroné"
+  },
+  "6a646a837b31d9554f448ccb": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6a646b6e4956ba003a479387": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b084e3028cf9f77de9555f8": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6b016897856ce79226c12d6a": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6b1f79cb6e3f411b920ef707": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6aeeede193934e16d5aed512": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6a608d8a7b31d9554f42b2e7": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6ad8d1dfedf59475163db6de": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b224a06d9a026896d944c40": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b2249ebd9a026896d944c33": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Champ « À Vendre » mais description « A LOUER », prix 1 650 : location"
+  },
+  "6b2249d683ada23b471985ba": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6b059e2a93934e16d5b90533": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6b015c1528cf9f77de925c4d": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6b00657828cf9f77de921713": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location ; prix 0"
+  },
+  "6adf83fc93934e16d5a83324": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6afed3ba93934e16d5b64bc4": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location (usage commercial ou médical)"
+  },
+  "6afdaaeb28cf9f77de90df36": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Titre sans transaction, description en arabe : appartement à Sprols Manouba « pour habiter ou investir » (vente) ; prix 135 = milliers"
+  },
+  "6aabbe6592f69e6be2455c71": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Titre « A vendre », prix 260 000, mais champ transaction « À Louer » : vente réelle, champ erroné"
+  },
+  "6af4a4bc93934e16d5b18d50": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6af9f9d028cf9f77de8f3128": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6af1b58093934e16d5b00bf8": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6af0a59828cf9f77de8ab6e2": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6aeec84e28cf9f77de89e2ef": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6aeb24ad93934e16d5ad2573": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Champ « À Vendre », description en arabe, prix 0 (non communiqué)"
+  },
+  "6ae98e7a28cf9f77de878e52": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6ae6e1aa93934e16d5ab5b11": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6ae3335193934e16d5a9b9c9": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "a_verifier",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Étage de villa (P2)"
+  },
+  "6ae1080028cf9f77de83f512": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "69e115518e208f398164e840": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6a367cec11fc36f5d733440d": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location ; prix 0"
+  },
+  "6adf149828cf9f77de830b39": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6add12b928cf9f77de826b03": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6ab64e2a92f69e6be24ad8bb": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6a5fcf937b31d9554f426de7": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6ab7f91e26fc672960dc3f47": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6ab765eb92f69e6be24b5fc4": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6ab4c65426fc672960da9d04": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "a_verifier",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location ; étage de villa (P2)"
+  },
+  "6ab46d6192f69e6be24a00bc": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6ab038db26fc672960d84496": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location"
+  },
+  "6915ba7f265523b710e3e03a": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "6a2d4007ec535ff6e15559ce": {
+   "strate": "perimetre",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location : titre ou description « à louer / location » et/ou champ transaction location ; prix 0"
+  },
+  "72872": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "73168": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "73709": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "74183": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "73566": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "72263": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "74308": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "71217": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "66465": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "72471": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": true,
+   "note": "Municipalité Tecnocasa « El Menzah » (Tunis dans le référentiel) mais quartier « Menzah 7 » (Ariana)"
+  },
+  "74219": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "73752": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "74087": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "73348": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Duplex : inclus (P1)"
+  },
+  "71419": {
+   "strate": "perimetre",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmu70ote204amxf0hc0ph4m35": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmu5sp7rv026axf0hk06zcoxj": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmu3yuerj052awdn3e3wdh86u": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmu2h8iyn033iwdn31a5jkuf0": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtwy8fpp004fbzxqehos1ae4": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtvrv9uv00lumft8umdpn31s": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtst2mhr01fmpc9uri7lnhj6": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtst1kl801fhpc9u7ry1yxiz": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtsszv3w01fdpc9uu40462mp": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtssymwi01f9pc9utd4ff18c": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Duplex : inclus (P1)"
+  },
+  "cmtkfot8u00as10bebgsuv1ud": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtkfgpcl002n10bet7p4p6s9": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtk6m5gw008022oyvnhz27wv": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtk5z4un005c22oyoduyimn3": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtk2qri201fibn6snu4hqnu4": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtk13a5i017wbn6sb1ih5nsj": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtjzneah011mbn6sfrdiktst": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmthnn4qw05ug5kfx618rdx40": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtf09z5k01vz5kfxnqcmom51": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmtbqqcsc0001lh51v1cejeru": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmt43vksj000xrk4hbjf923sn": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "non",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "« LOCAL INDUSTRIEL 6 259 m² » classé Appartement ; prix 62 590 000"
+  },
+  "cmt1ikifr006qf2zwqtjh568l": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "cmt1bxv340039f2zw0tjrhnx1": {
+   "strate": "perimetre",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "269874": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Prix 0 (non communiqué)"
+  },
+  "270073": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "266118": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "266114": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "266132": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "269712": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "269498": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "269419": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "269371": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "269372": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "269351": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "269293": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Prix 385 = 385 000 DT (milliers) ; région « Kalâat El Andalous » pour Riadh Andalous (même gouvernorat)"
+  },
+  "269257": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "269246": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Titre « POUR LABORATOIRE CABINET MEDICAL » ; description : appartement S+3 à vendre (usage professionnel possible)"
+  },
+  "269212": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "269214": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "268937": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "268938": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "non",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Titre « Bureau s2 », description « à vendre un bureau » : pas un appartement"
+  },
+  "267819": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Prix absent"
+  },
+  "268906": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "266252": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "268246": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": true,
+   "note": "« Manar 2 » déclaré Ariana ; El Manar relève de Tunis (référentiel)"
+  },
+  "268218": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "266079": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Prix absent"
+  },
+  "267003": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Prix absent"
+  },
+  "268157": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": true,
+   "note": "« Manar 2 » déclaré Ariana ; El Manar relève de Tunis (référentiel)"
+  },
+  "267878": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Prix absent ; « Manzah 9C » (orthographe hors référentiel)"
+  },
+  "263115": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "257834": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "267659": {
+   "strate": "perimetre",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false
+  },
+  "8418226": {
+   "strate": "temoin",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "non",
+   "conflit_gouvernorat": false,
+   "note": "Hammamet"
+  },
+  "8408877": {
+   "strate": "temoin",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "non",
+   "conflit_gouvernorat": false,
+   "note": "Hammamet"
+  },
+  "8434274": {
+   "strate": "temoin",
+   "source": "mubawab",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "non",
+   "conflit_gouvernorat": false,
+   "note": "Hammamet"
+  },
+  "8471904": {
+   "strate": "temoin",
+   "source": "mubawab",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location (LeaseOut), Lac 1"
+  },
+  "8234341": {
+   "strate": "temoin",
+   "source": "mubawab",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location (LeaseOut), Lac 1"
+  },
+  "8443161": {
+   "strate": "temoin",
+   "source": "mubawab",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location (LeaseOut), loft duplex Lac 2"
+  },
+  "6b1189e9edaeba2eed2cd601": {
+   "strate": "temoin",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "non",
+   "conflit_gouvernorat": false,
+   "note": "Nabeul"
+  },
+  "6b1960c2920e23c64e94da6f": {
+   "strate": "temoin",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "non",
+   "conflit_gouvernorat": false,
+   "note": "Location annuelle, Nabeul"
+  },
+  "6b2100026e3f411b920f6648": {
+   "strate": "temoin",
+   "source": "tayara",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "non",
+   "conflit_gouvernorat": false,
+   "note": "Kélibia (Nabeul)"
+  },
+  "6b229ded83ada23b4719a700": {
+   "strate": "temoin",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": true,
+   "note": "Catégorie maisons et villas ; « A louer S+2 », appartements ; Boumhal (Ben Arous) déclaré Tunis/Tunis"
+  },
+  "6b225d416e3f411b920fc9f5": {
+   "strate": "temoin",
+   "source": "tayara",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Catégorie maisons et villas ; duplex S+2 en résidence (appartement, P1) à louer"
+  },
+  "6b228c6bd9a026896d9466a0": {
+   "strate": "temoin",
+   "source": "tayara",
+   "vente": "a_verifier",
+   "appartement": "non",
+   "grand_tunis": "a_verifier",
+   "conflit_gouvernorat": false,
+   "note": "Annonce d'un intermédiaire (« وسيط عقاري ») pour toute la Tunisie : aucun bien"
+  },
+  "74577": {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location"
+  },
+  "74627": {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": true,
+   "note": "Location ; duplex ; « El Menzah » / « Menzah 8 » (même cas que 72471)"
+  },
+  "74541": {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location"
+  },
+  "74256": {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "non",
+   "conflit_gouvernorat": false,
+   "note": "Hergla (Sousse)"
+  },
+  "74249": {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "non",
+   "conflit_gouvernorat": false,
+   "note": "Sousse"
+  },
+  "72915": {
+   "strate": "temoin",
+   "source": "tecnocasa",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "non",
+   "conflit_gouvernorat": false,
+   "note": "Sahloul (Sousse)"
+  },
+  "cmx7le0wu006i1316kbgt0y2l": {
+   "strate": "temoin",
+   "source": "menzili",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location"
+  },
+  "cmxdfyx7i00rkv4ddhronwoh7": {
+   "strate": "temoin",
+   "source": "menzili",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Colocation (une chambre)"
+  },
+  "cmxg44k0o005y7ghjrfkkl2hk": {
+   "strate": "temoin",
+   "source": "menzili",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location"
+  },
+  "cmxd4pgsz00lzjfg6ccdxwxuu": {
+   "strate": "temoin",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "non",
+   "conflit_gouvernorat": false,
+   "note": "Sousse"
+  },
+  "cmx4qhp8a001jwt8zya7can0v": {
+   "strate": "temoin",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "non",
+   "conflit_gouvernorat": false,
+   "note": "Sousse ; vente, prix 1 000 (unité douteuse)"
+  },
+  "cmubclibz01hqel2n5evori42": {
+   "strate": "temoin",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "non",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Villa"
+  },
+  "cmxorcafp00la4q6ypg0e54hn": {
+   "strate": "temoin",
+   "source": "menzili",
+   "vente": "oui",
+   "appartement": "non",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Villa"
+  },
+  "271125": {
+   "strate": "temoin",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "non",
+   "conflit_gouvernorat": false,
+   "note": "Hammam Sousse"
+  },
+  "248860": {
+   "strate": "temoin",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "non",
+   "conflit_gouvernorat": false,
+   "note": "Chatt Mariem (Sousse)"
+  },
+  "268059": {
+   "strate": "temoin",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "oui",
+   "grand_tunis": "non",
+   "conflit_gouvernorat": false,
+   "note": "Hammam Sousse ; prix absent"
+  },
+  "270974": {
+   "strate": "temoin",
+   "source": "affare",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location"
+  },
+  "261718": {
+   "strate": "temoin",
+   "source": "affare",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location ; duplex"
+  },
+  "271183": {
+   "strate": "temoin",
+   "source": "affare",
+   "vente": "non",
+   "appartement": "oui",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Location"
+  },
+  "266879": {
+   "strate": "temoin",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "non",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Villa"
+  },
+  "266864": {
+   "strate": "temoin",
+   "source": "affare",
+   "vente": "oui",
+   "appartement": "non",
+   "grand_tunis": "oui",
+   "conflit_gouvernorat": false,
+   "note": "Villa"
+  }
+ }
+}

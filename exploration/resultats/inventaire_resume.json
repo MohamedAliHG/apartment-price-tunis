@@ -1,0 +1,1098 @@
+{
+ "mubawab": {
+  "cartes_analysees": 182,
+  "fiches_analysees": 15,
+  "provenances": {
+   "carte.html:.adFeature": {
+    "presence": "167/182",
+    "exemple": [
+     "Jardin",
+     "Garage",
+     "Ascenseur",
+     "Piscine",
+     "Concierge",
+     "Salon européen",
+     "Antenne parabolique",
+     "Climatisation",
+     "Chauffage central",
+     "Sécurité",
+     "Double vitrage",
+     "Porte blindée",
+     "Cuisine équipée",
+     "Four"
+    ]
+   },
+   "carte.html:.priceDown>bdi": {
+    "presence": "7/182",
+    "exemple": "30 000"
+   },
+   "carte.html:.priceTag": {
+    "presence": "182/182",
+    "exemple": "139 000 TND"
+   },
+   "carte.html:.priceTag>.priceCurrency": {
+    "presence": "140/182",
+    "exemple": "TND"
+   },
+   "carte.html:.priceTag>bdi": {
+    "presence": "140/182",
+    "exemple": "139 000"
+   },
+   "carte.html:adDetailFeature[chambres]": {
+    "presence": "174/182",
+    "exemple": "1 Ch."
+   },
+   "carte.html:adDetailFeature[livraison]": {
+    "presence": "3/182",
+    "exemple": "Livraison: mai 2027"
+   },
+   "carte.html:adDetailFeature[pièces]": {
+    "presence": "150/182",
+    "exemple": "1 Pièce"
+   },
+   "carte.html:adDetailFeature[salles de bain]": {
+    "presence": "158/182",
+    "exemple": "1 Salle de bain"
+   },
+   "carte.html:adDetailFeature[standing]": {
+    "presence": "3/182",
+    "exemple": "Haut standing"
+   },
+   "carte.html:adDetailFeature[surface]": {
+    "presence": "177/182",
+    "exemple": "33m²"
+   },
+   "carte.html:adDetailFeature[état du chantier]": {
+    "presence": "4/182",
+    "exemple": "En cours de construction"
+   },
+   "carte.html:classe_mise_en_avant": {
+    "presence": "98/182",
+    "exemple": "sPremium"
+   },
+   "carte.html:h2.listingTit": {
+    "presence": "182/182",
+    "exemple": "Superbe appartement à vendre à Bhar Lazreg. 1 chambre"
+   },
+   "carte.html:input.adId": {
+    "presence": "178/182",
+    "exemple": "8357862"
+   },
+   "carte.html:p.listingP": {
+    "presence": "182/182",
+    "exemple": "RESIDENCE LA CONCORDE – APPARTEMENTS HAUT STANDING A BHAR LAZREG Découvrez la ré"
+   },
+   "carte.html:span.listingH3": {
+    "presence": "182/182",
+    "exemple": "Bhar Lazreg, La Marsa"
+   },
+   "carte.url:type_lien": {
+    "presence": "182/182",
+    "exemple": "pa"
+   },
+   "fiche.html:.adFeatures>.adFeature": {
+    "presence": "14/15",
+    "exemple": [
+     "Terrasse",
+     "Ascenseur",
+     "Double vitrage",
+     "Porte blindée"
+    ]
+   },
+   "fiche.html:.blockProp": {
+    "presence": "15/15",
+    "exemple": "A VENDRE: appartement S3 à EL WAHAT / L'AOUINA VECTEUR IMMO propose à vendre un "
+   },
+   "fiche.html:@lat": {
+    "presence": "15/15",
+    "exemple": "36.8533886"
+   },
+   "fiche.html:@lon": {
+    "presence": "15/15",
+    "exemple": "10.2504908"
+   },
+   "fiche.html:adDetailFeature[chambres]": {
+    "presence": "15/15",
+    "exemple": "4 Chambres"
+   },
+   "fiche.html:adDetailFeature[pièces]": {
+    "presence": "13/15",
+    "exemple": "3 Pièces"
+   },
+   "fiche.html:adDetailFeature[salles de bain]": {
+    "presence": "13/15",
+    "exemple": "1 Salle de bain"
+   },
+   "fiche.html:adDetailFeature[surface]": {
+    "presence": "15/15",
+    "exemple": "101m²"
+   },
+   "fiche.html:adMainFeature[Années]": {
+    "presence": "3/15",
+    "exemple": "1-5 ans"
+   },
+   "fiche.html:adMainFeature[Etat]": {
+    "presence": "13/15",
+    "exemple": "Bon état / habitable"
+   },
+   "fiche.html:adMainFeature[Livraison:]": {
+    "presence": "4/15",
+    "exemple": "décembre 2028"
+   },
+   "fiche.html:adMainFeature[Standing]": {
+    "presence": "5/15",
+    "exemple": "Haut standing"
+   },
+   "fiche.html:adMainFeature[Type de bien]": {
+    "presence": "15/15",
+    "exemple": "Appartement"
+   },
+   "fiche.html:adMainFeature[Type du sol]": {
+    "presence": "4/15",
+    "exemple": "Marbre"
+   },
+   "fiche.html:adMainFeature[Étage du bien]": {
+    "presence": "7/15",
+    "exemple": "5ème"
+   },
+   "fiche.html:adMainFeature[État]": {
+    "presence": "5/15",
+    "exemple": "En cours de construction"
+   },
+   "fiche.html:h1": {
+    "presence": "15/15",
+    "exemple": "A VENDRE: appartement S3 à EL WAHAT / L'AOUINA"
+   },
+   "fiche.html:h3.greyTit": {
+    "presence": "15/15",
+    "exemple": "El Aouina à Tunis"
+   },
+   "fiche.html:h3.orangeTit": {
+    "presence": "15/15",
+    "exemple": "325 000 TND"
+   },
+   "fiche.html:h3.orangeTit>.priceCurrency": {
+    "presence": "11/15",
+    "exemple": "TND"
+   },
+   "fiche.html:h3.orangeTit>bdi": {
+    "presence": "11/15",
+    "exemple": "325 000"
+   },
+   "fiche.jsonld:@type": {
+    "presence": "15/15",
+    "exemple": "RealEstateListing"
+   },
+   "fiche.jsonld:dateModified": {
+    "presence": "15/15",
+    "exemple": "2026-12-15"
+   },
+   "fiche.jsonld:datePosted": {
+    "presence": "15/15",
+    "exemple": "2024-11-26"
+   },
+   "fiche.jsonld:description": {
+    "presence": "15/15",
+    "exemple": "VECTEUR IMMO propose à vendre un bel appartement dans une résidence gardée cité "
+   },
+   "fiche.jsonld:name": {
+    "presence": "15/15",
+    "exemple": "A VENDRE: appartement S3 à EL WAHAT / L'AOUINA"
+   },
+   "fiche.jsonld:offers.@type": {
+    "presence": "15/15",
+    "exemple": "Offer"
+   },
+   "fiche.jsonld:offers.availability": {
+    "presence": "15/15",
+    "exemple": "https://schema.org/InStock"
+   },
+   "fiche.jsonld:offers.businessFunction": {
+    "presence": "15/15",
+    "exemple": "http://purl.org/goodrelations/v1#Sell"
+   },
+   "fiche.jsonld:offers.itemOffered.@type": {
+    "presence": "15/15",
+    "exemple": "Apartment"
+   },
+   "fiche.jsonld:offers.itemOffered.address.@type": {
+    "presence": "15/15",
+    "exemple": "PostalAddress"
+   },
+   "fiche.jsonld:offers.itemOffered.address.addressCountry": {
+    "presence": "15/15",
+    "exemple": "TN"
+   },
+   "fiche.jsonld:offers.itemOffered.address.addressLocality": {
+    "presence": "15/15",
+    "exemple": "Tunis"
+   },
+   "fiche.jsonld:offers.itemOffered.containedInPlace.@type": {
+    "presence": "15/15",
+    "exemple": "Place"
+   },
+   "fiche.jsonld:offers.itemOffered.containedInPlace.name": {
+    "presence": "15/15",
+    "exemple": "El Aouina"
+   },
+   "fiche.jsonld:offers.itemOffered.floorSize.@type": {
+    "presence": "15/15",
+    "exemple": "QuantitativeValue"
+   },
+   "fiche.jsonld:offers.itemOffered.floorSize.unitCode": {
+    "presence": "15/15",
+    "exemple": "MTR"
+   },
+   "fiche.jsonld:offers.itemOffered.floorSize.value": {
+    "presence": "15/15",
+    "exemple": 101
+   },
+   "fiche.jsonld:offers.itemOffered.numberOfBathroomsTotal": {
+    "presence": "13/15",
+    "exemple": 1
+   },
+   "fiche.jsonld:offers.itemOffered.numberOfBedrooms": {
+    "presence": "15/15",
+    "exemple": 4
+   },
+   "fiche.jsonld:offers.itemOffered.numberOfRooms": {
+    "presence": "13/15",
+    "exemple": 3
+   },
+   "fiche.jsonld:offers.price": {
+    "presence": "11/15",
+    "exemple": 325000.0
+   },
+   "fiche.jsonld:offers.priceCurrency": {
+    "presence": "11/15",
+    "exemple": "TND"
+   },
+   "fiche.jsonld:offers.seller.@type": {
+    "presence": "15/15",
+    "exemple": "RealEstateAgent"
+   }
+  }
+ },
+ "tayara": {
+  "cartes_analysees": 150,
+  "fiches_analysees": 16,
+  "provenances": {
+   "carte.next:description": {
+    "presence": "150/150",
+    "exemple": "L'agence immo contact met en location a la cité el khadhra ( proche caserne mili"
+   },
+   "carte.next:id": {
+    "presence": "150/150",
+    "exemple": "6b237cd7d9a026896d94ab7d"
+   },
+   "carte.next:location.delegation": {
+    "presence": "150/150",
+    "exemple": "Cité El Khadra"
+   },
+   "carte.next:location.governorate": {
+    "presence": "150/150",
+    "exemple": "Tunis"
+   },
+   "carte.next:metadata.publishedOn": {
+    "presence": "150/150",
+    "exemple": "2026-12-17T06:10:31.000Z"
+   },
+   "carte.next:metadata.publisher.isShop": {
+    "presence": "150/150",
+    "exemple": false
+   },
+   "carte.next:metadata.state": {
+    "presence": "150/150",
+    "exemple": 2
+   },
+   "carte.next:metadata.subCategory": {
+    "presence": "150/150",
+    "exemple": "60be84bd50ab95b45b08a09c"
+   },
+   "carte.next:price": {
+    "presence": "150/150",
+    "exemple": 750
+   },
+   "carte.next:title": {
+    "presence": "150/150",
+    "exemple": "S plus 2 a la cité el khadhra wb4594"
+   },
+   "fiche.next:adDetails.category": {
+    "presence": "16/16",
+    "exemple": "immobilier"
+   },
+   "fiche.next:adDetails.deleted": {
+    "presence": "16/16",
+    "exemple": false
+   },
+   "fiche.next:adDetails.description": {
+    "presence": "16/16",
+    "exemple": "🏡 À VENDRE | APPARTEMENT S+2 – DIRECT PROMOTEUR | LA NOUVELLE SOUKRA\n\n✨ REO Immo"
+   },
+   "fiche.next:adDetails.id": {
+    "presence": "16/16",
+    "exemple": "6b22d19783ada23b4719b827"
+   },
+   "fiche.next:adDetails.level": {
+    "presence": "16/16",
+    "exemple": 0
+   },
+   "fiche.next:adDetails.location.delegation": {
+    "presence": "16/16",
+    "exemple": "Tunis"
+   },
+   "fiche.next:adDetails.location.governorate": {
+    "presence": "16/16",
+    "exemple": "Tunis"
+   },
+   "fiche.next:adDetails.price": {
+    "presence": "16/16",
+    "exemple": 465000
+   },
+   "fiche.next:adDetails.publishedOn": {
+    "presence": "16/16",
+    "exemple": "2026-12-16T17:59:51.000Z"
+   },
+   "fiche.next:adDetails.sold": {
+    "presence": "16/16",
+    "exemple": false
+   },
+   "fiche.next:adDetails.state": {
+    "presence": "16/16",
+    "exemple": 2
+   },
+   "fiche.next:adDetails.subCategoryId": {
+    "presence": "16/16",
+    "exemple": "60be84bd50ab95b45b08a09c"
+   },
+   "fiche.next:adDetails.title": {
+    "presence": "16/16",
+    "exemple": "À VENDRE : Un superbe appartement S+2 ( Direct promoteur ), idéalement situé à L"
+   },
+   "fiche.next:adParams[Chambres]": {
+    "presence": "16/16",
+    "exemple": "2"
+   },
+   "fiche.next:adParams[Salles de bains]": {
+    "presence": "16/16",
+    "exemple": "1"
+   },
+   "fiche.next:adParams[Superficie]": {
+    "presence": "14/16",
+    "exemple": "61"
+   },
+   "fiche.next:adParams[Type de transaction]": {
+    "presence": "16/16",
+    "exemple": "À Vendre"
+   },
+   "fiche.next:adUserData.isShop": {
+    "presence": "16/16",
+    "exemple": false
+   }
+  }
+ },
+ "tecnocasa": {
+  "cartes_analysees": 30,
+  "fiches_analysees": 12,
+  "provenances": {
+   "carte.vue:best_offer": {
+    "presence": "30/30",
+    "exemple": false
+   },
+   "carte.vue:detail_url": {
+    "presence": "30/30",
+    "exemple": "https://www.tecnocasa.tn/vendre/appartement/grand-tunis/ain-zaghouan/74286.html"
+   },
+   "carte.vue:discount": {
+    "presence": "12/30",
+    "exemple": "10 000 DT"
+   },
+   "carte.vue:discount_percentage": {
+    "presence": "30/30",
+    "exemple": "%"
+   },
+   "carte.vue:exclusive": {
+    "presence": "30/30",
+    "exemple": false
+   },
+   "carte.vue:id": {
+    "presence": "30/30",
+    "exemple": 74286
+   },
+   "carte.vue:is_discounted": {
+    "presence": "30/30",
+    "exemple": false
+   },
+   "carte.vue:previous_price": {
+    "presence": "12/30",
+    "exemple": "410 000 DT"
+   },
+   "carte.vue:price": {
+    "presence": "30/30",
+    "exemple": "250 000 DT"
+   },
+   "carte.vue:rooms": {
+    "presence": "28/30",
+    "exemple": "3 pièces"
+   },
+   "carte.vue:rooms_short": {
+    "presence": "28/30",
+    "exemple": "3 pièces"
+   },
+   "carte.vue:subtitle": {
+    "presence": "30/30",
+    "exemple": "Ain Zaghouan, Rue Osmane Bahri - Ain Zaghouane"
+   },
+   "carte.vue:surface": {
+    "presence": "30/30",
+    "exemple": "82 m²"
+   },
+   "carte.vue:title": {
+    "presence": "30/30",
+    "exemple": "S+3 en vente"
+   },
+   "carte.vue:top": {
+    "presence": "30/30",
+    "exemple": false
+   },
+   "carte.vue:virtual_tour": {
+    "presence": "6/30",
+    "exemple": "https://www.smartvt360.it/pss/04e5dc07-c596-4620-88ba-6a32810b1e4f"
+   },
+   "fiche.vue:city.id": {
+    "presence": "12/12",
+    "exemple": 336746
+   },
+   "fiche.vue:city.slug": {
+    "presence": "12/12",
+    "exemple": "ain-zaghouan"
+   },
+   "fiche.vue:city.title": {
+    "presence": "12/12",
+    "exemple": "Ain Zaghouan"
+   },
+   "fiche.vue:contract.id": {
+    "presence": "12/12",
+    "exemple": "acquis"
+   },
+   "fiche.vue:contract.slug": {
+    "presence": "12/12",
+    "exemple": "vendre"
+   },
+   "fiche.vue:contract.slug_estate": {
+    "presence": "12/12",
+    "exemple": "vendre"
+   },
+   "fiche.vue:contract.slug_seohub": {
+    "presence": "12/12",
+    "exemple": "vendre"
+   },
+   "fiche.vue:contract.title": {
+    "presence": "12/12",
+    "exemple": "Vente"
+   },
+   "fiche.vue:costs.expenses": {
+    "presence": "1/12",
+    "exemple": "65 DT"
+   },
+   "fiche.vue:costs.mortgage_payment_value": {
+    "presence": "12/12",
+    "exemple": "4.410"
+   },
+   "fiche.vue:costs.price": {
+    "presence": "12/12",
+    "exemple": "250 000 DT"
+   },
+   "fiche.vue:data[Année de construction]": {
+    "presence": "12/12",
+    "exemple": 2002
+   },
+   "fiche.vue:data[Catégorie]": {
+    "presence": "12/12",
+    "exemple": "Moyen standing"
+   },
+   "fiche.vue:data[Dépenses annuelles]": {
+    "presence": "1/12",
+    "exemple": "65 DT"
+   },
+   "fiche.vue:data[Municipalité]": {
+    "presence": "12/12",
+    "exemple": "Ain Zaghouan"
+   },
+   "fiche.vue:data[Pièces]": {
+    "presence": "11/12",
+    "exemple": 3
+   },
+   "fiche.vue:data[Postal Code]": {
+    "presence": "12/12",
+    "exemple": "1100"
+   },
+   "fiche.vue:data[Prix de bien]": {
+    "presence": "12/12",
+    "exemple": "250 000 DT"
+   },
+   "fiche.vue:data[Région]": {
+    "presence": "12/12",
+    "exemple": "Grand Tunis"
+   },
+   "fiche.vue:data[Sous-type]": {
+    "presence": "12/12",
+    "exemple": "S+3"
+   },
+   "fiche.vue:data[Surface]": {
+    "presence": "12/12",
+    "exemple": "82 m2"
+   },
+   "fiche.vue:data[Typologie]": {
+    "presence": "12/12",
+    "exemple": "Appartement"
+   },
+   "fiche.vue:data[étage]": {
+    "presence": "8/12",
+    "exemple": 3
+   },
+   "fiche.vue:dates.build_year": {
+    "presence": "12/12",
+    "exemple": 2002
+   },
+   "fiche.vue:description": {
+    "presence": "12/12",
+    "exemple": "<p>Cet appartement, situé à Aïn Zaghouan, se trouve au sein d’une résidence sécu"
+   },
+   "fiche.vue:detail_url": {
+    "presence": "12/12",
+    "exemple": "https://www.tecnocasa.tn/vendre/appartement/grand-tunis/ain-zaghouan/74286.html"
+   },
+   "fiche.vue:discount": {
+    "presence": "5/12",
+    "exemple": "10 000 DT"
+   },
+   "fiche.vue:discount_percentage": {
+    "presence": "12/12",
+    "exemple": "%"
+   },
+   "fiche.vue:district.id": {
+    "presence": "12/12",
+    "exemple": 110127
+   },
+   "fiche.vue:district.slug": {
+    "presence": "12/12",
+    "exemple": "ain-zaghouane"
+   },
+   "fiche.vue:district.title": {
+    "presence": "12/12",
+    "exemple": "Ain Zaghouane"
+   },
+   "fiche.vue:exclusive": {
+    "presence": "12/12",
+    "exemple": false
+   },
+   "fiche.vue:features.air_conditioning": {
+    "presence": "5/12",
+    "exemple": "Centralisée (Climatisation Split)"
+   },
+   "fiche.vue:features.build_year": {
+    "presence": "12/12",
+    "exemple": 2002
+   },
+   "fiche.vue:features.category": {
+    "presence": "12/12",
+    "exemple": "Moyen standing"
+   },
+   "fiche.vue:features.elevator": {
+    "presence": "2/12",
+    "exemple": "Oui"
+   },
+   "fiche.vue:features.floor": {
+    "presence": "12/12",
+    "exemple": 3
+   },
+   "fiche.vue:features.free": {
+    "presence": "12/12",
+    "exemple": "Oui"
+   },
+   "fiche.vue:features.heating": {
+    "presence": "6/12",
+    "exemple": "Centrale (Central Pour L'Immeuble Avec Compteur Individuel)"
+   },
+   "fiche.vue:features.id": {
+    "presence": "12/12",
+    "exemple": 74286
+   },
+   "fiche.vue:id": {
+    "presence": "12/12",
+    "exemple": 74286
+   },
+   "fiche.vue:is_discounted": {
+    "presence": "12/12",
+    "exemple": false
+   },
+   "fiche.vue:is_tag": {
+    "presence": "12/12",
+    "exemple": false
+   },
+   "fiche.vue:last_published_at": {
+    "presence": "12/12",
+    "exemple": "2026-12-16 17:42:45"
+   },
+   "fiche.vue:latitude": {
+    "presence": "12/12",
+    "exemple": 36.8609
+   },
+   "fiche.vue:longitude": {
+    "presence": "12/12",
+    "exemple": 10.277
+   },
+   "fiche.vue:media.has_realistico": {
+    "presence": "12/12",
+    "exemple": false
+   },
+   "fiche.vue:media.has_smartvt360": {
+    "presence": "12/12",
+    "exemple": false
+   },
+   "fiche.vue:media.map.exact": {
+    "presence": "12/12",
+    "exemple": true
+   },
+   "fiche.vue:media.map.latitude": {
+    "presence": "12/12",
+    "exemple": 36.8609
+   },
+   "fiche.vue:media.map.longitude": {
+    "presence": "12/12",
+    "exemple": 10.277
+   },
+   "fiche.vue:media.virtual_tour": {
+    "presence": "2/12",
+    "exemple": "https://www.smartvt360.it/pss/04e5dc07-c596-4620-88ba-6a32810b1e4f"
+   },
+   "fiche.vue:numeric_price": {
+    "presence": "12/12",
+    "exemple": 250000
+   },
+   "fiche.vue:numeric_surface": {
+    "presence": "12/12",
+    "exemple": "82.00"
+   },
+   "fiche.vue:previous_price": {
+    "presence": "5/12",
+    "exemple": "410 000 DT"
+   },
+   "fiche.vue:price": {
+    "presence": "12/12",
+    "exemple": "250 000 DT"
+   },
+   "fiche.vue:private_negotiation": {
+    "presence": "12/12",
+    "exemple": 0
+   },
+   "fiche.vue:province.id": {
+    "presence": "12/12",
+    "exemple": "GT"
+   },
+   "fiche.vue:province.slug": {
+    "presence": "12/12",
+    "exemple": "grand-tunis"
+   },
+   "fiche.vue:province.title": {
+    "presence": "12/12",
+    "exemple": "Grand Tunis"
+   },
+   "fiche.vue:publish_map": {
+    "presence": "12/12",
+    "exemple": 1
+   },
+   "fiche.vue:region.slug": {
+    "presence": "12/12",
+    "exemple": "nord-est-ne"
+   },
+   "fiche.vue:region.title": {
+    "presence": "12/12",
+    "exemple": "Nord-Est (NE)"
+   },
+   "fiche.vue:rooms": {
+    "presence": "11/12",
+    "exemple": "3 pièces"
+   },
+   "fiche.vue:services.group[nome-macro]": {
+    "presence": "7/12",
+    "exemple": [
+     "Balcon",
+     "Ascenseur"
+    ]
+   },
+   "fiche.vue:services.rooms[nome-macro]": {
+    "presence": "8/12",
+    "exemple": [
+     "Chambre à coucher",
+     "Chambre à coucher",
+     "Chambre à coucher"
+    ]
+   },
+   "fiche.vue:show_map": {
+    "presence": "12/12",
+    "exemple": 1
+   },
+   "fiche.vue:subtitle": {
+    "presence": "12/12",
+    "exemple": "Ain Zaghouan, Rue Osmane Bahri - Ain Zaghouane"
+   },
+   "fiche.vue:surface": {
+    "presence": "12/12",
+    "exemple": "82 m²"
+   },
+   "fiche.vue:title": {
+    "presence": "12/12",
+    "exemple": "S+3 en vente"
+   },
+   "fiche.vue:top": {
+    "presence": "12/12",
+    "exemple": false
+   },
+   "fiche.vue:type.id": {
+    "presence": "12/12",
+    "exemple": "app"
+   },
+   "fiche.vue:type.slug": {
+    "presence": "12/12",
+    "exemple": "appartement"
+   },
+   "fiche.vue:type.title": {
+    "presence": "12/12",
+    "exemple": "Appartement"
+   }
+  }
+ },
+ "menzili": {
+  "cartes_analysees": 109,
+  "fiches_analysees": 12,
+  "provenances": {
+   "carte.html:badge_photo": {
+    "presence": "109/109",
+    "exemple": "Vente"
+   },
+   "carte.html:cellule[AU M²]": {
+    "presence": "101/109",
+    "exemple": "5 983 DT"
+   },
+   "carte.html:cellule[PIÈCES]": {
+    "presence": "109/109",
+    "exemple": "S+2"
+   },
+   "carte.html:cellule[PRIX DE VENTE]": {
+    "presence": "109/109",
+    "exemple": "700 000 DT"
+   },
+   "carte.html:cellule[SDB]": {
+    "presence": "109/109",
+    "exemple": "1"
+   },
+   "carte.html:cellule[SURFACE]": {
+    "presence": "109/109",
+    "exemple": "117 m²"
+   },
+   "carte.html:h3": {
+    "presence": "109/109",
+    "exemple": "À VENDRE – APPARTEMENT S+2 AU JARDIN DE CARTHAGE"
+   },
+   "carte.html:href": {
+    "presence": "109/109",
+    "exemple": "/annonces/a-vendre-appartement-s-2-au-jardin-de-carthage-cmwcf8uej006mgsq42qsld8"
+   },
+   "carte.html:localisation": {
+    "presence": "109/109",
+    "exemple": "Jardins de Carthage, Jardins de Carthage"
+   },
+   "carte.html:span.type": {
+    "presence": "109/109",
+    "exemple": "Appartement S+2"
+   },
+   "fiche.html:Caractéristiques[Chambres]": {
+    "presence": "12/12",
+    "exemple": "4"
+   },
+   "fiche.html:Caractéristiques[Délégation]": {
+    "presence": "12/12",
+    "exemple": "El Menzah"
+   },
+   "fiche.html:Caractéristiques[Meublé]": {
+    "presence": "12/12",
+    "exemple": "Non"
+   },
+   "fiche.html:Caractéristiques[Quartier]": {
+    "presence": "9/12",
+    "exemple": "El Menzah 1"
+   },
+   "fiche.html:Caractéristiques[Salles de bain]": {
+    "presence": "12/12",
+    "exemple": "4"
+   },
+   "fiche.html:Caractéristiques[Surface]": {
+    "presence": "12/12",
+    "exemple": "400 m²"
+   },
+   "fiche.html:Caractéristiques[Transaction]": {
+    "presence": "12/12",
+    "exemple": "Vente"
+   },
+   "fiche.html:Caractéristiques[Type de bien]": {
+    "presence": "12/12",
+    "exemple": "Appartement"
+   },
+   "fiche.html:Description": {
+    "presence": "12/12",
+    "exemple": "L'agence immobilière Goodlife vous propose à la vente une maison entièrement en "
+   },
+   "fiche.html:Prix de vente": {
+    "presence": "12/12",
+    "exemple": "230 000 DT"
+   },
+   "fiche.html:h1": {
+    "presence": "12/12",
+    "exemple": "À vendre – Villa à Menzah 1"
+   },
+   "fiche.html:prix au m²": {
+    "presence": "12/12",
+    "exemple": "575 DT le m²"
+   },
+   "fiche.html:Équipements": {
+    "presence": "8/12",
+    "exemple": [
+     "Climatisation",
+     "Chauffage",
+     "Jardin",
+     "Terrasse",
+     "Parking",
+     "Ascenseur",
+     "Concierge",
+     "Sécurité"
+    ]
+   },
+   "fiche.jsonld:@type": {
+    "presence": "12/12",
+    "exemple": "Product"
+   },
+   "fiche.jsonld:BreadcrumbList[noms]": {
+    "presence": "12/12",
+    "exemple": [
+     "Accueil",
+     "Annonces",
+     "Tunis",
+     "El Menzah",
+     "À vendre – Villa à Menzah 1"
+    ]
+   },
+   "fiche.jsonld:additionalProperty[Chambres]": {
+    "presence": "12/12",
+    "exemple": 4
+   },
+   "fiche.jsonld:additionalProperty[Gouvernorat]": {
+    "presence": "12/12",
+    "exemple": "Tunis"
+   },
+   "fiche.jsonld:additionalProperty[Meublé]": {
+    "presence": "12/12",
+    "exemple": "Non"
+   },
+   "fiche.jsonld:additionalProperty[Salles de bain]": {
+    "presence": "12/12",
+    "exemple": 4
+   },
+   "fiche.jsonld:additionalProperty[Surface]": {
+    "presence": "12/12",
+    "exemple": 400
+   },
+   "fiche.jsonld:additionalProperty[Ville]": {
+    "presence": "12/12",
+    "exemple": "El Menzah 1"
+   },
+   "fiche.jsonld:category": {
+    "presence": "12/12",
+    "exemple": "Appartement"
+   },
+   "fiche.jsonld:description": {
+    "presence": "12/12",
+    "exemple": "L'agence immobilière Goodlife vous propose à la vente une maison entièrement en "
+   },
+   "fiche.jsonld:name": {
+    "presence": "12/12",
+    "exemple": "À vendre – Villa à Menzah 1"
+   },
+   "fiche.jsonld:offers.@type": {
+    "presence": "12/12",
+    "exemple": "Offer"
+   },
+   "fiche.jsonld:offers.availability": {
+    "presence": "12/12",
+    "exemple": "https://schema.org/InStock"
+   },
+   "fiche.jsonld:offers.businessFunction": {
+    "presence": "12/12",
+    "exemple": "http://purl.org/goodrelations/v1#Sell"
+   },
+   "fiche.jsonld:offers.price": {
+    "presence": "12/12",
+    "exemple": 230000
+   },
+   "fiche.jsonld:offers.priceCurrency": {
+    "presence": "12/12",
+    "exemple": "TND"
+   },
+   "fiche.jsonld:sku": {
+    "presence": "12/12",
+    "exemple": "cmtkfgh6m002b10bexe44rtvi"
+   },
+   "fiche.next:lat": {
+    "presence": "12/12",
+    "exemple": "36.83561"
+   },
+   "fiche.next:lng": {
+    "presence": "12/12",
+    "exemple": "10.15836"
+   }
+  }
+ },
+ "affare": {
+  "cartes_analysees": 170,
+  "fiches_analysees": 12,
+  "provenances": {
+   "carte.next:annonce.categorie.nom": {
+    "presence": "170/170",
+    "exemple": "Appartements à vendre"
+   },
+   "carte.next:annonce.createdAt": {
+    "presence": "170/170",
+    "exemple": "2026-12-15T09:52:34.222+00:00"
+   },
+   "carte.next:annonce.id": {
+    "presence": "170/170",
+    "exemple": 264451
+   },
+   "carte.next:annonce.prix": {
+    "presence": "161/170",
+    "exemple": 1100000
+   },
+   "carte.next:annonce.region.nom": {
+    "presence": "170/170",
+    "exemple": "Gammarth"
+   },
+   "carte.next:annonce.region.ville.nom": {
+    "presence": "170/170",
+    "exemple": "Tunis"
+   },
+   "carte.next:annonce.slogan": {
+    "presence": "170/170",
+    "exemple": "duplex-vue-mer-avec-jardin-a-gammarth-264451"
+   },
+   "carte.next:annonce.titre": {
+    "presence": "170/170",
+    "exemple": "Duplex vue mer avec jardin à Gammarth"
+   },
+   "carte.next:params[adresse]": {
+    "presence": "121/170",
+    "exemple": "jardin l'aouina"
+   },
+   "carte.next:params[ascenseur]": {
+    "presence": "139/170",
+    "exemple": "non"
+   },
+   "carte.next:params[chambre]": {
+    "presence": "170/170",
+    "exemple": "2"
+   },
+   "carte.next:params[disponible_le]": {
+    "presence": "58/170",
+    "exemple": "oui"
+   },
+   "carte.next:params[meublee]": {
+    "presence": "137/170",
+    "exemple": "non"
+   },
+   "carte.next:params[parking]": {
+    "presence": "146/170",
+    "exemple": "oui"
+   },
+   "carte.next:params[salles_de_bains]": {
+    "presence": "166/170",
+    "exemple": "1"
+   },
+   "carte.next:params[superficie]": {
+    "presence": "163/170",
+    "exemple": "139"
+   },
+   "fiche.next:annonce.boutique(présence)": {
+    "presence": "12/12",
+    "exemple": true
+   },
+   "fiche.next:annonce.categorie.nom": {
+    "presence": "12/12",
+    "exemple": "Appartements à vendre"
+   },
+   "fiche.next:annonce.createdAt": {
+    "presence": "12/12",
+    "exemple": "2026-11-16T13:48:38.804+00:00"
+   },
+   "fiche.next:annonce.description": {
+    "presence": "12/12",
+    "exemple": "L’agence Tunis First vous propose à la vente un appartement S+2 de très haut sta"
+   },
+   "fiche.next:annonce.id": {
+    "presence": "12/12",
+    "exemple": 269764
+   },
+   "fiche.next:annonce.prix": {
+    "presence": "12/12",
+    "exemple": 695000
+   },
+   "fiche.next:annonce.region.nom": {
+    "presence": "12/12",
+    "exemple": "Jardin De Carthage"
+   },
+   "fiche.next:annonce.region.ville.nom": {
+    "presence": "12/12",
+    "exemple": "Tunis"
+   },
+   "fiche.next:annonce.slogan": {
+    "presence": "12/12",
+    "exemple": "a-vendre-appartement-s-2-aux-jardins-de-carthage-269764"
+   },
+   "fiche.next:annonce.titre": {
+    "presence": "12/12",
+    "exemple": "A vendre appartement S+2 aux Jardins de Carthage"
+   },
+   "fiche.next:params[adresse]": {
+    "presence": "9/12",
+    "exemple": "Jardin de Carthage"
+   },
+   "fiche.next:params[ascenseur]": {
+    "presence": "9/12",
+    "exemple": "oui"
+   },
+   "fiche.next:params[chambre]": {
+    "presence": "12/12",
+    "exemple": "2"
+   },
+   "fiche.next:params[disponible_le]": {
+    "presence": "7/12",
+    "exemple": "oui"
+   },
+   "fiche.next:params[meublee]": {
+    "presence": "9/12",
+    "exemple": "non"
+   },
+   "fiche.next:params[parking]": {
+    "presence": "10/12",
+    "exemple": "oui"
+   },
+   "fiche.next:params[salles_de_bains]": {
+    "presence": "12/12",
+    "exemple": "2"
+   },
+   "fiche.next:params[superficie]": {
+    "presence": "11/12",
+    "exemple": "198"
+   }
+  }
+ }
+}

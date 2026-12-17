@@ -1,0 +1,70 @@
+# Configuration de la collecte (spiders Scrapy du dossier collecte/).
+# Lancement : voir docs/05_collecte.md.  Les options de la ligne de commande (--limite-annonces, --limite-pages)
+# remplacent les limites ci-dessous pour une exécution donnée.
+
+[collecte]
+delai_s = 2                     # délai entre deux requêtes vers un même site
+requetes_simultanees_par_site = 1
+delai_attente_s = 60            # au-delà, la requête est réessayée (Tecnocasa a dépassé 30 s pendant le pilote)
+nouvelles_tentatives = 2
+pages_max_par_depart = 200      # garde-fou ; la pagination s'arrête d'abord quand une page n'apporte aucune annonce nouvelle
+annonces_max_par_source = 0     # 0 = illimité
+user_agent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+dossier_complete = "data/raw"   # exports de la collecte complète
+dossier_essai = "data/essais"   # exports des essais (petits volumes, ne pas mélanger avec les données)
+
+# --------------------------------------------------------------------------- sources
+# Chaque départ : zone (libellé), url (page 1 de la recherche). La pagination est construite par le spider.
+# « recherche » décrit ce que la page est censée contenir ; elle est recopiée dans chaque enregistrement.
+
+[sources.mubawab]
+# robots.txt : « Disallow: /*: » interdit les pages « :p:N ». Le groupe a l'autorisation de paginer :
+# pagination activée. L'exception robots.txt porte UNIQUEMENT sur ces pages de liste.
+# Mettre false pour ne lire que la page 1 de chaque recherche.
+pagination_autorisee = true
+# Délai propre à Mubawab : à 2 s, la collecte complète du 17/12/2026 a reçu 1 152 réponses
+# « 429 Too Many Requests » sur 3 024 requêtes (aucune sur les essais courts) : le site limite le débit soutenu.
+delai_s = 5
+recherche = { transaction = "vente", type = "appartement" }
+departs = [
+  { zone = "Tunis et banlieue nord", url = "https://www.mubawab.tn/fr/scrp/tunis/tunis-et-banlieue-nord/appartements-a-vendre" },
+  { zone = "Tunis ville",            url = "https://www.mubawab.tn/fr/st/tunis/appartements-a-vendre" },
+  { zone = "Ariana",                 url = "https://www.mubawab.tn/fr/scrp/ariana/ariana/appartements-a-vendre" },
+  { zone = "Ben Arous",              url = "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre" },
+  { zone = "La Manouba",             url = "https://www.mubawab.tn/fr/st/la-manouba/appartements-a-vendre" },
+]
+
+[sources.tayara]
+# La catégorie « Appartements » mélange vente et location : toutes les fiches sont ouvertes,
+# la transaction est décidée par les contrôles (jamais par le prix).
+recherche = { type = "appartement" }
+departs = [
+  { zone = "Tunis",      url = "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/" },
+  { zone = "Ariana",     url = "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/" },
+  { zone = "Ben Arous",  url = "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/" },
+  { zone = "La Manouba", url = "https://www.tayara.tn/listing/c/immobilier/appartements/l/la-manouba/" },
+]
+
+[sources.tecnocasa]
+recherche = { transaction = "vente", type = "appartement" }
+departs = [
+  { zone = "Grand Tunis", url = "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html" },
+]
+
+[sources.menzili]
+recherche = { transaction = "vente", type = "appartement" }
+departs = [
+  { zone = "Tunis",     url = "https://www.menzili.tn/vente/appartement/tunis" },
+  { zone = "Ariana",    url = "https://www.menzili.tn/vente/appartement/ariana" },
+  { zone = "Ben Arous", url = "https://www.menzili.tn/vente/appartement/ben-arous" },
+  { zone = "Manouba",   url = "https://www.menzili.tn/vente/appartement/manouba" },
+]
+
+[sources.affare]
+recherche = { transaction = "vente", type = "appartement" }
+departs = [
+  { zone = "Tunis",     url = "https://www.affare.tn/petites-annonces/tunis/vente-appartement" },
+  { zone = "Ariana",    url = "https://www.affare.tn/petites-annonces/ariana/vente-appartement" },
+  { zone = "Ben Arous", url = "https://www.affare.tn/petites-annonces/ben-arous/vente-appartement" },
+  { zone = "Manouba",   url = "https://www.affare.tn/petites-annonces/manouba/vente-appartement" },
+]

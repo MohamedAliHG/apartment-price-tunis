@@ -1,0 +1,344 @@
+[
+ {
+  "strate": "perimetre",
+  "source": "mubawab",
+  "zone": "ben-arous",
+  "page": 2,
+  "url": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre:p:2",
+  "url_finale": "https://www.mubawab.tn/fr/scrp/ben-arous/ben-arous/appartements-a-vendre:p:2",
+  "recherche": {
+   "transaction": "vente",
+   "type": "appartement",
+   "zone": "Ben Arous"
+  },
+  "nombre": "toutes",
+  "fichier": "cache_pilote/listes/mubawab__ben-arous__p2.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:23:30Z",
+  "cartes_sur_la_page": 33,
+  "compteur_site": 263
+ },
+ {
+  "strate": "perimetre",
+  "source": "tayara",
+  "zone": "ariana",
+  "page": 2,
+  "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=2",
+  "url_finale": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=2",
+  "recherche": {
+   "transaction": null,
+   "type": "appartement",
+   "zone": "Ariana"
+  },
+  "nombre": "toutes",
+  "fichier": "cache_pilote/listes/tayara__ariana__p2.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:23:33Z",
+  "cartes_sur_la_page": 30,
+  "compteur_site": 827
+ },
+ {
+  "strate": "perimetre",
+  "source": "tayara",
+  "zone": "la-manouba",
+  "page": 2,
+  "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/la-manouba/?page=2",
+  "url_finale": "https://www.tayara.tn/listing/c/immobilier/appartements/l/la-manouba/?page=2",
+  "recherche": {
+   "transaction": null,
+   "type": "appartement",
+   "zone": "Manouba"
+  },
+  "nombre": "toutes",
+  "fichier": "cache_pilote/listes/tayara__la-manouba__p2.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:23:36Z",
+  "cartes_sur_la_page": 30,
+  "compteur_site": 60
+ },
+ {
+  "strate": "perimetre",
+  "source": "tecnocasa",
+  "zone": "grand-tunis",
+  "page": 3,
+  "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-3",
+  "url_finale": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-3",
+  "recherche": {
+   "transaction": "vente",
+   "type": "appartement",
+   "zone": "Grand Tunis"
+  },
+  "nombre": "toutes",
+  "fichier": "cache_pilote/listes/tecnocasa__grand-tunis__p3.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:23:39Z",
+  "cartes_sur_la_page": 15,
+  "compteur_site": 404
+ },
+ {
+  "strate": "perimetre",
+  "source": "menzili",
+  "zone": "tunis",
+  "page": 3,
+  "url": "https://www.menzili.tn/vente/appartement/tunis?page=3",
+  "url_finale": "https://www.menzili.tn/vente/appartement/tunis?page=3",
+  "recherche": {
+   "transaction": "vente",
+   "type": "appartement",
+   "zone": "Tunis"
+  },
+  "nombre": "toutes",
+  "fichier": "cache_pilote/listes/menzili__tunis__p3.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:23:44Z",
+  "cartes_sur_la_page": 24,
+  "compteur_site": 83
+ },
+ {
+  "strate": "perimetre",
+  "source": "affare",
+  "zone": "ariana",
+  "page": 2,
+  "url": "https://www.affare.tn/petites-annonces/ariana/vente-appartement?o=2",
+  "url_finale": "https://www.affare.tn/petites-annonces/ariana/vente-appartement?o=2",
+  "recherche": {
+   "transaction": "vente",
+   "type": "appartement",
+   "zone": "Ariana"
+  },
+  "nombre": "toutes",
+  "fichier": "cache_pilote/listes/affare__ariana__p2.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:23:46Z",
+  "cartes_sur_la_page": 30,
+  "compteur_site": 195
+ },
+ {
+  "strate": "temoin",
+  "source": "mubawab",
+  "zone": "hammamet",
+  "page": 1,
+  "url": "https://www.mubawab.tn/fr/st/hammamet/appartements-a-vendre",
+  "url_finale": "https://www.mubawab.tn/fr/st/hammamet/appartements-a-vendre",
+  "recherche": {
+   "transaction": "vente",
+   "type": "appartement",
+   "zone": "Hammamet (hors Grand Tunis)"
+  },
+  "nombre": 3,
+  "fichier": "cache_pilote/listes/mubawab__hammamet__p1.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:23:49Z",
+  "cartes_sur_la_page": 33,
+  "compteur_site": 305
+ },
+ {
+  "strate": "temoin",
+  "source": "mubawab",
+  "zone": "tunis-location",
+  "page": 1,
+  "url": "https://www.mubawab.tn/fr/st/tunis/appartements-a-louer",
+  "url_finale": "https://www.mubawab.tn/fr/st/tunis/appartements-a-louer",
+  "recherche": {
+   "transaction": "location",
+   "type": "appartement",
+   "zone": "Tunis"
+  },
+  "nombre": 3,
+  "fichier": "cache_pilote/listes/mubawab__tunis-location__p1.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:23:52Z",
+  "cartes_sur_la_page": 33,
+  "compteur_site": 904
+ },
+ {
+  "strate": "temoin",
+  "source": "tayara",
+  "zone": "nabeul",
+  "page": 1,
+  "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/nabeul/",
+  "url_finale": "https://www.tayara.tn/listing/c/immobilier/appartements/l/nabeul/",
+  "recherche": {
+   "transaction": null,
+   "type": "appartement",
+   "zone": "Nabeul (hors Grand Tunis)"
+  },
+  "nombre": 3,
+  "fichier": "cache_pilote/listes/tayara__nabeul__p1.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:23:55Z",
+  "cartes_sur_la_page": 30,
+  "compteur_site": 328
+ },
+ {
+  "strate": "temoin",
+  "source": "tayara",
+  "zone": "tunis-maisons",
+  "page": 1,
+  "url": "https://www.tayara.tn/listing/c/immobilier/maisons-et-villas/l/tunis/",
+  "url_finale": "https://www.tayara.tn/listing/c/immobilier/maisons-et-villas/l/tunis/",
+  "recherche": {
+   "transaction": null,
+   "type": "maison/villa",
+   "zone": "Tunis"
+  },
+  "nombre": 3,
+  "fichier": "cache_pilote/listes/tayara__tunis-maisons__p1.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:23:58Z",
+  "cartes_sur_la_page": 30,
+  "compteur_site": 670
+ },
+ {
+  "strate": "temoin",
+  "source": "tecnocasa",
+  "zone": "grand-tunis-location",
+  "page": 1,
+  "url": "https://www.tecnocasa.tn/louer/appartement/nord-est-ne/grand-tunis.html",
+  "url_finale": "https://www.tecnocasa.tn/louer/appartement/nord-est-ne/grand-tunis.html",
+  "recherche": {
+   "transaction": "location",
+   "type": "appartement",
+   "zone": "Grand Tunis"
+  },
+  "nombre": 3,
+  "fichier": "cache_pilote/listes/tecnocasa__grand-tunis-location__p1.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:24:01Z",
+  "cartes_sur_la_page": 15,
+  "compteur_site": 320
+ },
+ {
+  "strate": "temoin",
+  "source": "tecnocasa",
+  "zone": "sousse",
+  "page": 1,
+  "url": "https://www.tecnocasa.tn/vendre/appartement/centre-est-ce/sousse.html",
+  "url_finale": "https://www.tecnocasa.tn/vendre/appartement/centre-est-ce/sousse.html",
+  "recherche": {
+   "transaction": "vente",
+   "type": "appartement",
+   "zone": "Sousse (hors Grand Tunis)"
+  },
+  "nombre": 3,
+  "fichier": "cache_pilote/listes/tecnocasa__sousse__p1.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:24:04Z",
+  "cartes_sur_la_page": 15,
+  "compteur_site": 165
+ },
+ {
+  "strate": "temoin",
+  "source": "menzili",
+  "zone": "tunis-location",
+  "page": 1,
+  "url": "https://www.menzili.tn/location/appartement/tunis",
+  "url_finale": "https://www.menzili.tn/location/appartement/tunis",
+  "recherche": {
+   "transaction": "location",
+   "type": "appartement",
+   "zone": "Tunis"
+  },
+  "nombre": 3,
+  "fichier": "cache_pilote/listes/menzili__tunis-location__p1.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:24:07Z",
+  "cartes_sur_la_page": 26,
+  "compteur_site": 290
+ },
+ {
+  "strate": "temoin",
+  "source": "menzili",
+  "zone": "sousse",
+  "page": 1,
+  "url": "https://www.menzili.tn/vente/appartement/sousse",
+  "url_finale": "https://www.menzili.tn/vente/appartement/sousse",
+  "recherche": {
+   "transaction": "vente",
+   "type": "appartement",
+   "zone": "Sousse (hors Grand Tunis)"
+  },
+  "nombre": 2,
+  "fichier": "cache_pilote/listes/menzili__sousse__p1.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:24:09Z",
+  "cartes_sur_la_page": 26,
+  "compteur_site": 39
+ },
+ {
+  "strate": "temoin",
+  "source": "menzili",
+  "zone": "tunis-villa",
+  "page": 1,
+  "url": "https://www.menzili.tn/vente/villa/tunis",
+  "url_finale": "https://www.menzili.tn/vente/villa/tunis",
+  "recherche": {
+   "transaction": "vente",
+   "type": "villa",
+   "zone": "Tunis"
+  },
+  "nombre": 2,
+  "fichier": "cache_pilote/listes/menzili__tunis-villa__p1.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:24:13Z",
+  "cartes_sur_la_page": 26,
+  "compteur_site": 37
+ },
+ {
+  "strate": "temoin",
+  "source": "affare",
+  "zone": "sousse",
+  "page": 1,
+  "url": "https://www.affare.tn/petites-annonces/sousse/vente-appartement",
+  "url_finale": "https://www.affare.tn/petites-annonces/sousse/vente-appartement",
+  "recherche": {
+   "transaction": "vente",
+   "type": "appartement",
+   "zone": "Sousse (hors Grand Tunis)"
+  },
+  "nombre": 3,
+  "fichier": "cache_pilote/listes/affare__sousse__p1.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:24:15Z",
+  "cartes_sur_la_page": 30,
+  "compteur_site": 480
+ },
+ {
+  "strate": "temoin",
+  "source": "affare",
+  "zone": "tunis-location",
+  "page": 1,
+  "url": "https://www.affare.tn/petites-annonces/tunis/location-appartement",
+  "url_finale": "https://www.affare.tn/petites-annonces/tunis/location-appartement",
+  "recherche": {
+   "transaction": "location",
+   "type": "appartement",
+   "zone": "Tunis"
+  },
+  "nombre": 3,
+  "fichier": "cache_pilote/listes/affare__tunis-location__p1.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:24:19Z",
+  "cartes_sur_la_page": 30,
+  "compteur_site": 1256
+ },
+ {
+  "strate": "temoin",
+  "source": "affare",
+  "zone": "tunis-maison",
+  "page": 1,
+  "url": "https://www.affare.tn/petites-annonces/tunis/vente-maison",
+  "url_finale": "https://www.affare.tn/petites-annonces/tunis/vente-maison",
+  "recherche": {
+   "transaction": "vente",
+   "type": "maison",
+   "zone": "Tunis"
+  },
+  "nombre": 2,
+  "fichier": "cache_pilote/listes/affare__tunis-maison__p1.html",
+  "statut_http": 200,
+  "date_telechargement": "2026-12-17T08:24:22Z",
+  "cartes_sur_la_page": 30,
+  "compteur_site": 90
+ }
+]

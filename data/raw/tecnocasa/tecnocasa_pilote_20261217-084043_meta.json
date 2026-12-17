@@ -1,0 +1,55 @@
+{
+ "source": "tecnocasa",
+ "type_collecte": "pilote",
+ "horodatage_export": "20261217-084043",
+ "version_schema": "0.2",
+ "version_extracteur": "0.2",
+ "version_regles": "0.2",
+ "parametres": {
+  "delai_s": 2,
+  "graine_temoins": 2026,
+  "exclusion": "67 annonces de mise au point",
+  "pagination_mubawab": "autorisée par le groupe (:p:N)"
+ },
+ "pages_de_liste": [
+  {
+   "strate": "perimetre",
+   "zone": "grand-tunis",
+   "page": 3,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/nord-est-ne/grand-tunis.html/pag-3",
+   "statut_http": 200,
+   "cartes_sur_la_page": 15,
+   "compteur_site": 404,
+   "nombre": "toutes",
+   "date_telechargement": "2026-12-17T08:23:39Z"
+  },
+  {
+   "strate": "temoin",
+   "zone": "grand-tunis-location",
+   "page": 1,
+   "url": "https://www.tecnocasa.tn/louer/appartement/nord-est-ne/grand-tunis.html",
+   "statut_http": 200,
+   "cartes_sur_la_page": 15,
+   "compteur_site": 320,
+   "nombre": 3,
+   "date_telechargement": "2026-12-17T08:24:01Z"
+  },
+  {
+   "strate": "temoin",
+   "zone": "sousse",
+   "page": 1,
+   "url": "https://www.tecnocasa.tn/vendre/appartement/centre-est-ce/sousse.html",
+   "statut_http": 200,
+   "cartes_sur_la_page": 15,
+   "compteur_site": 165,
+   "nombre": 3,
+   "date_telechargement": "2026-12-17T08:24:04Z"
+  }
+ ],
+ "fiches_exportees": 21,
+ "erreurs": [],
+ "decisions": {
+  "retenir": 16,
+  "exclure": 5
+ }
+}

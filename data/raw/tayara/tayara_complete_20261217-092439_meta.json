@@ -1,0 +1,1150 @@
+{
+ "source": "tayara",
+ "mode": "complete",
+ "horodatage": "20261217-092439",
+ "debut": "2026-12-17T09:24:39Z",
+ "fin": "2026-12-17T11:30:39Z",
+ "raison_fin": "finished",
+ "versions": {
+  "schema": "0.2",
+  "extracteur": "0.3",
+  "regles": "0.3"
+ },
+ "parametres": {
+  "delai_s": 2.0,
+  "requetes_simultanees_par_site": 1,
+  "limite_annonces": null,
+  "limite_pages_par_depart": 200,
+  "robots_txt": "respecté"
+ },
+ "departs": [
+  {
+   "zone": "Tunis",
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/"
+  },
+  {
+   "zone": "Ariana",
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/"
+  },
+  {
+   "zone": "Ben Arous",
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/"
+  },
+  {
+   "zone": "La Manouba",
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/la-manouba/"
+  }
+ ],
+ "sans_fiches": false,
+ "couverture_par_recherche": {
+  "Tunis": {
+   "compteur_site": 1636,
+   "annonces_distinctes_vues": 1635,
+   "pages_lues": 56
+  },
+  "Ariana": {
+   "compteur_site": 826,
+   "annonces_distinctes_vues": 826,
+   "pages_lues": 29
+  },
+  "Ben Arous": {
+   "compteur_site": 393,
+   "annonces_distinctes_vues": 393,
+   "pages_lues": 15
+  },
+  "La Manouba": {
+   "compteur_site": 60,
+   "annonces_distinctes_vues": 60,
+   "pages_lues": 3
+  }
+ },
+ "pages": [
+  {
+   "zone": "Tunis",
+   "page": 1,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 1,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 1,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "La Manouba",
+   "page": 1,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/la-manouba/",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 2,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=2",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 2,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=2",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 2,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?page=2",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "La Manouba",
+   "page": 2,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/la-manouba/?page=2",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 3,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=3",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 3,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=3",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 3,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?page=3",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "La Manouba",
+   "page": 3,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/la-manouba/?page=3",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 4,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=4",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 4,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=4",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 4,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?page=4",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 5,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=5",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 5,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=5",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 5,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?page=5",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 6,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=6",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 6,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=6",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 6,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?page=6",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 7,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=7",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 7,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=7",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 7,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?page=7",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 8,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=8",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 8,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=8",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 8,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?page=8",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 9,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=9",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 9,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=9",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 9,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?page=9",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 10,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=10",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 10,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=10",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 10,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?page=10",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 11,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=11",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 11,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=11",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 11,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?page=11",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 12,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=12",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 29,
+   "nouvelles_pour_la_source": 29,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Ariana",
+   "page": 12,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=12",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 12,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?page=12",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 13,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=13",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 13,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=13",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 13,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?page=13",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 14,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=14",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 14,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=14",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 14,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?page=14",
+   "cartes": 3,
+   "nouvelles_pour_la_recherche": 3,
+   "nouvelles_pour_la_source": 3,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 15,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=15",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 15,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=15",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ben Arous",
+   "page": 15,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?page=15",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 16,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=16",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 16,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=16",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 17,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=17",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 17,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=17",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 18,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=18",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 18,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=18",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 19,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=19",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 19,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=19",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 20,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=20",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 20,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=20",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 21,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=21",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 21,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=21",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 22,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=22",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 22,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=22",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 23,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=23",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 23,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=23",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 24,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=24",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 24,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=24",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 25,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=25",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 25,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=25",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 26,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=26",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 26,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=26",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 27,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=27",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 27,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=27",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 28,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=28",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 28,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=28",
+   "cartes": 16,
+   "nouvelles_pour_la_recherche": 16,
+   "nouvelles_pour_la_source": 16,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 29,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=29",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Ariana",
+   "page": 29,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?page=29",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 30,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=30",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 31,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=31",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 32,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=32",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 33,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=33",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 34,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=34",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 35,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=35",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 36,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=36",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 37,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=37",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 38,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=38",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 39,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=39",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 40,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=40",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 41,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=41",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 42,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=42",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 43,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=43",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 44,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=44",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 45,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=45",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 46,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=46",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 47,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=47",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 48,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=48",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 49,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=49",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 29,
+   "nouvelles_pour_la_source": 29,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 1
+  },
+  {
+   "zone": "Tunis",
+   "page": 50,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=50",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 51,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=51",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 52,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=52",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 53,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=53",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 54,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=54",
+   "cartes": 30,
+   "nouvelles_pour_la_recherche": 30,
+   "nouvelles_pour_la_source": 30,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 55,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=55",
+   "cartes": 17,
+   "nouvelles_pour_la_recherche": 17,
+   "nouvelles_pour_la_source": 17,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  },
+  {
+   "zone": "Tunis",
+   "page": 56,
+   "url": "https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?page=56",
+   "cartes": 0,
+   "nouvelles_pour_la_recherche": 0,
+   "nouvelles_pour_la_source": 0,
+   "doublons_autres_recherches": 0,
+   "repetitions_meme_recherche": 0
+  }
+ ],
+ "bilan": {
+  "pages_liste": 103,
+  "cartes_vues": 2916,
+  "doublons_ignores": 0,
+  "repetitions_meme_recherche": 2,
+  "fiches_demandees": 2914,
+  "fiches_exportees": 2883
+ },
+ "decisions_perimetre": {
+  "retenir": 918,
+  "a_verifier": 77,
+  "exclure": 1888
+ },
+ "qualite_prix": {
+  "exploitable": 773,
+  "a_verifier": 1818,
+  "absent": 292
+ },
+ "arret_pagination": [
+  "La Manouba : page 3 vide (fin des résultats)",
+  "Ben Arous : page 15 vide (fin des résultats)",
+  "Ariana : page 29 vide (fin des résultats)",
+  "Tunis : page 56 vide (fin des résultats)"
+ ],
+ "annonces_indisponibles": [
+  {
+   "url": "https://www.tayara.tn/listing/c/undefined/undefined/",
+   "motif": "page sans adDetails (annonce retirée : redirection vers une page de liste)"
+  }
+ ],
+ "erreurs": [],
+ "stats_scrapy": {
+  "downloader/request_count": 3022,
+  "downloader/response_count": 3020,
+  "retry/count": 2,
+  "elapsed_time_seconds": 7559.318755839
+ },
+ "corrections": [
+  {
+   "date": "2026-12-17T11:37:58Z",
+   "transformation": "T5 corrigé : masquage des numéros au format international collé (+216XXXXXXXX, 00216XXXXXXXX)",
+   "script": "collecte/masquage_correctif.py",
+   "annonces_corrigees": 24,
+   "valeurs_champs": 50,
+   "valeurs_variantes": 50,
+   "note": "champs de texte libre et leurs copies dans variantes ; aucune autre valeur modifiée"
+  },
+  {
+   "date": "2026-12-17T14:56:49Z",
+   "transformation": "T5 corrigé : masquage des numéros au format international collé (+216XXXXXXXX, 00216XXXXXXXX) et masquages ponctuels de champs structurés (MASQUAGES_PONCTUELS)",
+   "script": "collecte/masquage_correctif.py",
+   "annonces_corrigees": 1,
+   "valeurs_champs": 1,
+   "valeurs_variantes": 1,
+   "note": "champs de texte libre et leurs copies dans variantes ; aucune autre valeur modifiée"
+  }
+ ]
+}
